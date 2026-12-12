@@ -1,1 +1,1 @@
-{"title": "Triangle Trick", "question": "Each number is the sum of the two above. What do the numbers in row 9 add up to?", "answer": "256"}
+{"title": "Triangle Trick", "question": "Each inner number adds the two above. What do the numbers in row 9 add up to?", "answer": "256"}
