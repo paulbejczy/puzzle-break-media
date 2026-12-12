@@ -1,0 +1,140 @@
+{
+ "crate-count": {
+  "title": "Crate Count",
+  "kind": "crates",
+  "question": "How many crates are in this stack?",
+  "answer": "18"
+ },
+ "rectangle-rally": {
+  "title": "Rectangle Rally",
+  "kind": "rects",
+  "question": "How many rectangles can you find in this window?",
+  "answer": "36"
+ },
+ "fan-frenzy": {
+  "title": "Fan Frenzy",
+  "kind": "fan",
+  "question": "How many triangles are hiding in this picture?",
+  "answer": "20"
+ },
+ "cake-cuts": {
+  "title": "Cake Cuts",
+  "kind": "cake",
+  "question": "What is the most pieces you can get with 5 straight cuts?",
+  "answer": "16"
+ },
+ "painted-pieces": {
+  "title": "Painted Pieces",
+  "kind": "paint",
+  "question": "A painted cube is cut up. How many small cubes have 2 painted faces?",
+  "answer": "12"
+ },
+ "angle-antics": {
+  "title": "Angle Antics",
+  "kind": "angle",
+  "question": "How many degrees lie between the two hands at 4:40?",
+  "answer": "100"
+ },
+ "day-dilemma": {
+  "title": "Day Dilemma",
+  "kind": "day",
+  "question": "Today is Tuesday. What day will it be in 500 days?",
+  "answer": "Friday"
+ },
+ "missing-mean": {
+  "title": "Missing Mean",
+  "kind": "mean",
+  "question": "All five cards average 22. What is on the hidden card?",
+  "answer": "17"
+ },
+ "price-ping-pong": {
+  "title": "Price Ping-Pong",
+  "kind": "price",
+  "question": "A kite costs 120 coins. What is the price after both changes?",
+  "answer": "144"
+ },
+ "sock-surprise": {
+  "title": "Sock Surprise",
+  "kind": "socks",
+  "question": "Grabbing blind, how many socks guarantee a blue pair?",
+  "answer": "9"
+ },
+ "frog-flights": {
+  "title": "Frog Flights",
+  "kind": "frog",
+  "question": "How many different ways can the frog reach stone 7?",
+  "answer": "21"
+ },
+ "seat-survivor": {
+  "title": "Seat Survivor",
+  "kind": "seat",
+  "question": "Every third chair is removed. Which chair is the last one left?",
+  "answer": "1"
+ },
+ "locker-logic": {
+  "title": "Locker Logic",
+  "kind": "locker",
+  "question": "50 walkers flip 50 doors. How many doors end up open?",
+  "answer": "7"
+ },
+ "prime-prowler": {
+  "title": "Prime Prowler",
+  "kind": "prime",
+  "question": "Only one of these numbers is prime. Which one?",
+  "answer": "41"
+ },
+ "bus-buddies": {
+  "title": "Bus Buddies",
+  "kind": "bus",
+  "question": "Both buses leave together at 8:00. When do they next leave together?",
+  "answer": "8:36"
+ },
+ "treasure-trail": {
+  "title": "Treasure Trail",
+  "kind": "trail",
+  "question": "Follow the arrows from the flag. Which row and column do you reach?",
+  "answer": "row 2, column 3"
+ },
+ "fake-finder": {
+  "title": "Fake Finder",
+  "kind": "fake",
+  "question": "One of 20 coins is heavier. Fewest weighings to surely find it?",
+  "answer": "3"
+ },
+ "log-lengths": {
+  "title": "Log Lengths",
+  "kind": "logs",
+  "question": "Each cut takes 7 minutes. How long to saw a log into 6 pieces?",
+  "answer": "35"
+ },
+ "finish-fiasco": {
+  "title": "Finish Fiasco",
+  "kind": "finish",
+  "question": "Four runners, three clues. Who finished in second place?",
+  "answer": "Red"
+ },
+ "patio-perimeter": {
+  "title": "Patio Perimeter",
+  "kind": "patio",
+  "question": "How many meters of fence go all the way around this patio?",
+  "answer": "16"
+ },
+ "domino-drop": {
+  "title": "Domino Drop",
+  "kind": "domino",
+  "question": "One domino is missing from the set. Which one is it?",
+  "answer": "0 and 2"
+ },
+ "secret-steps": {
+  "title": "Secret Steps",
+  "kind": "steps",
+  "question": "A word is hiding in these letters. Can you find it?",
+  "answer": "VICTIM"
+ },
+ "tap-teamwork": {
+  "title": "Tap Teamwork",
+  "kind": "taps",
+  "question": "Both taps run at once. How many minutes until the tank is full?",
+  "answer": "4"
+ }
+}
