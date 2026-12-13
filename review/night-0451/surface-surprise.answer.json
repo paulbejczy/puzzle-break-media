@@ -1,5 +1,10 @@
 {
  "title": "Surface Surprise",
  "question": "A corner block is missing from this cube. How many unit squares cover the outside?",
- "answer": "54"
+ "answer": "54",
+ "decoy": "51: taking three squares off for the missing block",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original classical melody: oboe, piano, clarinet, strings, cello"
 }

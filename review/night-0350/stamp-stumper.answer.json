@@ -1,5 +1,10 @@
 {
  "title": "Stamp Stumper",
  "question": "You have endless 5- and 7-cent stamps. What is the largest total you can't make?",
- "answer": "23 cents"
+ "answer": "23 cents",
+ "decoy": "18: stopping before testing 23",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
 }

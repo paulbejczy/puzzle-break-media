@@ -1,5 +1,10 @@
 {
  "title": "Height Hunt",
  "question": "The cat and turtle swap places. How tall is the table?",
- "answer": "150 cm"
+ "answer": "150 cm",
+ "decoy": "170 cm: taking the longer measurement as the table",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original classical melody: oboe, piano, clarinet, strings, cello"
 }

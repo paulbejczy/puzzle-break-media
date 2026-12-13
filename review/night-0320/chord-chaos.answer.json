@@ -1,5 +1,10 @@
 {
  "title": "Chord Chaos",
  "question": "Lines join every pair of these 6 dots. How many pieces is the circle cut into?",
- "answer": "31"
+ "answer": "31",
+ "decoy": "32: following the doubling pattern 2, 4, 8, 16",
+ "difficulty": 4,
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
 }
