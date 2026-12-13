@@ -1,1 +1,5 @@
-{"title": "Square Share", "question": "Each square joins the midpoints outside. What is the area of the red square?", "answer": "12"}
+{
+ "title": "Square Share",
+ "question": "Each square's corners touch the midpoints of the square around it. Red area?",
+ "answer": "12"
+}
