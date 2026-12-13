@@ -1,0 +1,13 @@
+{
+ "title": "Cookie Countdown",
+ "question": "Three friends raid the jar in turn and 3 cookies are left. How many were there?",
+ "rule": "Each takes a share of what is left and then some more, always whole cookies.",
+ "answer": "44",
+ "decoy": "42: taking the third back before adding the 2",
+ "difficulty": 4,
+ "difficulty_basis": "the three turns have to be undone backwards, and each one in the right order",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

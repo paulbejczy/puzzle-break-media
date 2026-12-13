@@ -1,0 +1,13 @@
+{
+ "title": "Month Match",
+ "question": "How many people must be in a room to be sure that five share a birth month?",
+ "rule": "Nobody there was born in June, and at most two were born in December.",
+ "answer": "43",
+ "decoy": "49: using all twelve months and ignoring both facts about the room",
+ "difficulty": 3,
+ "difficulty_basis": "the worst case has to be rebuilt month by month with one month empty and one capped at two",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

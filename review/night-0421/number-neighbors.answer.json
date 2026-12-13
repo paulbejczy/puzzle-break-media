@@ -1,0 +1,13 @@
+{
+ "title": "Number Neighbors",
+ "question": "In how many ways can 45 be written as a sum of whole numbers in a row?",
+ "rule": "Use two or more numbers, all above zero, such as 22 and 23.",
+ "answer": "5",
+ "decoy": "6: also counting 45 standing on its own",
+ "difficulty": 4,
+ "difficulty_basis": "every possible length of the row has to be tested, including the long ones",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

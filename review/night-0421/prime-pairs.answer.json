@@ -1,0 +1,13 @@
+{
+ "title": "Prime Pairs",
+ "question": "In how many ways can 50 be split into three different prime numbers?",
+ "rule": "A prime number can be divided only by 1 and by itself.",
+ "answer": "5",
+ "decoy": "0: assuming that all three primes have to be odd",
+ "difficulty": 4,
+ "difficulty_basis": "three odd numbers cannot make an even total, so one prime is forced and the other two must then be hunted",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

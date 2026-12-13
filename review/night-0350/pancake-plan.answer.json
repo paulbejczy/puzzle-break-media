@@ -1,0 +1,13 @@
+{
+ "title": "Pancake Plan",
+ "question": "What is the fewest minutes it takes to cook seven pancakes on both sides?",
+ "rule": "The pan holds three at once, and each side needs two minutes.",
+ "answer": "10 minutes",
+ "decoy": "12 minutes: cooking them in three separate batches",
+ "difficulty": 3,
+ "difficulty_basis": "the pan must stay full, which means a pancake is set aside half cooked and finished later",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

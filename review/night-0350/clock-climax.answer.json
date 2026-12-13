@@ -1,0 +1,13 @@
+{
+ "title": "Clock Climax",
+ "question": "For how many minutes do the digits of this clock add up to exactly 20?",
+ "rule": "It is a 12-hour digital clock, watched from 1:00 to 12:59.",
+ "answer": "10",
+ "decoy": "4: counting only the times that start with 9",
+ "difficulty": 3,
+ "difficulty_basis": "every hour has its own missing amount, which the two minute digits must supply",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

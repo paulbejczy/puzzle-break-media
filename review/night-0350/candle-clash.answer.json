@@ -1,0 +1,13 @@
+{
+ "title": "Candle Clash",
+ "question": "After how many hours is one candle exactly twice as tall as the other?",
+ "rule": "Both are lit at the same moment and burn down evenly.",
+ "answer": "7 hours",
+ "decoy": "5 hours 20 minutes: finding when the two are equally tall",
+ "difficulty": 3,
+ "difficulty_basis": "both heights change at different speeds, and it must be worked out which candle ends up the taller one",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

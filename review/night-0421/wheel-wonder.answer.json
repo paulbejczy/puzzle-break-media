@@ -1,0 +1,13 @@
+{
+ "title": "Wheel Wonder",
+ "question": "Now 9 more cars pass the top. Which car is then at the very bottom?",
+ "rule": "The top numbers count upward as it turns, and car 5 is opposite car 19.",
+ "answer": "21",
+ "decoy": "7: that is the car at the top, not the one at the bottom",
+ "difficulty": 3,
+ "difficulty_basis": "the size of the wheel comes from the opposite pair, then the count wraps past the last car and is flipped across",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

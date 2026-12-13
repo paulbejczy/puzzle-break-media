@@ -1,0 +1,13 @@
+{
+ "title": "Gear Groups",
+ "question": "How many turns has the small gear made when all red dots are next back at the top?",
+ "rule": "The three gears start as shown, and the number on each is its count of teeth.",
+ "answer": "20",
+ "decoy": "5: working with only the large and the small gear",
+ "difficulty": 3,
+ "difficulty_basis": "the teeth passing are the same for all three, so the smallest shared multiple of three counts is needed",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

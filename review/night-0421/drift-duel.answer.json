@@ -1,0 +1,13 @@
+{
+ "title": "Drift Duel",
+ "question": "What time do both clocks show when they next agree with each other?",
+ "rule": "Both were set to 12:00. One gains 3 minutes each hour and the other loses 2.",
+ "answer": "7:12",
+ "decoy": "12:00: assuming they meet again where they began",
+ "difficulty": 4,
+ "difficulty_basis": "the faces agree once the gap reaches twelve hours, and then the time one of them shows must still be worked out",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

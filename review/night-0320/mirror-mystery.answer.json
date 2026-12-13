@@ -1,0 +1,13 @@
+{
+ "title": "Mirror Mystery",
+ "question": "This clock is seen in a mirror. What is the real time 145 minutes from now?",
+ "rule": "The picture shows the mirror image, so left and right are swapped.",
+ "answer": "11:50",
+ "decoy": "5:00: adding 145 minutes to the time the mirror shows",
+ "difficulty": 3,
+ "difficulty_basis": "the mirrored hands must first be turned back into the real time, then moved forward across the hour",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

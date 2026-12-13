@@ -1,0 +1,13 @@
+{
+ "title": "Peak Path",
+ "question": "What is the largest total you can collect from the top circle to the bottom row?",
+ "rule": "Each step goes down to one of the two circles just below.",
+ "answer": "34",
+ "decoy": "31: always stepping to the bigger number",
+ "difficulty": 3,
+ "difficulty_basis": "the biggest next number leads away from the best route, so totals have to be worked from the bottom up",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

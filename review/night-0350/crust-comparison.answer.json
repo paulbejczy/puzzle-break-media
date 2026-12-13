@@ -1,0 +1,13 @@
+{
+ "title": "Crust Comparison",
+ "question": "Which order gives you the most topping: A, B or C?",
+ "rule": "Every pizza has a bare crust one inch wide all around its edge.",
+ "answer": "B",
+ "decoy": "C: it has by far the most pizza in total, but also the most crust",
+ "difficulty": 3,
+ "difficulty_basis": "the crust must be taken off each diameter before the areas are squared and multiplied by the number of pizzas",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}
