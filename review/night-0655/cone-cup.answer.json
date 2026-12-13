@@ -1,5 +1,10 @@
 {
  "title": "Cone Cup",
  "question": "A pointed cup is filled to half height. What part of a full cup is that?",
- "answer": "1/8"
+ "answer": "1/8",
+ "decoy": "1/2: half as high taken as half as much",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original classical melody: flute, harp, oboe, strings, bass"
 }

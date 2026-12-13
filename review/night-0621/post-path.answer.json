@@ -1,5 +1,10 @@
 {
  "title": "Post Path",
  "question": "A vine climbs a post at an even slope. How long is the whole vine?",
- "answer": "20 m"
+ "answer": "20 m",
+ "decoy": "28 m: adding the height of the post to the four turns",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
 }

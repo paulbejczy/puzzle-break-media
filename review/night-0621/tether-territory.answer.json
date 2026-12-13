@@ -1,5 +1,10 @@
 {
  "title": "Tether Territory",
  "question": "A goat is tied to the corner of a barn. How much grass can the goat reach?",
- "answer": "12\u03c0 m\u00b2"
+ "answer": "12\u03c0 m\u00b2",
+ "decoy": "16\u03c0 m\u00b2: taking the whole circle",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original classical melody: flute, harp, oboe, strings, bass"
 }

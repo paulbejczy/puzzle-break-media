@@ -1,5 +1,10 @@
 {
  "title": "Lune Logic",
  "question": "Half circles sit on a right triangle. What is the total area of the gold moons?",
- "answer": "24 cm\u00b2"
+ "answer": "24 cm\u00b2",
+ "decoy": "12.5\u03c0 cm\u00b2: taking the area of the big half circle",
+ "difficulty": 4,
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original classical melody: flute, harp, oboe, strings, bass"
 }
