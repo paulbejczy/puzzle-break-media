@@ -2,5 +2,8 @@
  "title": "Molecule Match",
  "question": "Burn this molecule completely. How many oxygen pairs are needed?",
  "answer": "5",
- "science": true
+ "decoy": "3 pairs: counting only the carbon dioxide and forgetting the water",
+ "difficulty": 3,
+ "theme": "science",
+ "music": "unchanged detective-jazz bed (electronic re-scoring not done, see held_for_paul.md)"
 }

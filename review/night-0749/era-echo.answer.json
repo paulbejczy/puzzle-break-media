@@ -1,5 +1,9 @@
 {
  "title": "Era Echo",
  "question": "Count from 5 BC to AD 5. How many years go by?",
- "answer": "9 years"
+ "answer": "9 years",
+ "decoy": "10 years: counting a year zero that never existed",
+ "difficulty": 3,
+ "theme": "history",
+ "music": "unchanged detective-jazz bed (period instruments not done, see held_for_paul.md)"
 }

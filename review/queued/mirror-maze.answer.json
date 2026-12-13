@@ -1,0 +1,9 @@
+{
+ "title": "Mirror Maze",
+ "question": "A beam of light bounces through every mirror. Where does it leave the grid?",
+ "answer": "B",
+ "decoy": "D: reading straight up from the first bounce without tracing the later mirrors",
+ "difficulty": 4,
+ "theme": "science",
+ "music": "unchanged detective-jazz bed (electronic re-scoring not done, see held_for_paul.md)"
+}

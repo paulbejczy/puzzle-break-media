@@ -2,5 +2,8 @@
  "title": "Salt Solution",
  "question": "100 g of salt water is 99% water. Dry it to 98% water. What does it weigh?",
  "answer": "50 g",
- "theme": "science"
+ "decoy": "99 g: taking one gram off because the water drops by one percent",
+ "difficulty": 3,
+ "theme": "science",
+ "music": "unchanged detective-jazz bed (electronic re-scoring not done, see held_for_paul.md)"
 }

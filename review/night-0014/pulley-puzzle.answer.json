@@ -1,1 +1,9 @@
-{"title": "Pulley Puzzle", "question": "The crate weighs 120 pounds. How hard must you pull to hold it?", "answer": "30 lb", "science": true}
+{
+ "title": "Pulley Puzzle",
+ "question": "The crate weighs 120 pounds. How hard must you pull to hold it?",
+ "answer": "30 lb",
+ "decoy": "24 lb: counting the rope end you pull as a fifth supporting strand",
+ "difficulty": 3,
+ "theme": "science",
+ "music": "unchanged detective-jazz bed (electronic re-scoring not done, see held_for_paul.md)"
+}

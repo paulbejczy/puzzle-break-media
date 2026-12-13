@@ -2,5 +2,8 @@
  "title": "Crystal Count",
  "question": "A crystal is a 3 \u00d7 3 \u00d7 3 block of cubes. How many atoms are in the whole crystal?",
  "answer": "91",
- "theme": "science"
+ "decoy": "243: nine atoms times 27 cubes, counting shared corners again and again",
+ "difficulty": 3,
+ "theme": "science",
+ "music": "unchanged detective-jazz bed (electronic re-scoring not done, see held_for_paul.md)"
 }

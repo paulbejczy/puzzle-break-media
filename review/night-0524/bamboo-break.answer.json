@@ -1,5 +1,9 @@
 {
  "title": "Bamboo Break",
  "question": "A bamboo snaps. Its tip hits the ground. How high up is the break?",
- "answer": "4 m"
+ "answer": "4 m",
+ "decoy": "6 m: just taking the 3 m on the ground from the 9 m of bamboo",
+ "difficulty": 3,
+ "theme": "history",
+ "music": "unchanged detective-jazz bed (period instruments not done, see held_for_paul.md)"
 }
