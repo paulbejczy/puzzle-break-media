@@ -1,0 +1,7 @@
+{
+ "title": "Courier Circuit",
+ "question": "A courier must visit every stop. How short can the round trip be?",
+ "answer": "30 km",
+ "difficulty": 4,
+ "decoy": "always driving to the nearest stop, or going round the outer ring"
+}

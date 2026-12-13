@@ -1,0 +1,7 @@
+{
+ "title": "Guard Gaps",
+ "question": "Nine guards offer overnight shifts. What is the fewest you can hire?",
+ "answer": "3",
+ "difficulty": 3,
+ "decoy": "picking the longest shifts first"
+}
