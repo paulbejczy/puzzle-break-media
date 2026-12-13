@@ -4,6 +4,7 @@
  "answer": "50 g",
  "decoy": "99 g: taking one gram off because the water drops by one percent",
  "difficulty": 3,
+ "music": "detective-jazz melody: saw lead, polysynth, synth bass",
  "theme": "science",
- "music": "unchanged detective-jazz bed (electronic re-scoring not done, see held_for_paul.md)"
+ "category": "science"
 }

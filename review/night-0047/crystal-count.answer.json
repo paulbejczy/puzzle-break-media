@@ -4,6 +4,7 @@
  "answer": "91",
  "decoy": "243: nine atoms times 27 cubes, counting shared corners again and again",
  "difficulty": 3,
+ "music": "detective-jazz melody: saw lead, polysynth, synth bass",
  "theme": "science",
- "music": "unchanged detective-jazz bed (electronic re-scoring not done, see held_for_paul.md)"
+ "category": "science"
 }

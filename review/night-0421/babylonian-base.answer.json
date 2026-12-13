@@ -1,0 +1,10 @@
+{
+ "title": "Babylonian Base",
+ "question": "Babylon counted in groups of 60. What number is on this clay tablet?",
+ "answer": "7863",
+ "decoy": "1863: counting the left column as 600s instead of 3600s",
+ "difficulty": 3,
+ "theme": "history",
+ "category": "history",
+ "music": "detective-jazz melody: lyre, harp, reed pipes"
+}

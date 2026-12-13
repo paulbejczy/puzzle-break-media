@@ -1,5 +1,10 @@
 {
  "title": "Bee Bloodline",
  "question": "A male bee has a mother but no father. How many great-great-grandparents?",
- "answer": "5"
+ "answer": "5",
+ "decoy": "16: doubling every generation as for a human family",
+ "difficulty": 3,
+ "theme": "science",
+ "category": "science",
+ "music": "detective-jazz melody: saw lead, polysynth, synth bass"
 }

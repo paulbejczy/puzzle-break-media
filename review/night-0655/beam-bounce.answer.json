@@ -1,5 +1,10 @@
 {
  "title": "Beam Bounce",
  "question": "A laser shoots into a box of mirrors. At which letter does it come out?",
- "answer": "A"
+ "answer": "A",
+ "decoy": "the exit reached by turning the wrong way at one mirror",
+ "difficulty": 3,
+ "theme": "science",
+ "category": "science",
+ "music": "detective-jazz melody: calliope/saw lead, sweep pad, lead bass"
 }
