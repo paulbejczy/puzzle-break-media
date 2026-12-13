@@ -1,0 +1,7 @@
+{
+ "title": "Table Tactics",
+ "question": "Four teams finished their league. How did the two blue teams do?",
+ "answer": "draw",
+ "difficulty": 4,
+ "decoy": "assuming the team with more points won the match"
+}
