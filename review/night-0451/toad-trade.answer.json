@@ -1,5 +1,5 @@
 {
  "title": "Toad Trade",
- "question": "Green and orange toads must swap sides. What is the fewest moves?",
+ "question": "Green and orange toads must swap sides. What is the smallest number of moves?",
  "answer": "15"
 }
