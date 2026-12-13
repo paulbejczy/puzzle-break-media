@@ -1,5 +1,10 @@
 {
  "title": "Gallop Goal",
  "question": "A chess knight wants the far corner. What is the smallest number of moves?",
- "answer": "6 moves"
+ "answer": "6 moves",
+ "decoy": "5: dividing the distance by three squares and rounding up",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original classical melody: flute, harp, oboe, strings, bass"
 }

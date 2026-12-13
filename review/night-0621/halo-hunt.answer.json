@@ -1,5 +1,10 @@
 {
  "title": "Halo Hunt",
  "question": "A red line just touches the inner circle. What is the area of the gold ring?",
- "answer": "25\u03c0 cm\u00b2"
+ "answer": "25\u03c0 cm\u00b2",
+ "decoy": "100\u03c0 cm\u00b2: using the whole line as the radius",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original classical melody: oboe, piano, clarinet, strings, cello"
 }

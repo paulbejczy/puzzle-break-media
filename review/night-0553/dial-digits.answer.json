@@ -1,5 +1,10 @@
 {
  "title": "Dial Digits",
  "question": "These four dials show one meter reading. What number does the meter show?",
- "answer": "4536 units"
+ "answer": "4536 units",
+ "decoy": "5647 units: taking the next number on every dial instead of the one passed",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
 }

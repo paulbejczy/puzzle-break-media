@@ -1,5 +1,10 @@
 {
  "title": "Backpack Bounty",
  "question": "Your pack can carry 10 kg at most. What is the most value you can carry?",
- "answer": "$46"
+ "answer": "$46",
+ "decoy": "$44: taking the best value per kilogram first",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
 }

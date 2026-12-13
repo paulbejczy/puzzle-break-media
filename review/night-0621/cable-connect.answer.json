@@ -1,5 +1,10 @@
 {
  "title": "Cable Connect",
  "question": "Link all five houses with cable. What is the least cable you need?",
- "answer": "20 m"
+ "answer": "20 m",
+ "decoy": "22 m: linking the houses one after another in a single line",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
 }

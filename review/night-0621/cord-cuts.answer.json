@@ -1,5 +1,10 @@
 {
  "title": "Cord Cuts",
  "question": "A cord is folded in half three times. One cut in the middle: how many pieces?",
- "answer": "9"
+ "answer": "9",
+ "decoy": "8: one piece for each layer",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
 }

@@ -1,5 +1,10 @@
 {
  "title": "Fork Finder",
  "question": "It is X's turn in this tic-tac-toe game. Which move lets X force a win?",
- "answer": "top middle"
+ "answer": "top middle",
+ "decoy": "the center: the usual best square",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
 }

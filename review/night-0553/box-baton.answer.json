@@ -1,5 +1,10 @@
 {
  "title": "Box Baton",
  "question": "This closed box is measured inside. How long a stick can fit in it?",
- "answer": "13 cm"
+ "answer": "13 cm",
+ "decoy": "12.6 cm: using only the diagonal of one face",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original classical melody: oboe, piano, clarinet, strings, cello"
 }
