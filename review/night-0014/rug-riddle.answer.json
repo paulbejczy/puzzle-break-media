@@ -1,0 +1,13 @@
+{
+ "title": "Rug Riddle",
+ "question": "Three rugs lie on a tiled floor. How many tiles do they cover altogether?",
+ "rule": "A tile under two or three rugs counts only once.",
+ "answer": "47",
+ "decoy": "61: adding the three rug areas",
+ "difficulty": 3,
+ "difficulty_basis": "adding the three areas overcounts; three overlaps and their shared middle must be handled",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

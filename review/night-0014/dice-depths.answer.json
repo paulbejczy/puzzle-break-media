@@ -1,0 +1,13 @@
+{
+ "title": "Dice Depths",
+ "question": "Walk around this stack. How many dots can you see on its sides and top?",
+ "rule": "Opposite faces of a die add up to 7.",
+ "answer": "89",
+ "decoy": "47: doubling the faces in view instead of using pairs of opposite faces",
+ "difficulty": 3,
+ "difficulty_basis": "the hidden sides never need counting: each die shows two opposite pairs, 14 dots, plus the one top face",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

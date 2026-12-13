@@ -1,0 +1,13 @@
+{
+ "title": "Word Wizard",
+ "question": "Follow the four steps in order. Which word do you end with?",
+ "rule": "Each step starts from the result of the step before.",
+ "answer": "STRAIT",
+ "decoy": "TATSRI: doing the first two steps in the wrong order",
+ "difficulty": 3,
+ "difficulty_basis": "four letter moves must be held in mind in the right order; the middle results are not words",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

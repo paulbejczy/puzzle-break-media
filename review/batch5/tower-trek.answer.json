@@ -1,0 +1,13 @@
+{
+ "title": "Tower Trek",
+ "question": "Move the whole tower to the right-hand peg. What is the fewest number of moves?",
+ "rule": "A disc moves only to the peg next door, and never onto a smaller disc.",
+ "answer": "80",
+ "decoy": "15: the usual answer when discs may jump straight across",
+ "difficulty": 4,
+ "difficulty_basis": "no disc may skip the middle peg, so the count triples with each disc instead of doubling",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

@@ -1,0 +1,13 @@
+{
+ "title": "Vowel Vanish",
+ "question": "Which well-known saying is hiding here?",
+ "rule": "Every A, E, I, O and U has been taken out, and the spaces have moved.",
+ "answer": "Every cloud has a silver lining",
+ "decoy": "a saying read block by block: the blocks look like words but are not",
+ "difficulty": 3,
+ "difficulty_basis": "the groups of four hide where the real words begin and end, so the saying has to be rebuilt letter by letter",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

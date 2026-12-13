@@ -1,0 +1,13 @@
+{
+ "title": "Queen's Quest",
+ "question": "How many empty squares can neither queen reach in one move?",
+ "rule": "Queens move straight or diagonally and cannot jump over any piece.",
+ "answer": "26",
+ "decoy": "18: letting the queens see through the pawns",
+ "difficulty": 4,
+ "difficulty_basis": "every empty square must be tested against eight lines from two queens, and pawns block the lines behind them",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

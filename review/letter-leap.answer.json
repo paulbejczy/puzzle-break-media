@@ -1,0 +1,13 @@
+{
+ "title": "Letter Leap",
+ "question": "Which letter comes next in this sequence?",
+ "rule": "After Z the alphabet starts again at A.",
+ "answer": "K",
+ "decoy": "I: repeating the jump of nine instead of making it bigger",
+ "difficulty": 3,
+ "difficulty_basis": "the jumps grow 3, 5, 7, 9, 11 and the last one runs off the end of the alphabet",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

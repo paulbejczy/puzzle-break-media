@@ -1,0 +1,13 @@
+{
+ "title": "Pricey Pencil",
+ "question": "Each tag shows the price of two things together. What does the eraser cost?",
+ "rule": "Each thing costs the same on every tag.",
+ "answer": "60 cents",
+ "decoy": "$1.20: adding the two prices with the eraser and forgetting to halve the difference",
+ "difficulty": 3,
+ "difficulty_basis": "three pairs must be combined: add the two with the eraser, take away the third, then halve",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

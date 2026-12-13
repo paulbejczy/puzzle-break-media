@@ -1,0 +1,13 @@
+{
+ "title": "Time Twist",
+ "question": "This clock is seen in a mirror. What is the real time 2 hours and 45 minutes later?",
+ "rule": "The clock has no numbers, and the mirror swaps left and right.",
+ "answer": "10:20",
+ "decoy": "7:10: adding the time to what the mirror shows",
+ "difficulty": 3,
+ "difficulty_basis": "first flip the clock back to the real time, then add 2 hours 45 minutes",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

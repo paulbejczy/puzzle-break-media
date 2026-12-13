@@ -1,0 +1,13 @@
+{
+ "title": "Word Weirdo",
+ "question": "Seven of these words share a secret. Which word does not belong?",
+ "rule": "The secret is in the letters, not in the meaning.",
+ "answer": "ALMOND",
+ "decoy": "CHINTZ: it is the unusual word, yet it follows the secret",
+ "difficulty": 4,
+ "difficulty_basis": "the shared property (letters in alphabetical order) is invisible from meaning, and the odd word breaks it only at its last letter",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

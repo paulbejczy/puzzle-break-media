@@ -1,0 +1,13 @@
+{
+ "title": "Queue Quandary",
+ "question": "What is the smallest number of people that can be in this line?",
+ "rule": "Mia is 7th from the front. Ben is 9th from the back. Exactly 4 people stand between them.",
+ "answer": "10",
+ "decoy": "20: assuming that Mia is ahead of Ben",
+ "difficulty": 4,
+ "difficulty_basis": "the two can stand in either order, and the overlapping order gives a much shorter line",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

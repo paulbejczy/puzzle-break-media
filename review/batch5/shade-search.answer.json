@@ -1,0 +1,13 @@
+{
+ "title": "Shade Search",
+ "question": "One tile breaks the smooth change of shade. In which row and column is it?",
+ "rule": "Count rows from the top and columns from the left.",
+ "answer": "row 3, column 4",
+ "decoy": "row 6, column 6: picking the darkest corner tile, which is only the end of the smooth change",
+ "difficulty": 3,
+ "difficulty_basis": "the tiles darken step by step, so the odd one cannot be found by comparing with one fixed colour; each tile must be compared with its neighbours",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

@@ -1,0 +1,13 @@
+{
+ "title": "Switch Sequence",
+ "question": "Which lamps must you press once so that all seven are lit?",
+ "rule": "Pressing a lamp flips it and the lamps directly beside it.",
+ "answer": "1, 2, 3, 4, 5 and 7",
+ "decoy": "2, 3, 4, 7: simply pressing every dark lamp",
+ "difficulty": 4,
+ "difficulty_basis": "pressing every dark lamp fails, because each press also flips its neighbours; the presses have to be worked out from one end",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

@@ -1,0 +1,13 @@
+{
+ "title": "Scales Showdown",
+ "question": "Both scales balance. How many squares balance four triangles and two circles?",
+ "rule": "The same shape always has the same weight.",
+ "answer": "13 squares",
+ "decoy": "10 squares: treating one circle as if it weighed the same as one square",
+ "difficulty": 3,
+ "difficulty_basis": "the circle must be converted first (two circles are three squares), then the triangle, then added up",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}
