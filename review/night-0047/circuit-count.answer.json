@@ -2,5 +2,8 @@
  "title": "Circuit Count",
  "question": "Four switches, A to D, feed one bulb. How many settings light the bulb?",
  "answer": "5",
- "theme": "science"
+ "decoy": "10: counting the A, B, C paths and forgetting that D must be closed",
+ "difficulty": 3,
+ "theme": "science",
+ "music": "unchanged detective-jazz bed (electronic re-scoring not done, see held_for_paul.md)"
 }

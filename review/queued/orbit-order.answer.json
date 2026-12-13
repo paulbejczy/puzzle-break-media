@@ -1,0 +1,9 @@
+{
+ "title": "Orbit Order",
+ "question": "Three planets circle their own rings at different speeds. After how many seconds are all three on their top ticks together?",
+ "answer": "58",
+ "decoy": "the first time only two planets reach their top ticks together",
+ "difficulty": 4,
+ "theme": "science",
+ "music": "unchanged detective-jazz bed (electronic re-scoring not done, see held_for_paul.md)"
+}

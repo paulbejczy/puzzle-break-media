@@ -1,0 +1,9 @@
+{
+ "title": "Rotor Riddle",
+ "question": "Every row obeys the same hidden rule. Which dial completes the grid?",
+ "answer": "C",
+ "decoy": "the dial that shows a matching angle but turns at the wrong speed",
+ "difficulty": 5,
+ "theme": "general",
+ "music": "unchanged detective-jazz bed"
+}
