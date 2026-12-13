@@ -1,0 +1,5 @@
+{
+ "title": "Crew Costs",
+ "question": "Give each worker exactly one job. What is the lowest total price?",
+ "answer": "$9"
+}
