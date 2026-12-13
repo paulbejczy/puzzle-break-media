@@ -1,5 +1,5 @@
 {
  "title": "Flip Fix",
- "question": "Sort this pancake stack, smallest on top. What is the fewest flips?",
+ "question": "Sort this pancake stack, smallest on top. What is the smallest number of flips?",
  "answer": "4"
 }
