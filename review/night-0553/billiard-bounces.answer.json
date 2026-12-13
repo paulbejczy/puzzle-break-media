@@ -1,5 +1,10 @@
 {
  "title": "Billiard Bounces",
  "question": "A ball leaves a corner at 45 degrees. How many bounces until it hits a corner?",
- "answer": "6"
+ "answer": "6",
+ "decoy": "8: adding the two side lengths of the table",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original classical melody: flute, harp, oboe, strings, bass"
 }

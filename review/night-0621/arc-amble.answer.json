@@ -1,5 +1,10 @@
 {
  "title": "Arc Amble",
  "question": "Every bump is an exact half circle. How long is the blue wavy path?",
- "answer": "6\u03c0 m"
+ "answer": "6\u03c0 m",
+ "decoy": "12 m: taking the path to be as long as the straight line",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
 }

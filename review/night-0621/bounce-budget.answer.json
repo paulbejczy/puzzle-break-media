@@ -1,5 +1,10 @@
 {
  "title": "Bounce Budget",
  "question": "A ball drops, bounces and drops again. How far has it gone at its 5th landing?",
- "answer": "46 m"
+ "answer": "46 m",
+ "decoy": "31 m: counting only the drops",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original classical melody: flute, harp, oboe, strings, bass"
 }

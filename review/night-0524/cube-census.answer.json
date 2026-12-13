@@ -1,5 +1,10 @@
 {
  "title": "Cube Census",
  "question": "This block is built from small cubes. How many cubes of any size does it hold?",
- "answer": "36"
+ "answer": "36",
+ "decoy": "27: counting only the smallest cubes",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
 }
