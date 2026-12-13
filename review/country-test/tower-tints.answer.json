@@ -1,0 +1,14 @@
+{
+ "title": "Tower Tints",
+ "question": "Delambre flags his French survey towers. Can you use the fewest colors?",
+ "answer": "4",
+ "difficulty": 3,
+ "decoy": "3, because no two neighbouring outer towers look like they need more",
+ "theme": "history",
+ "country_story": true,
+ "country": "France",
+ "fun_fact": "In 1792–1798, Delambre and Méchain measured Dunkirk to Barcelona to help define the meter.",
+ "fun_fact_source": "https://en.wikipedia.org/wiki/Arc_measurement_of_Delambre_and_M%C3%A9chain",
+ "fun_fact_claim": "Delambre and Méchain measured the Paris meridian arc between Dunkirk and Barcelona in 1792–1798; it was part of the basis for the original metre (meter).",
+ "music_style": "original late-18th-century French classical piece: fortepiano-style piano, oboe and strings"
+}
