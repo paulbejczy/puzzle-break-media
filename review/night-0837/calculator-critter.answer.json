@@ -1,6 +1,6 @@
 {
  "title": "Calculator Critter",
- "question": "Turn this screen upside down. Which animal does it spell?",
+ "question": "Find the number, then flip the screen. Which animal does it spell?",
  "answer": "goose",
- "difficulty": 2
+ "difficulty": 3
 }
