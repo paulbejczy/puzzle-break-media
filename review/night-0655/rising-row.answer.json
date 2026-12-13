@@ -1,5 +1,5 @@
 {
  "title": "Rising Row",
- "question": "Keep cards that only get bigger. What is the most cards you can keep?",
+ "question": "Keep cards that only get bigger. How many cards can you keep at most?",
  "answer": "5"
 }
