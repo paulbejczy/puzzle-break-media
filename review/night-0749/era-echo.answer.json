@@ -4,7 +4,7 @@
  "answer": "9 years",
  "decoy": "10 years: counting a year zero that never existed",
  "difficulty": 3,
- "music": "detective-jazz melody: piano, vibraphone, walking bass, pizzicato, brushed ride",
- "theme": "history",
- "category": "history"
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "category": "history",
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
 }

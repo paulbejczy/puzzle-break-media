@@ -3,5 +3,8 @@
  "question": "Water pours down this pipe fountain. How much reaches bucket B?",
  "answer": "27 L",
  "difficulty": 3,
- "decoy": "an equal quarter for every bucket"
+ "decoy": "an equal quarter for every bucket",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original classical melody: oboe, piano, clarinet, strings, cello"
 }

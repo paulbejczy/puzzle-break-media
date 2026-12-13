@@ -3,5 +3,8 @@
  "question": "This lift has only two buttons. What is the fewest number of presses?",
  "answer": "15",
  "difficulty": 3,
- "decoy": "stopping at three presses up, which reaches floor 27, close to 23 but not on it"
+ "decoy": "stopping at three presses up, which reaches floor 27, close to 23 but not on it",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original classical melody: oboe, piano, clarinet, strings, cello"
 }

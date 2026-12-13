@@ -3,5 +3,8 @@
  "question": "Seven friends line up for tickets. How many are sold when Dee is done?",
  "answer": "20",
  "difficulty": 3,
- "decoy": "7 times 4 = 28, or adding the first four numbers"
+ "decoy": "7 times 4 = 28, or adding the first four numbers",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
 }

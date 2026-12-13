@@ -3,5 +3,8 @@
  "question": "You know the price for eight days. What is the most two trades can earn?",
  "answer": "$18",
  "difficulty": 3,
- "decoy": "one trade from the lowest to the highest price"
+ "decoy": "one trade from the lowest to the highest price",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
 }
