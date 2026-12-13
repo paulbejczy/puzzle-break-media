@@ -2,5 +2,9 @@
  "title": "Gate Goods",
  "question": "A trader walks through three city gates. How many figs did he start with?",
  "answer": "22",
- "theme": "history"
+ "decoy": "8: doubling the last fig at each gate and forgetting the extra fig",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original classical melody: oboe, piano, clarinet, strings, cello"
 }

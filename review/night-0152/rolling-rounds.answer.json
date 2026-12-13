@@ -1,5 +1,10 @@
 {
  "title": "Rolling Rounds",
  "question": "A coin rolls once around a twin coin. How many full turns does it make?",
- "answer": "2"
+ "answer": "2",
+ "decoy": "1: equal coins, so one turn",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
 }

@@ -1,5 +1,10 @@
 {
  "title": "Stone Strategy",
  "question": "21 stones. Take 1, 2, or 3 each turn. How many do you take first to surely win?",
- "answer": "1"
+ "answer": "1",
+ "decoy": "3: taking as many stones as allowed",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original classical melody: flute, harp, oboe, strings, bass"
 }

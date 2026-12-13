@@ -1,5 +1,10 @@
 {
  "title": "Pip Parade",
  "question": "A full domino set runs 0-0 to 6-6. How many dots are on the whole set?",
- "answer": "168"
+ "answer": "168",
+ "decoy": "147: counting each number seven times instead of eight",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original classical melody: flute, harp, oboe, strings, bass"
 }

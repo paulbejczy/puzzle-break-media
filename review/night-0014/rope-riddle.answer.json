@@ -1,1 +1,10 @@
-{"title": "Rope Riddle", "question": "A folded rope is cut on both lines. How many separate pieces do you get?", "answer": "9"}
+{
+ "title": "Rope Riddle",
+ "question": "A folded rope is cut on both lines. How many separate pieces do you get?",
+ "answer": "9",
+ "decoy": "8: counting the cuts instead of the pieces",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
+}

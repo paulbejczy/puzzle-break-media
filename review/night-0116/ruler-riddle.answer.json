@@ -1,5 +1,10 @@
 {
  "title": "Ruler Riddle",
  "question": "A ruler has marks only at 0, 1, 4, 9, 11. How many different lengths can it show?",
- "answer": "10"
+ "answer": "10",
+ "decoy": "11: assuming every length from 1 to 11 can be shown",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original classical melody: oboe, piano, clarinet, strings, cello"
 }
