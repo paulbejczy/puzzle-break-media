@@ -1,7 +1,7 @@
 {
  "title": "Paper Punch",
  "question": "How many holes are in the top-left quarter when it is unfolded?",
- "answer": "A",
+ "answer": "4",
  "decoy": "2: counting only the two punched holes and forgetting that every fold multiplies them",
  "difficulty": 3,
  "theme": "general",
