@@ -2,5 +2,6 @@
  "title": "Lift Logic",
  "question": "This lift has only two buttons. What is the fewest number of presses?",
  "answer": "15",
- "difficulty": 3
+ "difficulty": 3,
+ "decoy": "stopping at three presses up, which reaches floor 27, close to 23 but not on it"
 }
