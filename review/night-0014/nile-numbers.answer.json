@@ -6,5 +6,6 @@
  "difficulty": 3,
  "theme": "history",
  "category": "history",
- "music": "detective-jazz melody: harp, sistrum, reed flute, frame drum"
+ "music": "original classical melody: harp, sistrum, reed flute, frame drum",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: harp, sistrum, reed flute, frame drum"
 }

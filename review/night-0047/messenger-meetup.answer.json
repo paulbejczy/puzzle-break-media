@@ -1,10 +1,11 @@
 {
  "title": "Messenger Meetup",
- "question": "Two Roman couriers ride to meet. Hours after blue starts until they meet?",
+ "question": "Two Roman couriers ride to meet. How many hours until they meet?",
  "answer": "5",
  "decoy": "7: counting from the moment the red rider left",
  "difficulty": 3,
  "theme": "history",
  "category": "history",
- "music": "detective-jazz melody: cornu horns, tibia pipes, cithara, frame drum"
+ "music": "original classical melody: cornu horns, tibia pipes, cithara, frame drum",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: cornu horns, tibia pipes, cithara, frame drum"
 }

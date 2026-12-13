@@ -1,10 +1,11 @@
 {
  "title": "Olympic Order",
- "question": "Games every 4 years, from 776 BC. In which year fell the 200th?",
+ "question": "Olympia held Games every 4 years. The 1st was 776 BC. When was the 200th?",
  "answer": "AD 21",
  "decoy": "AD 20: counting a year zero that never existed",
  "difficulty": 3,
  "theme": "history",
  "category": "history",
- "music": "detective-jazz melody: aulos, lyre/kithara, frame drum"
+ "music": "original classical melody: aulos, lyre/kithara, frame drum",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: aulos, lyre/kithara, frame drum"
 }

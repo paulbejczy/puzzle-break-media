@@ -4,7 +4,8 @@
  "answer": "A",
  "decoy": "the exit reached by turning the wrong way at one mirror",
  "difficulty": 3,
- "theme": "science",
  "category": "science",
- "music": "detective-jazz melody: calliope/saw lead, sweep pad, lead bass"
+ "music": "original classical melody: oboe, harp, celesta, strings",
+ "theme": "science",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: oboe, harp, celesta, strings"
 }
