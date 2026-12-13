@@ -1,0 +1,9 @@
+{
+ "title": "Banana Banner",
+ "question": "Six letter tiles spell a fruit. How many different rows can they make?",
+ "answer": "60",
+ "difficulty": 3,
+ "decoy": "720, treating every tile as different",
+ "category": "general",
+ "music": "hotel: modern detective jazz"
+}

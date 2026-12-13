@@ -1,0 +1,9 @@
+{
+ "title": "Hands Hunt",
+ "question": "Watch the hands of a normal clock. How often do they make a right angle?",
+ "answer": "44",
+ "difficulty": 3,
+ "decoy": "48, twice every hour",
+ "category": "general",
+ "music": "hotel: modern detective jazz"
+}

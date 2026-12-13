@@ -1,0 +1,9 @@
+{
+ "title": "Drone Dash",
+ "question": "A drone shuttles between two probes. How far has it flown when they meet?",
+ "answer": "900 km",
+ "difficulty": 3,
+ "decoy": "600 km, the starting gap",
+ "category": "science",
+ "music": "sci-space: crystal and pad synths, synth bass"
+}

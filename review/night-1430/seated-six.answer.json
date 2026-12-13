@@ -1,0 +1,9 @@
+{
+ "title": "Seated Six",
+ "question": "Six friends sit at a round table. How many seatings keep two apart?",
+ "answer": "72",
+ "difficulty": 4,
+ "decoy": "480, counting turned tables as different",
+ "category": "general",
+ "music": "hotel: modern detective jazz"
+}

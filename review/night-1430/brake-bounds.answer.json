@@ -1,0 +1,9 @@
+{
+ "title": "Brake Bounds",
+ "question": "A car brakes from two speeds. How far does the fast one need?",
+ "answer": "90 m",
+ "difficulty": 3,
+ "decoy": "60 m, three times as far for three times the speed",
+ "category": "science",
+ "music": "sci-physics: calliope/saw lead, sweep pad, lead bass"
+}
