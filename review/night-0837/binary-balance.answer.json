@@ -1,0 +1,6 @@
+{
+ "title": "Binary Balance",
+ "question": "Fill the grid with zeros and ones. What does the gold row read?",
+ "answer": "011001",
+ "difficulty": 4
+}
