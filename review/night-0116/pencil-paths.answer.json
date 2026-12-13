@@ -1,5 +1,10 @@
 {
  "title": "Pencil Paths",
  "question": "Draw this window grid with a pencil. What is the fewest strokes you need?",
- "answer": "4"
+ "answer": "4",
+ "decoy": "8: drawing one stroke for every straight line",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original classical melody: oboe, piano, clarinet, strings, cello"
 }

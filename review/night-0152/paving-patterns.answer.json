@@ -1,5 +1,10 @@
 {
  "title": "Paving Patterns",
  "question": "A 2 by 6 path is paved with 2 by 1 slabs. How many different patterns are there?",
- "answer": "13"
+ "answer": "13",
+ "decoy": "8: the count for a path that is one square shorter",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original classical melody: flute, harp, oboe, strings, bass"
 }

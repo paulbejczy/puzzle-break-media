@@ -1,5 +1,10 @@
 {
  "title": "Hand Hugs",
  "question": "Noon to midnight: how many times do the hour and minute hands meet?",
- "answer": "11"
+ "answer": "11",
+ "decoy": "12: one meeting for every hour",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
 }

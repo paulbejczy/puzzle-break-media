@@ -1,5 +1,10 @@
 {
  "title": "Spider Shortcut",
  "question": "A spider walks on a box 12 by 3 by 2 ft. Shortest walk to the far corner?",
- "answer": "13 ft"
+ "answer": "13 ft",
+ "decoy": "17 ft: walking along the three edges",
+ "difficulty": 4,
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original classical melody: oboe, piano, clarinet, strings, cello"
 }

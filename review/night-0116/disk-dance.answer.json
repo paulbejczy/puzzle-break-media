@@ -1,5 +1,10 @@
 {
  "title": "Disk Dance",
  "question": "Move the whole tower to the right peg. What is the fewest number of moves?",
- "answer": "15"
+ "answer": "15",
+ "decoy": "8: allowing two moves for each of the four disks",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
 }

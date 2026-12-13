@@ -1,1 +1,10 @@
-{"title": "Bulb Binary", "question": "Each lit bulb adds its own amount. What number does the last row show?", "answer": "14"}
+{
+ "title": "Bulb Binary",
+ "question": "Each lit bulb adds its own amount. What number does the last row show?",
+ "answer": "14",
+ "decoy": "3: counting the lit bulbs instead of adding their values",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
+}

@@ -1,5 +1,10 @@
 {
  "title": "Bookworm Burrow",
  "question": "A worm eats from page 1 of Volume 1 to the last page of Volume 3. How far?",
- "answer": "6 cm"
+ "answer": "6 cm",
+ "decoy": "15 cm: letting the worm pass through all three whole books",
+ "difficulty": 4,
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original classical melody: flute, harp, oboe, strings, bass"
 }

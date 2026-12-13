@@ -1,5 +1,10 @@
 {
  "title": "Zero Zone",
  "question": "Multiply 1 x 2 x 3 x ... x 25. How many zeros does the result end in?",
- "answer": "6"
+ "answer": "6",
+ "decoy": "5: counting 25 as only one factor of five",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
 }
