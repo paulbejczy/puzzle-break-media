@@ -3,5 +3,8 @@
  "question": "Nine guards offer overnight shifts. What is the fewest you can hire?",
  "answer": "3",
  "difficulty": 3,
- "decoy": "picking the longest shifts first"
+ "decoy": "picking the longest shifts first",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
 }

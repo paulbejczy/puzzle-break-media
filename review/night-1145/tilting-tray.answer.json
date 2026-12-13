@@ -3,5 +3,8 @@
  "question": "Tilt this tray five times. Where does the red ball stop?",
  "answer": "A5",
  "difficulty": 4,
- "decoy": "following the red ball alone and ignoring the blue balls"
+ "decoy": "following the red ball alone and ignoring the blue balls",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original classical melody: flute, harp, oboe, strings, bass"
 }

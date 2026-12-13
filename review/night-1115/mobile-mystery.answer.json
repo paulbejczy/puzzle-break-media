@@ -3,5 +3,8 @@
  "question": "Only one weight here is labeled. How heavy is the gold star?",
  "answer": "6 kg",
  "difficulty": 4,
- "decoy": "treating the two sides of a bar as equal weights"
+ "decoy": "treating the two sides of a bar as equal weights",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
 }

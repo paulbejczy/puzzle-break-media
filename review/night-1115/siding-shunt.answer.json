@@ -3,5 +3,8 @@
  "question": "Six train cars pass a dead-end track. In what order do they reach the exit?",
  "answer": "3 2 5 6 4 1",
  "difficulty": 3,
- "decoy": "1 2 3 4 5 6, the arrival order"
+ "decoy": "1 2 3 4 5 6, the arrival order",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original classical melody: oboe, piano, clarinet, strings, cello"
 }
