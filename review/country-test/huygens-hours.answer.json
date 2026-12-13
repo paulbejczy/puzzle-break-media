@@ -1,0 +1,14 @@
+{
+ "title": "Huygens Hours",
+ "question": "Huygens tests two clocks in The Hague. Can you call their next match?",
+ "answer": "4:30",
+ "difficulty": 3,
+ "decoy": "12:00, assuming both clocks return to noon together",
+ "theme": "history",
+ "country_story": true,
+ "country": "Netherlands",
+ "fun_fact": "In 1656, Huygens invented the pendulum clock, cutting daily error from minutes to seconds.",
+ "fun_fact_source": "https://www.historyofinformation.com/detail.php?entryid=3506",
+ "fun_fact_claim": "In 1656 Huygens invented the pendulum clock; it reduced the loss of time from about 15 minutes to about 15 seconds per day.",
+ "music_style": "original Dutch-baroque piece: harpsichord, recorder and viol (cello), 17th century"
+}
