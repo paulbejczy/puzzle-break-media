@@ -1,0 +1,7 @@
+{
+ "title": "Tilting Tray",
+ "question": "Tilt this tray five times. Where does the red ball stop?",
+ "answer": "A5",
+ "difficulty": 4,
+ "decoy": "following the red ball alone and ignoring the blue balls"
+}

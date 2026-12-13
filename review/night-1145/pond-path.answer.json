@@ -1,0 +1,7 @@
+{
+ "title": "Pond Path",
+ "question": "A frog crosses this number pond. What is the fewest jumps to the end?",
+ "answer": "8",
+ "difficulty": 4,
+ "decoy": "always jumping toward the end square"
+}

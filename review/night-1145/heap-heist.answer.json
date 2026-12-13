@@ -1,0 +1,7 @@
+{
+ "title": "Heap Heist",
+ "question": "Your move in this stone game. Which single move wins for sure?",
+ "answer": "take 6 from heap C",
+ "difficulty": 4,
+ "decoy": "emptying the biggest heap"
+}
