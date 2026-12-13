@@ -1,0 +1,13 @@
+{
+ "title": "Pizza Portions",
+ "question": "All the topped slices are put together. How much pizza is that?",
+ "rule": "Each pizza is cut into equal slices.",
+ "answer": "2 and 5/8 pizzas",
+ "decoy": "13 slices: counting slices without caring about their size",
+ "difficulty": 3,
+ "difficulty_basis": "four different slice sizes force a common denominator",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

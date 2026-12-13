@@ -1,0 +1,13 @@
+{
+ "title": "Lamp Logic",
+ "question": "Dim lamps count once and bright lamps count twice. What number is shown?",
+ "rule": "The last lamp is worth 1, and each lamp is worth three times the one on its right.",
+ "answer": "178",
+ "decoy": "41: doubling from lamp to lamp instead of tripling",
+ "difficulty": 3,
+ "difficulty_basis": "powers of three must be built up and weighted by brightness",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

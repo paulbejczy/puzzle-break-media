@@ -1,0 +1,13 @@
+{
+ "title": "Bead Brigade",
+ "question": "The necklace pattern keeps growing. How many blue beads are in the first 60?",
+ "rule": "The pattern carries on after bead 14 in the same way.",
+ "answer": "9",
+ "decoy": "10: counting the blue bead that would sit just after bead 60",
+ "difficulty": 3,
+ "difficulty_basis": "the gold runs grow by one, so blue beads land at 2, 5, 9, 14 and onward",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

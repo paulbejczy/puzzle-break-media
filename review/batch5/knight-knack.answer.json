@@ -1,0 +1,13 @@
+{
+ "title": "Knight Knack",
+ "question": "What is the fewest jumps the knight needs to reach the flag?",
+ "rule": "It jumps in an L shape and may not land on a crate.",
+ "answer": "6",
+ "decoy": "4: the count on an empty board, forgetting the crates",
+ "difficulty": 4,
+ "difficulty_basis": "the shortest route has to be searched past crates; the obvious first jumps lead to dead ends",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

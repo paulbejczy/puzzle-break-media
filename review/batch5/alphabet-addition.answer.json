@@ -1,0 +1,13 @@
+{
+ "title": "Alphabet Addition",
+ "question": "Each word has a secret value. What is HULK worth?",
+ "rule": "Every letter is always worth the same amount.",
+ "answer": "56",
+ "decoy": "52: numbering the letters forwards, with A worth 1",
+ "difficulty": 3,
+ "difficulty_basis": "the letter values have to be discovered from the examples: the alphabet is numbered from Z = 1 up to A = 26",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

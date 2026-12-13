@@ -1,0 +1,13 @@
+{
+ "title": "Floating Figures",
+ "question": "How many gold circles touch at least one red triangle?",
+ "rule": "Touching means side by side or corner to corner.",
+ "answer": "6",
+ "decoy": "2: forgetting that corners count as touching",
+ "difficulty": 3,
+ "difficulty_basis": "every gold circle must be checked against all of its neighbours, including diagonals, with red squares and circles as look-alikes",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

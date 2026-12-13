@@ -1,0 +1,13 @@
+{
+ "title": "Magic Matrix",
+ "question": "Which number belongs in the gold square?",
+ "rule": "Every row, every column and both diagonals add up to 42.",
+ "answer": "8",
+ "decoy": "31: putting everything missing from the gold row into the gold square",
+ "difficulty": 3,
+ "difficulty_basis": "several empty cells must be filled in a chain before the gold square is fixed",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

@@ -1,0 +1,13 @@
+{
+ "title": "Pair Pursuit",
+ "question": "Which three of these numbers add up to exactly 200?",
+ "rule": "Only one set of three works.",
+ "answer": "36, 81 and 83",
+ "decoy": "36, 81 and 93: it looks right but adds up to 210",
+ "difficulty": 3,
+ "difficulty_basis": "many trios land close to the total, so the last digits and sizes both have to be checked",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

@@ -1,0 +1,13 @@
+{
+ "title": "Dice Detective",
+ "question": "Five dice are stacked. What number is on the very bottom face?",
+ "rule": "Where two dice touch, the two faces add up to 8. Opposite faces add up to 7.",
+ "answer": "2",
+ "decoy": "6: taking the face opposite the top and ignoring the joins",
+ "difficulty": 3,
+ "difficulty_basis": "the value has to be chased down through four joins, using both rules at each die",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

@@ -1,0 +1,13 @@
+{
+ "title": "Pyramid Puzzle",
+ "question": "What number belongs in the gold block?",
+ "rule": "Each block is the sum of the two blocks right below it.",
+ "answer": "9",
+ "decoy": "24: simply subtracting the numbers shown",
+ "difficulty": 4,
+ "difficulty_basis": "adding upward is impossible; the two empty bottom blocks must be worked out from the top and a middle block together",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

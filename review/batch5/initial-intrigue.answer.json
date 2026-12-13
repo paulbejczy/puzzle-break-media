@@ -1,0 +1,13 @@
+{
+ "title": "Initial Intrigue",
+ "question": "Each letter stands for a number. Which letter comes next?",
+ "rule": "Each letter is the first letter of a number word, and the numbers grow in a special way.",
+ "answer": "S",
+ "decoy": "E: counting upward and reaching for Eight",
+ "difficulty": 4,
+ "difficulty_basis": "the numbers are the squares 1, 4, 9 and onward, hidden behind their first letters",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

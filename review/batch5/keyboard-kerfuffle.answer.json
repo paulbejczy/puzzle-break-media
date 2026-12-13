@@ -1,0 +1,13 @@
+{
+ "title": "Keyboard Kerfuffle",
+ "question": "These letters were typed with slipping fingers. What word was meant?",
+ "rule": "Letters 1, 3 and 5 landed one key to the right. Letters 2, 4 and 6 landed one key to the left.",
+ "answer": "BRIDGE",
+ "decoy": "shifting every letter the same way, which gives nonsense",
+ "difficulty": 3,
+ "difficulty_basis": "each of the six letters is moved back the opposite way to its slip, alternating left and right",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

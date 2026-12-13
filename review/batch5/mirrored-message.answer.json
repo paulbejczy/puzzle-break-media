@@ -1,0 +1,13 @@
+{
+ "title": "Mirrored Message",
+ "question": "This secret word is written backwards in mirror letters. What is it?",
+ "rule": "Mirror letters swap the alphabet around: A and Z, B and Y, and so on.",
+ "answer": "PLANET",
+ "decoy": "reading it forwards after swapping the letters",
+ "difficulty": 3,
+ "difficulty_basis": "two layers: swap every letter with its mirror, then read from the end",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}
