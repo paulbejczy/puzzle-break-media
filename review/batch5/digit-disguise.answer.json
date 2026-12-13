@@ -1,1 +1,10 @@
-{"title": "Digit Disguise", "question": "Each letter is a different digit. What digit is Z?", "answer": "8"}
+{
+ "title": "Digit Disguise",
+ "question": "Each letter is a different digit. What digit is Z?",
+ "answer": "8",
+ "decoy": "6: stopping at a guess where the middle digit does not match X",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
+}

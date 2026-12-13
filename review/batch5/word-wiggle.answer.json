@@ -1,1 +1,10 @@
-{"title": "Word Wiggle", "question": "A 6-letter word starting with L hides in this grid. Which one?", "answer": "LAUNCH"}
+{
+ "title": "Word Wiggle",
+ "question": "A 6-letter word starting with L hides in this grid. Which one?",
+ "answer": "LAUNCH",
+ "decoy": "LUNCH: easy to spot, but only five letters",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original classical melody: oboe, piano, clarinet, strings, cello"
+}

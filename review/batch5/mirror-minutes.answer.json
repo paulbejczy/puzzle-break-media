@@ -1,1 +1,10 @@
-{"title": "Mirror Minutes", "question": "How many times does a digital clock show a palindrome from 05:00 to 11:59?", "answer": "3"}
+{
+ "title": "Mirror Minutes",
+ "question": "How many times does a digital clock show a palindrome from 05:00 to 11:59?",
+ "answer": "3",
+ "decoy": "7: assuming every hour has one palindrome",
+ "difficulty": 4,
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original classical melody: oboe, piano, clarinet, strings, cello"
+}
