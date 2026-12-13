@@ -1,0 +1,9 @@
+{
+ "title": "Flask Flush",
+ "question": "Acid is swapped for water, in steps. How much acid is left at the end?",
+ "answer": "5.12 L",
+ "difficulty": 3,
+ "decoy": "4 L, removing 2 L of acid every time",
+ "category": "science",
+ "music": "sci-lab: saw lead, polysynth, synth bass"
+}

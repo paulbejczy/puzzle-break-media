@@ -1,0 +1,9 @@
+{
+ "title": "Escalator Estimate",
+ "question": "Climb a moving escalator twice. How many steps does it really show?",
+ "answer": "60",
+ "difficulty": 4,
+ "decoy": "50, splitting the two counts down the middle",
+ "category": "general",
+ "music": "hotel: modern detective jazz"
+}

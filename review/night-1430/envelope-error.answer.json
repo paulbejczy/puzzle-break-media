@@ -1,0 +1,9 @@
+{
+ "title": "Envelope Error",
+ "question": "A clerk fills five envelopes blindly. How many ways are all five wrong?",
+ "answer": "44",
+ "difficulty": 4,
+ "decoy": "119, every arrangement except the correct one",
+ "category": "general",
+ "music": "hotel: modern detective jazz"
+}

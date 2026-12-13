@@ -1,0 +1,9 @@
+{
+ "title": "Duel Dice",
+ "question": "Kit and Lee roll one die each. What is the chance Kit beats Lee?",
+ "answer": "5/12",
+ "difficulty": 3,
+ "decoy": "1/2, forgetting the ties",
+ "category": "general",
+ "music": "hotel: modern detective jazz"
+}
