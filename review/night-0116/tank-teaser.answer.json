@@ -1,0 +1,13 @@
+{
+ "title": "Tank Teaser",
+ "question": "What is the fewest moves that leaves exactly 6 litres in one jug?",
+ "rule": "A move fills a jug, empties a jug, or pours one into the other until one stops.",
+ "answer": "10",
+ "decoy": "8: a shorter chain that ends with 1 litre, not 6",
+ "difficulty": 4,
+ "difficulty_basis": "the jugs have no marks, so two filling orders have to be traced move by move and compared",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

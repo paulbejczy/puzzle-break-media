@@ -1,0 +1,13 @@
+{
+ "title": "Phone Phrase",
+ "question": "Each letter was typed with one key press. Which animal is on the screen?",
+ "rule": "Each key can stand for any one of the letters printed on it.",
+ "answer": "GORILLA",
+ "decoy": "GIRAFFE: a seven-letter animal that starts on the same key but breaks on the second press",
+ "difficulty": 3,
+ "difficulty_basis": "seven keys with three or four letters each give thousands of strings, and only one is a word",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

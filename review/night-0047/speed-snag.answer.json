@@ -1,0 +1,13 @@
+{
+ "title": "Speed Snag",
+ "question": "How fast must she ride back to average 30 miles per hour for the whole trip?",
+ "rule": "She rides out and comes back along the same road.",
+ "answer": "60 miles per hour",
+ "decoy": "40 miles per hour: taking the plain average of the two speeds",
+ "difficulty": 3,
+ "difficulty_basis": "speeds cannot be averaged; the total time allowed must be found first",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

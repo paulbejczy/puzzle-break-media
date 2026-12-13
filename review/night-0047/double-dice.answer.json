@@ -1,0 +1,13 @@
+{
+ "title": "Double Dice",
+ "question": "A red, a blue and a green die are rolled. In how many ways can they total ten?",
+ "rule": "A red 1 with a blue 3 is not the same way as a red 3 with a blue 1.",
+ "answer": "27",
+ "decoy": "6: listing only the different sets of numbers, without saying which die shows which",
+ "difficulty": 3,
+ "difficulty_basis": "all six number sets must be found and each counted in every colour order",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

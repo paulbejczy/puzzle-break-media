@@ -1,0 +1,13 @@
+{
+ "title": "Post Problem",
+ "question": "How many posts fence this field and both diagonals?",
+ "rule": "Posts stand 3 metres apart, and fences share posts where they meet.",
+ "answer": "45",
+ "decoy": "46: counting the post in the middle once for each diagonal",
+ "difficulty": 4,
+ "difficulty_basis": "the diagonals are 30 metres by Pythagoras, their ends are corner posts already counted and they share the middle post",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

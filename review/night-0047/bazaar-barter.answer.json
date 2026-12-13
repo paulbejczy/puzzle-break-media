@@ -1,0 +1,13 @@
+{
+ "title": "Bazaar Barter",
+ "question": "At this market, how many silver coins are nine rugs worth?",
+ "rule": "Each line on the board is a fair swap, and it works both ways.",
+ "answer": "15",
+ "decoy": "24: stopping at the number of lamps and never changing them into jars and coins",
+ "difficulty": 3,
+ "difficulty_basis": "three swaps with different bundle sizes must be chained in the right direction",
+ "theme": "history",
+ "category": "history",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

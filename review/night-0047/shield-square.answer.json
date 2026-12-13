@@ -1,0 +1,13 @@
+{
+ "title": "Shield Square",
+ "question": "A hollow square of 240 shields is four deep. How long is one outer side?",
+ "rule": "Count the shields along one edge. The middle is completely empty.",
+ "answer": "19",
+ "decoy": "15: sharing 240 among four sides and four rows, which counts no corner correctly",
+ "difficulty": 3,
+ "difficulty_basis": "the corners are shared between sides, so the square must be split into four equal blocks or worked as a big square minus a hole",
+ "theme": "history",
+ "category": "history",
+ "music": "original classical melody: cornu horns, tibia pipes, cithara, frame drum",
+ "music_style": "original warm classical arrangement: cornu horns, tibia pipes, cithara, frame drum"
+}

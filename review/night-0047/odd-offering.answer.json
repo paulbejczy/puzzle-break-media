@@ -1,0 +1,13 @@
+{
+ "title": "Odd Offering",
+ "question": "The odd numbers are stacked in rows. What is the total of row twelve?",
+ "rule": "Each row holds one number more than the row above it.",
+ "answer": "1728",
+ "decoy": "144: squaring the row number, which is only how many odd numbers the first rows hold in another pattern",
+ "difficulty": 3,
+ "difficulty_basis": "where row twelve starts must be worked out before its twelve numbers can be added, unless the cube pattern is spotted",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

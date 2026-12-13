@@ -1,0 +1,13 @@
+{
+ "title": "Table Teaser",
+ "question": "Every fourth guest leaves until one is left. Which seat does that guest have?",
+ "rule": "Counting starts at seat 1, goes clockwise and skips chairs already empty.",
+ "answer": "9",
+ "decoy": "18: assuming the last seat in the ring survives",
+ "difficulty": 4,
+ "difficulty_basis": "seventeen guests leave in turn and the count has to skip a growing number of empty chairs",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

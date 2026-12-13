@@ -1,0 +1,13 @@
+{
+ "title": "League Logic",
+ "question": "This team lost twice as often as it tied. How many games did it win?",
+ "rule": "A win gives 3 points, a tie gives 1 point and a loss gives none.",
+ "answer": "15",
+ "decoy": "16: giving 48 points to wins and hoping the last 2 points are ties, which breaks the number of games",
+ "difficulty": 3,
+ "difficulty_basis": "games, points and the two-to-one link between losses and ties must all fit at once",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

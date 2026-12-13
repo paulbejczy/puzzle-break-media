@@ -1,0 +1,13 @@
+{
+ "title": "Paper Pile",
+ "question": "You lift the sheets one at a time, always the top one. Which letter comes sixth?",
+ "rule": "Where two sheets cross, the one you can see lies on top.",
+ "answer": "B",
+ "decoy": "H: counting the sixth sheet from the bottom of the pile instead of the top",
+ "difficulty": 4,
+ "difficulty_basis": "nine sheets must be put in order from the overlaps alone, one pair at a time",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

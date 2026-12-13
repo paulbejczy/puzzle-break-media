@@ -1,0 +1,13 @@
+{
+ "title": "Court Count",
+ "question": "Seventy-seven players enter this cup. How many matches are played?",
+ "rule": "A player goes home after losing twice, and the champion loses exactly once.",
+ "answer": "153",
+ "decoy": "76: one match for each player who goes home, as in an ordinary knockout cup",
+ "difficulty": 3,
+ "difficulty_basis": "every beaten player needs two defeats and the champion adds one more",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}
