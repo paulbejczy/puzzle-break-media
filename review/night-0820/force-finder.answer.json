@@ -1,0 +1,10 @@
+{
+ "title": "Force Finder",
+ "question": "A cart is pushed and speeds up steadily. How hard is the push, in newtons?",
+ "answer": "17 N",
+ "decoy": "12 N: the net force, forgetting the friction it must beat",
+ "difficulty": 3,
+ "theme": "science",
+ "category": "science",
+ "music": "detective-jazz melody: calliope/saw lead, sweep pad, lead bass"
+}

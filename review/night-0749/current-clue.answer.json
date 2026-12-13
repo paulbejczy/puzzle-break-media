@@ -1,0 +1,10 @@
+{
+ "title": "Current Clue",
+ "question": "The wire splits into two branches. How much current runs through the 6 \u03a9?",
+ "answer": "1 A",
+ "decoy": "3 A: the current before it splits; 2 A: the other branch",
+ "difficulty": 3,
+ "theme": "science",
+ "category": "science",
+ "music": "detective-jazz melody: fifths lead, halo pad, synth bass"
+}

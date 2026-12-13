@@ -1,0 +1,10 @@
+{
+ "title": "Pigpen Puzzle",
+ "question": "Each letter is drawn as its walls. What word do the gold tiles spell?",
+ "answer": "PRINCE",
+ "decoy": "GIIECE: ignoring the dots",
+ "difficulty": 3,
+ "theme": "history",
+ "category": "history",
+ "music": "detective-jazz melody: piano, strings, brass"
+}

@@ -1,0 +1,10 @@
+{
+ "title": "Echo Estimate",
+ "question": "You clap once inside a canyon. How wide is the canyon?",
+ "answer": "850",
+ "decoy": "1,700: forgetting that each echo travels there and back",
+ "difficulty": 3,
+ "theme": "science",
+ "category": "science",
+ "music": "detective-jazz melody: calliope/saw lead, sweep pad, lead bass"
+}

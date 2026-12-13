@@ -1,0 +1,10 @@
+{
+ "title": "Battery Bank",
+ "question": "Four cells are joined in a row. What voltage do they give together?",
+ "answer": "3 V",
+ "decoy": "6 V: adding all four; 4.5 V: only leaving the turned cell out",
+ "difficulty": 3,
+ "theme": "science",
+ "category": "science",
+ "music": "detective-jazz melody: fifths lead, halo pad, synth bass"
+}

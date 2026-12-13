@@ -3,5 +3,8 @@
  "question": "Every road square charges a toll. What is the cheapest total to the end?",
  "answer": "32",
  "difficulty": 3,
- "decoy": "the total of the shortest or most direct road"
+ "decoy": "the total of the shortest or most direct road",
+ "theme": "general",
+ "category": "general",
+ "music": "detective-jazz melody: piano, vibraphone, walking bass, pizzicato, brushed ride"
 }
