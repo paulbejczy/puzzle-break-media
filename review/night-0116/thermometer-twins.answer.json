@@ -1,0 +1,10 @@
+{
+ "title": "Thermometer Twins",
+ "question": "A Celsius and a Fahrenheit thermometer. When is the \u00b0F number double the \u00b0C?",
+ "answer": "160 \u00b0C = 320 \u00b0F",
+ "decoy": "-40, the well-known point where both read the same",
+ "difficulty": 3,
+ "theme": "science",
+ "category": "science",
+ "music": "detective-jazz melody: saw lead, polysynth, synth bass"
+}

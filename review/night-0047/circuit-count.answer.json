@@ -4,6 +4,7 @@
  "answer": "5",
  "decoy": "10: counting the A, B, C paths and forgetting that D must be closed",
  "difficulty": 3,
+ "music": "detective-jazz melody: fifths lead, halo pad, synth bass",
  "theme": "science",
- "music": "unchanged detective-jazz bed (electronic re-scoring not done, see held_for_paul.md)"
+ "category": "science"
 }

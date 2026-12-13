@@ -1,0 +1,10 @@
+{
+ "title": "Morse Message",
+ "question": "This Morse tape was played backwards. Which word was really sent?",
+ "answer": "RENT",
+ "decoy": "REAT: reversing the order of the letters but not the marks inside each one",
+ "difficulty": 3,
+ "theme": "history",
+ "category": "history",
+ "music": "detective-jazz melody: piano, strings, brass"
+}

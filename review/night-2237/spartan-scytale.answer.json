@@ -2,5 +2,10 @@
  "title": "Spartan Scytale",
  "question": "A Spartan message strip, unwound. What does the message say?",
  "answer": "HOLD THE GATE TONIGHT",
- "history": true
+ "history": true,
+ "decoy": "reading the strip straight across as written, or stopping after the first pass",
+ "difficulty": 3,
+ "theme": "history",
+ "category": "history",
+ "music": "detective-jazz melody: aulos, lyre/kithara, frame drum"
 }

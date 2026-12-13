@@ -1,5 +1,10 @@
 {
  "title": "Pendulum Pace",
  "question": "A short pendulum swings once a second. How long is one that takes 2 seconds?",
- "answer": "100 cm"
+ "answer": "100 cm",
+ "decoy": "twice the short length, because the time doubles",
+ "difficulty": 3,
+ "theme": "science",
+ "category": "science",
+ "music": "detective-jazz melody: calliope/saw lead, sweep pad, lead bass"
 }

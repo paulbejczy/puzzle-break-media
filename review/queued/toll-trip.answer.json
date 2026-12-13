@@ -1,0 +1,7 @@
+{
+ "title": "Toll Trip",
+ "question": "Every road square charges a toll. What is the cheapest total to the end?",
+ "answer": "32",
+ "difficulty": 3,
+ "decoy": "the total of the shortest or most direct road"
+}
