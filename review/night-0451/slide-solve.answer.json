@@ -1,5 +1,10 @@
 {
  "title": "Slide Solve",
  "question": "Slide the tiles until they match the goal. What is the smallest number of moves?",
- "answer": "9"
+ "answer": "9",
+ "decoy": "5: one move for each tile",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original classical melody: flute, harp, oboe, strings, bass"
 }

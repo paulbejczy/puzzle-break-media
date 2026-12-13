@@ -1,5 +1,10 @@
 {
  "title": "Square Spotting",
  "question": "Join any 4 dots to make a square. How many different squares are there?",
- "answer": "20"
+ "answer": "20",
+ "decoy": "14: counting only the upright squares",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original classical melody: oboe, piano, clarinet, strings, cello"
 }

@@ -1,5 +1,10 @@
 {
  "title": "Chain Challenge",
  "question": "Join these 5 pieces into 1 straight chain. What is the fewest links you must cut?",
- "answer": "3"
+ "answer": "3",
+ "decoy": "4: cutting one link for every join",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original classical melody: oboe, piano, clarinet, strings, cello"
 }

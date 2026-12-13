@@ -1,5 +1,10 @@
 {
  "title": "Row Reckoning",
  "question": "Odd numbers fill rows that keep growing. What does row 10 add up to?",
- "answer": "1000"
+ "answer": "1000",
+ "decoy": "100: squaring the row number instead of cubing it",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original classical melody: flute, harp, oboe, strings, bass"
 }

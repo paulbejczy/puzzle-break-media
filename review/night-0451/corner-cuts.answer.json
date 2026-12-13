@@ -1,5 +1,10 @@
 {
  "title": "Corner Cuts",
  "question": "All 8 corners of a cube are sliced off. How many edges does it have now?",
- "answer": "36"
+ "answer": "36",
+ "decoy": "24: counting only the new edges made by the cuts",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
 }

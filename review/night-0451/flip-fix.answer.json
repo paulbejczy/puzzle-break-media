@@ -1,5 +1,10 @@
 {
  "title": "Flip Fix",
  "question": "Sort this pancake stack, smallest on top. What is the smallest number of flips?",
- "answer": "4"
+ "answer": "4",
+ "decoy": "3: hoping every pancake gets home in a single flip",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
 }
