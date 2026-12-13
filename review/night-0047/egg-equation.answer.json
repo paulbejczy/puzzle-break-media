@@ -1,5 +1,10 @@
 {
  "title": "Egg Equation",
  "question": "1.5 hens lay 1.5 eggs in 1.5 days. How many eggs do 6 hens lay in 6 days?",
- "answer": "24"
+ "answer": "24",
+ "decoy": "6: assuming that six hens in six days lay six eggs",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
 }

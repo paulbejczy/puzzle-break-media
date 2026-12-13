@@ -1,5 +1,10 @@
 {
  "title": "Square Share",
- "question": "Each square's corners touch the midpoints of the square around it. Red area?",
- "answer": "12"
+ "question": "Each square joins the midpoints around it. What is the area of the red square?",
+ "answer": "12",
+ "decoy": "24: stopping one square too early",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original classical melody: oboe, piano, clarinet, strings, cello"
 }

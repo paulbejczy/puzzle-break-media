@@ -1,1 +1,10 @@
-{"title": "Route Roulette", "question": "You may only step right or down. How many different routes reach the flag?", "answer": "14"}
+{
+ "title": "Route Roulette",
+ "question": "You may only step right or down. How many different routes reach the flag?",
+ "answer": "14",
+ "decoy": "70: the number of routes if there were no walls",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original classical melody: oboe, piano, clarinet, strings, cello"
+}

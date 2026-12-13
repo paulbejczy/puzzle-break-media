@@ -1,1 +1,10 @@
-{"title": "Jumble Jam", "question": "Unscramble these letters. What is the word?", "answer": "WELFARE"}
+{
+ "title": "Jumble Jam",
+ "question": "Unscramble these letters. What is the word?",
+ "answer": "WELFARE",
+ "decoy": "FAREWELL: close, but it needs a second L",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original classical melody: oboe, piano, clarinet, strings, cello"
+}

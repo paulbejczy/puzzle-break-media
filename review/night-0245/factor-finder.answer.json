@@ -1,5 +1,10 @@
 {
  "title": "Factor Finder",
  "question": "How many whole numbers divide 360 with nothing left over?",
- "answer": "24"
+ "answer": "24",
+ "decoy": "12: counting factor pairs instead of factors",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original classical melody: flute, harp, oboe, strings, bass"
 }

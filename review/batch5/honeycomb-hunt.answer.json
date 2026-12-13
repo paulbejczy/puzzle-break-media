@@ -1,1 +1,10 @@
-{"title": "Honeycomb Hunt", "question": "How many cells does it have with 6 rings around the center cell?", "answer": "127"}
+{
+ "title": "Honeycomb Hunt",
+ "question": "A honeycomb has 6 rings around its center cell. How many cells is that?",
+ "answer": "127",
+ "decoy": "126: forgetting the center cell",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
+}
