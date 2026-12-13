@@ -1,0 +1,13 @@
+{
+ "title": "Change Choices",
+ "question": "In how many different ways can you pay exactly 90 cents?",
+ "rule": "Use any number of 5, 10 and 25 cent coins, including none of a kind.",
+ "answer": "24",
+ "decoy": "20: leaving out the mix with no 10 cent coins for each number of 25 cent coins",
+ "difficulty": 3,
+ "difficulty_basis": "the cases must be split by the number of 25 cent coins and each one counted",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

@@ -1,0 +1,13 @@
+{
+ "title": "Grain Gain",
+ "question": "How many grains of rice lie on these ten squares altogether?",
+ "rule": "The first square has 3, and each next square has twice the one before, minus 1.",
+ "answer": "2056",
+ "decoy": "3069: doubling each time and forgetting to take away 1",
+ "difficulty": 3,
+ "difficulty_basis": "the pattern of 3, 5, 9, 17 has to be continued or turned into powers of two and then added",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

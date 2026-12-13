@@ -1,0 +1,13 @@
+{
+ "title": "Movie Math",
+ "question": "At what time do the closing credits finish?",
+ "rule": "A 14 minute break comes after every 50 minutes of film.",
+ "answer": "1:05 AM",
+ "decoy": "12:51 AM: counting only two breaks",
+ "difficulty": 3,
+ "difficulty_basis": "the number of breaks depends on the running time, and the clock then passes midnight",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

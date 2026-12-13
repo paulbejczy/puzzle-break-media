@@ -1,0 +1,13 @@
+{
+ "title": "Coin Chances",
+ "question": "Five coins are tossed. What is the chance that two heads land side by side?",
+ "rule": "The coins are fair and lie in a row. Answer as a fraction.",
+ "answer": "19/32",
+ "decoy": "1/2: guessing that it is an even chance",
+ "difficulty": 4,
+ "difficulty_basis": "it is easiest to count the 13 rows with no two heads together and take them from all 32",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

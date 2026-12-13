@@ -1,0 +1,13 @@
+{
+ "title": "Busy Bird",
+ "question": "How far does the bird fly before the two trains meet?",
+ "rule": "It starts 30 minutes after them and flies to and fro at 80 miles per hour.",
+ "answer": "120 miles",
+ "decoy": "160 miles: forgetting that the bird starts half an hour late",
+ "difficulty": 3,
+ "difficulty_basis": "the closing speed gives the meeting time, the late start is taken off and the zigzags can then be ignored",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

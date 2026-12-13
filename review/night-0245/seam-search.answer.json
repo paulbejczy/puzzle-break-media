@@ -1,0 +1,13 @@
+{
+ "title": "Seam Search",
+ "question": "How many corner points does this kind of ball have?",
+ "rule": "It is sewn from 30 hexagons and some pentagons, and three panels meet at each corner.",
+ "answer": "80",
+ "decoy": "60: the number of corners on an ordinary football",
+ "difficulty": 4,
+ "difficulty_basis": "the number of pentagons is not given and must be forced out by how corners, seams and panels fit together",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

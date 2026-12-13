@@ -1,0 +1,13 @@
+{
+ "title": "Outfit Options",
+ "question": "How many different outfits can you wear from this rack?",
+ "rule": "Pick one shirt and one pair of pants, with or without a hat, never matching the hat to either.",
+ "answer": "23",
+ "decoy": "32: ignoring the rule about matching colors",
+ "difficulty": 3,
+ "difficulty_basis": "wearing no hat is a choice too, and two kinds of matching outfits must be taken away",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

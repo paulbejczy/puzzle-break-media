@@ -1,0 +1,13 @@
+{
+ "title": "Map Measure",
+ "question": "How many square kilometres does this lake cover?",
+ "rule": "The lake is a perfect rectangle on a flat map.",
+ "answer": "1.5 square kilometres",
+ "decoy": "6: multiplying the map area by 25,000 only once",
+ "difficulty": 3,
+ "difficulty_basis": "both sides must be turned into real distances before they are multiplied",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

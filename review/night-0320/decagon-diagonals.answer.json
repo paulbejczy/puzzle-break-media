@@ -1,0 +1,13 @@
+{
+ "title": "Decagon Diagonals",
+ "question": "How many diagonals are neither the shortest kind nor run through the center?",
+ "rule": "A diagonal joins two corners that are not neighbors, and all sides are equal.",
+ "answer": "20",
+ "decoy": "30: removing only the diagonals through the center",
+ "difficulty": 3,
+ "difficulty_basis": "all 35 diagonals must be sorted by length and two whole kinds removed",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

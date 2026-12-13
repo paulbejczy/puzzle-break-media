@@ -1,0 +1,13 @@
+{
+ "title": "Nut Numbers",
+ "question": "How many pounds of pure cashews must go in to make the sack half cashews?",
+ "rule": "The sack now holds 20 pounds of mix, and one tenth of it is cashews.",
+ "answer": "16 pounds",
+ "decoy": "8 pounds: topping up 40 percent of the old weight",
+ "difficulty": 3,
+ "difficulty_basis": "the added cashews raise both the cashew weight and the total weight",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

@@ -1,0 +1,13 @@
+{
+ "title": "Splash Science",
+ "question": "An 8 cm cube is set on the floor of this tank. How deep is the water then?",
+ "rule": "The cube is solid and nothing spills.",
+ "answer": "7.5 cm",
+ "decoy": "7.82 cm: adding the whole cube to the water as if it were fully under",
+ "difficulty": 4,
+ "difficulty_basis": "the cube is not fully covered, so the water only has the floor space left around it",
+ "theme": "science",
+ "category": "science",
+ "music": "original classical melody: clarinet, harp, celesta, strings",
+ "music_style": "original warm classical arrangement: clarinet, harp, celesta, strings"
+}

@@ -1,0 +1,13 @@
+{
+ "title": "Letter Lineup",
+ "question": "In how many orders can these letters stand with no two letters A side by side?",
+ "rule": "Orders that look the same are counted only once.",
+ "answer": "12",
+ "decoy": "60: counting every order, including those where two letters A touch",
+ "difficulty": 4,
+ "difficulty_basis": "the other letters are placed first and the three A letters are then fitted into the gaps",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

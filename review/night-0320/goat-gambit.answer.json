@@ -1,0 +1,13 @@
+{
+ "title": "Goat Gambit",
+ "question": "What is the fewest river crossings that takes all six animals over?",
+ "rule": "The raft holds one or two animals, and wolves may never outnumber goats on either bank.",
+ "answer": "11",
+ "decoy": "9: sending pairs over without checking the bank after the raft lands",
+ "difficulty": 4,
+ "difficulty_basis": "the safe states are very few, and at one point two animals have to be taken back",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}
