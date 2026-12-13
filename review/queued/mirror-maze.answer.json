@@ -4,7 +4,8 @@
  "answer": "B",
  "decoy": "D: reading straight up from the first bounce without tracing the later mirrors",
  "difficulty": 4,
- "music": "detective-jazz melody: calliope/saw lead, sweep pad, lead bass",
+ "music": "original classical melody: oboe, harp, celesta, strings",
  "theme": "science",
- "category": "science"
+ "category": "science",
+ "music_style": "original classical melody: oboe, harp, celesta, strings"
 }

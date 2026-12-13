@@ -5,5 +5,6 @@
  "difficulty": 3,
  "decoy": "52, which is below 100",
  "category": "history",
- "music": "rome: cornu horns, tibia pipes, cithara, frame drum"
+ "music": "original classical melody: cornu horns, tibia pipes, cithara, frame drum",
+ "music_style": "original classical melody: cornu horns, tibia pipes, cithara, frame drum"
 }
