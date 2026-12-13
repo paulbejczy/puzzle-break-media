@@ -1,0 +1,9 @@
+{
+ "title": "Riffle Return",
+ "question": "Keep shuffling these 12 cards perfectly. After how many shuffles are they in order?",
+ "answer": "10",
+ "difficulty": 4,
+ "decoy": "6, half the number of cards",
+ "theme": "general",
+ "music_style": "modern detective jazz: vibraphone, piano and upright bass"
+}
