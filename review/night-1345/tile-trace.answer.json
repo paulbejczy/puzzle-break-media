@@ -1,0 +1,9 @@
+{
+ "title": "Tile Trace",
+ "question": "A string crosses this tiled floor. How many tiles does it pass through?",
+ "answer": "21",
+ "difficulty": 3,
+ "decoy": "24, adding both sides",
+ "theme": "general",
+ "music_style": "modern detective jazz: jazz guitar, electric piano and upright bass"
+}

@@ -1,0 +1,9 @@
+{
+ "title": "Cube Cores",
+ "question": "A 5 by 5 by 5 cube is drilled. How many small cubes remain?",
+ "answer": "112",
+ "difficulty": 3,
+ "decoy": "110, forgetting the tunnels share the center",
+ "theme": "general",
+ "music_style": "modern detective jazz: jazz guitar, electric piano and upright bass"
+}

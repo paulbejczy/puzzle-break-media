@@ -1,0 +1,9 @@
+{
+ "title": "Carton Count",
+ "question": "A farm sells eggs in three box sizes. Which is the largest order it cannot fill?",
+ "answer": "29",
+ "difficulty": 4,
+ "decoy": "23, stopping one short run too early",
+ "theme": "general",
+ "music_style": "modern detective jazz: vibraphone, piano and upright bass"
+}
