@@ -1,0 +1,13 @@
+{
+ "title": "Barcode Blank",
+ "question": "One digit of this barcode is smudged. Which digit is it?",
+ "rule": "Multiply the digits by 1 and 3 in turn, as shown. The total must end in 0.",
+ "answer": "1",
+ "decoy": "0: giving the smudged digit a weight of 1 instead of 3",
+ "difficulty": 3,
+ "difficulty_basis": "twelve weighted digits are added, and the missing one is then found from its weight of three",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

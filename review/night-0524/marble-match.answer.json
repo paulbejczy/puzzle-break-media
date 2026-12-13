@@ -1,0 +1,13 @@
+{
+ "title": "Marble Match",
+ "question": "You take two marbles blindly. What is the chance their colors match?",
+ "rule": "The bag holds 4 red, 3 blue and 2 green marbles. Answer as a fraction.",
+ "answer": "5/18",
+ "decoy": "29/81: putting the first marble back before the second draw",
+ "difficulty": 3,
+ "difficulty_basis": "three kinds of matching pair must be counted against all pairs that can be drawn",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

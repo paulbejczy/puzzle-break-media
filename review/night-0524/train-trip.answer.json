@@ -1,0 +1,13 @@
+{
+ "title": "Train Trip",
+ "question": "How long is the train?",
+ "rule": "It passes a signal post in 10 seconds and clears a 400 m bridge in 30 seconds.",
+ "answer": "200 m",
+ "decoy": "133 m: taking a third of the bridge length",
+ "difficulty": 3,
+ "difficulty_basis": "clearing the bridge covers the bridge plus the train itself, while the post measures the train alone",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

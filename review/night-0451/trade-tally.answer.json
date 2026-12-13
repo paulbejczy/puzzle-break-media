@@ -1,0 +1,13 @@
+{
+ "title": "Trade Tally",
+ "question": "She buys and sells one lamp twice. How much money has she made after all fees?",
+ "rule": "Each time she sells, the market keeps one tenth of the price as a fee.",
+ "answer": "$17",
+ "decoy": "$40: leaving out the two selling fees",
+ "difficulty": 3,
+ "difficulty_basis": "two separate deals must each be reduced by their own fee before they are added",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

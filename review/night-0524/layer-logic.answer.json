@@ -1,0 +1,13 @@
+{
+ "title": "Layer Logic",
+ "question": "What is the total of all the odd numbers from 21 to 59?",
+ "rule": "Each odd number adds one more layer around a square of dots.",
+ "answer": "800",
+ "decoy": "900: forgetting to take away the odd numbers below 21",
+ "difficulty": 3,
+ "difficulty_basis": "the square pattern must be used twice and the smaller square removed from the larger one",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

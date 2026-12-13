@@ -1,0 +1,13 @@
+{
+ "title": "Cup Column",
+ "question": "How many of these cups fit in one stack on a shelf that is 60 cm high?",
+ "rule": "Stacked, 3 cups reach 16 cm and 8 cups reach 31 cm.",
+ "answer": "17",
+ "decoy": "11: treating every cup as taking the same share of height",
+ "difficulty": 3,
+ "difficulty_basis": "the rim step and the full height of the first cup must be separated before filling the shelf",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

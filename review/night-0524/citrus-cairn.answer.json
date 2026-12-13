@@ -1,0 +1,13 @@
+{
+ "title": "Citrus Cairn",
+ "question": "The pile starts 9 oranges by 7 and goes as high as it can. How many oranges is that?",
+ "rule": "Each orange above rests in a hollow between four oranges below.",
+ "answer": "196",
+ "decoy": "140: stacking it as if the base were 7 by 7",
+ "difficulty": 3,
+ "difficulty_basis": "every layer loses one orange along each side, and the top is a short row and not a single fruit",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

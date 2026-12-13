@@ -1,0 +1,13 @@
+{
+ "title": "Shrinking Squares",
+ "question": "The big square is 9 cm wide. What is the area of the small red square?",
+ "rule": "Each inner corner sits one third of the way along a side of the square around it.",
+ "answer": "25 cm\u00b2",
+ "decoy": "20.25 cm\u00b2: halving the area twice, as if the corners sat in the middle",
+ "difficulty": 4,
+ "difficulty_basis": "the side of each tilted square needs a right triangle, and the step is then taken twice",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

@@ -1,0 +1,13 @@
+{
+ "title": "Side Search",
+ "question": "How many different triangles can you build using three of these six sticks?",
+ "rule": "Each stick is used once per triangle, and a flat triangle does not count.",
+ "answer": "13",
+ "decoy": "20: every way of picking three sticks",
+ "difficulty": 3,
+ "difficulty_basis": "each of the twenty picks must be tested, since the two short sticks have to beat the long one",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

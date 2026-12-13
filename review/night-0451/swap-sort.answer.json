@@ -1,0 +1,13 @@
+{
+ "title": "Swap Sort",
+ "question": "What is the fewest swaps that puts these tiles in order from 1 to 7?",
+ "rule": "Only two tiles that stand next to each other may change places.",
+ "answer": "13",
+ "decoy": "5: swapping any two tiles, even ones far apart",
+ "difficulty": 3,
+ "difficulty_basis": "every pair standing in the wrong order costs one swap, so all of them must be counted",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

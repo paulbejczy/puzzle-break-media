@@ -1,0 +1,13 @@
+{
+ "title": "Element Enigma",
+ "question": "Which word do these five tiles spell?",
+ "rule": "Work out each tile, then write the symbol of the element with that atomic number.",
+ "answer": "CARBON",
+ "decoy": "CCLBON: taking 17, which is chlorine, for argon",
+ "difficulty": 3,
+ "difficulty_basis": "each sum gives an atomic number that must be turned into a symbol, one of them two letters long",
+ "theme": "science",
+ "category": "science",
+ "music": "original classical melody: clarinet, harp, celesta, strings",
+ "music_style": "original warm classical arrangement: clarinet, harp, celesta, strings"
+}
