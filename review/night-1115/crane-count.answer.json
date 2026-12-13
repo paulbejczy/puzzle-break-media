@@ -1,0 +1,7 @@
+{
+ "title": "Crane Count",
+ "question": "Ship these boxes in number order. What is the fewest crane moves?",
+ "answer": "13",
+ "difficulty": 4,
+ "decoy": "parking blockers without planning, which adds extra moves"
+}
