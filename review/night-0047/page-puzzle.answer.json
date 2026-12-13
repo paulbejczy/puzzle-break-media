@@ -1,0 +1,13 @@
+{
+ "title": "Page Puzzle",
+ "question": "Numbering this book took exactly 1,002 printed digits. How many pages has it?",
+ "rule": "The pages are numbered 1, 2, 3 and so on without gaps.",
+ "answer": "370",
+ "decoy": "334: treating every page number as having three digits",
+ "difficulty": 3,
+ "difficulty_basis": "one-digit and two-digit pages must be taken off before the three-digit pages can be counted",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

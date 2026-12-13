@@ -1,0 +1,13 @@
+{
+ "title": "Price Pitfall",
+ "question": "After these three changes the coat costs 270 dollars. What did it cost at first?",
+ "rule": "Each change is worked out on the price just before it.",
+ "answer": "240 dollars",
+ "decoy": "200 dollars: adding the three percentages into one rise of 35 percent",
+ "difficulty": 3,
+ "difficulty_basis": "the three changes multiply, so they must be undone one after another",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

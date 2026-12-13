@@ -1,0 +1,13 @@
+{
+ "title": "Turn Tracker",
+ "question": "You start facing north. Which way do you face after these eight turns?",
+ "rule": "Whenever a turn leaves you facing south, turn another quarter to the right.",
+ "answer": "west",
+ "decoy": "east: ignoring the extra turn when facing south",
+ "difficulty": 3,
+ "difficulty_basis": "eight mixed turns must be followed one by one because a hidden extra turn fires along the way",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

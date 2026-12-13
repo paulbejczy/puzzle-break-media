@@ -1,0 +1,13 @@
+{
+ "title": "Wrapper Windfall",
+ "question": "What is the fewest bars you must buy to eat one hundred?",
+ "rule": "Three empty wrappers get you one new bar, and borrowing is not allowed.",
+ "answer": "67",
+ "decoy": "75: thinking every bar bought is worth one and a third bars",
+ "difficulty": 3,
+ "difficulty_basis": "free bars leave wrappers of their own, and the last wrapper can never be traded",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

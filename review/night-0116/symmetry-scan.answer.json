@@ -1,0 +1,13 @@
+{
+ "title": "Symmetry Scan",
+ "question": "A mirror lies flat under each word. How many words still read the same?",
+ "rule": "The mirror turns every letter upside down but keeps the letters in order.",
+ "answer": "6",
+ "decoy": "10: also counting MOM, TOOT, WOW and OTTO, which only match in a mirror held at the side",
+ "difficulty": 3,
+ "difficulty_basis": "every letter of twelve words must be checked for a top and bottom match, and some words look symmetrical the wrong way",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

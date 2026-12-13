@@ -1,0 +1,13 @@
+{
+ "title": "Stair Stack",
+ "question": "This solid stepped pyramid has seven layers. How many cubes does it take?",
+ "rule": "The top is one cube, and each layer sticks out one cube further on every side.",
+ "answer": "455",
+ "decoy": "140: growing each layer by one cube in width instead of two",
+ "difficulty": 3,
+ "difficulty_basis": "the layers are squares of the odd numbers 1 to 13 and all of them must be added",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

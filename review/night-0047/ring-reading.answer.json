@@ -1,0 +1,13 @@
+{
+ "title": "Ring Reading",
+ "question": "One eleven-letter word hides in this ring. Which word is it?",
+ "rule": "Its letters are the same number of places apart each time, going clockwise.",
+ "answer": "NIGHTINGALE",
+ "decoy": "LIGHTENING: guessing from the letters instead of following one fixed jump",
+ "difficulty": 4,
+ "difficulty_basis": "neither the starting letter nor the size of the jump is given",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

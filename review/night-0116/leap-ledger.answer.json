@@ -1,0 +1,13 @@
+{
+ "title": "Leap Ledger",
+ "question": "How many times does 29 February occur from 1896 to 2104, counting both years?",
+ "rule": "Every fourth year is a leap year, but a century year needs to divide by 400.",
+ "answer": "51",
+ "decoy": "53: counting every fourth year and forgetting 1900 and 2100",
+ "difficulty": 3,
+ "difficulty_basis": "the fence-post count of fourth years must be corrected for two of the three century years",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}
