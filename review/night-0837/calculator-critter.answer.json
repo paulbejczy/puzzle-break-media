@@ -1,5 +1,6 @@
 {
  "title": "Calculator Critter",
  "question": "Turn this screen upside down. Which animal does it spell?",
- "answer": "goose"
+ "answer": "goose",
+ "difficulty": 2
 }

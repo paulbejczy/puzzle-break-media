@@ -1,5 +1,6 @@
 {
  "title": "Clock Champion",
  "question": "A 24-hour digital clock runs all day. At what time is its digit sum biggest?",
- "answer": "19:59"
+ "answer": "19:59",
+ "difficulty": 2
 }

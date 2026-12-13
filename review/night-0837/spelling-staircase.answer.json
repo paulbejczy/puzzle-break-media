@@ -1,5 +1,6 @@
 {
  "title": "Spelling Staircase",
  "question": "One number from 1 to 100 is spelled in ABC order. Which number is it?",
- "answer": "40"
+ "answer": "40",
+ "difficulty": 3
 }
