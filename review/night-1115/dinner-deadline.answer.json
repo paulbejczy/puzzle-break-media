@@ -1,0 +1,7 @@
+{
+ "title": "Dinner Deadline",
+ "question": "A team of cooks starts dinner now. When can it be served?",
+ "answer": "95 min",
+ "difficulty": 3,
+ "decoy": "adding every task time, or following only one branch"
+}
