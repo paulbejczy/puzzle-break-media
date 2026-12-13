@@ -1,5 +1,10 @@
 {
  "title": "Crease Clue",
  "question": "Fold a sheet so two far corners touch. How long is the crease?",
- "answer": "7.5 cm"
+ "answer": "7.5 cm",
+ "decoy": "10 cm: taking the diagonal of the sheet",
+ "difficulty": 4,
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original classical melody: flute, harp, oboe, strings, bass"
 }

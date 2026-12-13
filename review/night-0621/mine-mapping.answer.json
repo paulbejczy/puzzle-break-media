@@ -1,5 +1,10 @@
 {
  "title": "Mine Mapping",
  "question": "Numbers count the mines touching them. Which lettered squares hide mines?",
- "answer": "A, C, D, F"
+ "answer": "A, C, D, F",
+ "decoy": "B, C, D, E: putting a mine above every 2",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original classical melody: oboe, piano, clarinet, strings, cello"
 }

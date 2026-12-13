@@ -1,5 +1,10 @@
 {
  "title": "Parking Puzzle",
  "question": "A car hides one parking space number. Which number is it parked on?",
- "answer": "87"
+ "answer": "87",
+ "decoy": "93: taking the number halfway between 88 and 98",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original classical melody: flute, harp, oboe, strings, bass"
 }

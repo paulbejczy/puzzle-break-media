@@ -1,5 +1,10 @@
 {
  "title": "Box Budget",
  "question": "A cart takes at most 10 kg per trip. How few trips can move every box?",
- "answer": "3"
+ "answer": "3",
+ "decoy": "4: loading the boxes in the order they appear",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
 }

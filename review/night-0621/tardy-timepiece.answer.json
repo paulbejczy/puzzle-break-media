@@ -1,5 +1,10 @@
 {
  "title": "Tardy Timepiece",
  "question": "This slow clock was set right at noon. What is the real time now?",
- "answer": "4:00"
+ "answer": "4:00",
+ "decoy": "3:48: reading the slow clock as the real time",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original classical melody: oboe, piano, clarinet, strings, cello"
 }

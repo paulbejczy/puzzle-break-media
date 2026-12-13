@@ -1,5 +1,10 @@
 {
  "title": "Builder Bottleneck",
  "question": "A crew builds a small house. How many days does it take at minimum?",
- "answer": "13 days"
+ "answer": "13 days",
+ "decoy": "19 days: adding up all the job times",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
 }

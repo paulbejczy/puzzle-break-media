@@ -1,5 +1,10 @@
 {
  "title": "Pivot Patch",
  "question": "The gold square turns on its corner. How much blue does it cover?",
- "answer": "25 cm\u00b2"
+ "answer": "25 cm\u00b2",
+ "decoy": "50 cm\u00b2: half of the blue square",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
 }

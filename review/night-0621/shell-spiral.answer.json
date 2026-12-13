@@ -1,5 +1,10 @@
 {
  "title": "Shell Spiral",
  "question": "Every triangle here has a right angle. How long is the red side?",
- "answer": "3 cm"
+ "answer": "3 cm",
+ "decoy": "8 cm: adding one centimeter for every triangle",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original classical melody: flute, harp, oboe, strings, bass"
 }

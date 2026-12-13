@@ -1,5 +1,10 @@
 {
  "title": "Pond Placement",
  "question": "A yard is a right triangle. What is the largest pond radius possible?",
- "answer": "2 m"
+ "answer": "2 m",
+ "decoy": "3 m: half of the shortest side",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original classical melody: oboe, piano, clarinet, strings, cello"
 }

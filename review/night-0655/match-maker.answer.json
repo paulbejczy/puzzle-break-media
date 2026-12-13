@@ -1,5 +1,10 @@
 {
  "title": "Match Maker",
  "question": "Use all 12 matches to form a triangle. How many different triangles are there?",
- "answer": "3"
+ "answer": "3",
+ "decoy": "12: counting every whole-number split of twelve matches",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original classical melody: oboe, piano, clarinet, strings, cello"
 }

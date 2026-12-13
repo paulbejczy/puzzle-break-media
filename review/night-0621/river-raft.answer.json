@@ -1,5 +1,10 @@
 {
  "title": "River Raft",
  "question": "A boat goes down a river and back. How long would a raft drift down it?",
- "answer": "12 hours"
+ "answer": "12 hours",
+ "decoy": "2.5 hours: averaging the two trip times",
+ "difficulty": 4,
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original classical melody: oboe, piano, clarinet, strings, cello"
 }
