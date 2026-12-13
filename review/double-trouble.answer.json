@@ -1,0 +1,13 @@
+{
+ "title": "Double Trouble",
+ "question": "Which number comes next in this sequence?",
+ "rule": "Each number is made from the one before it in a way that slowly changes.",
+ "answer": "121",
+ "decoy": "120: adding four again instead of five",
+ "difficulty": 3,
+ "difficulty_basis": "two rules are stacked: double the last number, then add one more than the time before",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

@@ -1,0 +1,13 @@
+{
+ "title": "Code Crack",
+ "question": "Both words use the same code. How is LEMON written in this code?",
+ "rule": "The code treats each place in a word differently.",
+ "answer": "MGPSS",
+ "decoy": "OHPRQ: moving every letter three steps, which only fits the third letter",
+ "difficulty": 3,
+ "difficulty_basis": "each letter moves as many steps as its place in the word, which must be read from the two examples",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

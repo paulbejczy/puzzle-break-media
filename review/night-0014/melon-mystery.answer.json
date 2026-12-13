@@ -1,0 +1,13 @@
+{
+ "title": "Melon Mystery",
+ "question": "Both scales are balanced. How heavy is one melon?",
+ "rule": "All melons weigh the same, and so do all pumpkins.",
+ "answer": "7 kg",
+ "decoy": "10 kg: giving the weight of a pumpkin instead",
+ "difficulty": 3,
+ "difficulty_basis": "neither scale can be solved alone; the pumpkin from one has to be swapped into the other",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

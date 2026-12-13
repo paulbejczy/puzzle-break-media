@@ -1,0 +1,13 @@
+{
+ "title": "Sneaky Snail",
+ "question": "A snail starts at the bottom of a 20 metre well. On which day does it get out?",
+ "rule": "It climbs 7 m by day and slips 4 m each night. It rests every third day, but still slips.",
+ "answer": "day 17",
+ "decoy": "day 7: subtracting each night from each day and forgetting both the rest days and the final climb",
+ "difficulty": 4,
+ "difficulty_basis": "the rest days change the pattern, and the snail is out before it can slip on the last day",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

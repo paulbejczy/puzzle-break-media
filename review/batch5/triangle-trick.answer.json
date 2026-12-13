@@ -1,0 +1,13 @@
+{
+ "title": "Triangle Trick",
+ "question": "What do the numbers in row 9 add up to?",
+ "rule": "Each row starts and ends with its row number. Inside, add the two numbers above.",
+ "answer": "766",
+ "decoy": "736: doubling the row 5 total four times and forgetting the edges",
+ "difficulty": 3,
+ "difficulty_basis": "each row total is twice the one above plus two, which has to be found and carried to row 9",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

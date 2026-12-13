@@ -1,0 +1,13 @@
+{
+ "title": "Tunnel Time",
+ "question": "For how many seconds is the whole train hidden inside the tunnel?",
+ "rule": "The train is 250 m long and runs at 90 km an hour. The tunnel is 1 km long.",
+ "answer": "30 seconds",
+ "decoy": "50 seconds: adding the train length to the tunnel length",
+ "difficulty": 3,
+ "difficulty_basis": "the speed must be turned into metres per second, and the hidden stretch is tunnel minus train",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

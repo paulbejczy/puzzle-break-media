@@ -1,0 +1,13 @@
+{
+ "title": "Chime Challenge",
+ "question": "Both clocks start striking twelve together. How many separate chimes do you hear?",
+ "rule": "Clock A takes 6 seconds to strike 4. Clock B takes 6 seconds to strike 3.",
+ "answer": "20",
+ "decoy": "24: counting both clocks and ignoring the chimes that sound at the same moment",
+ "difficulty": 4,
+ "difficulty_basis": "the gaps are 2 and 3 seconds (not 1.5 and 2), and shared moments must be counted once",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}
