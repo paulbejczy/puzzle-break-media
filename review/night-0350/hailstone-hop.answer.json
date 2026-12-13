@@ -1,0 +1,5 @@
+{
+ "title": "Hailstone Hop",
+ "question": "Start at 7 and follow the two rules. How many steps until you reach 1?",
+ "answer": "16"
+}
