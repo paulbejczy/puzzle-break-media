@@ -1,0 +1,10 @@
+{
+ "title": "Moon Mass",
+ "question": "An astronaut steps on a scale on the Moon. What number does the scale show?",
+ "answer": "15",
+ "decoy": "90: mass stays the same, but a spring scale reads weight",
+ "difficulty": 3,
+ "theme": "science",
+ "category": "science",
+ "music": "detective-jazz melody: crystal and pad synths, synth bass"
+}

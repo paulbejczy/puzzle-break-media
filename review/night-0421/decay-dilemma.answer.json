@@ -1,0 +1,10 @@
+{
+ "title": "Decay Dilemma",
+ "question": "A radioactive sample slowly decays. How long is one half-life?",
+ "answer": "6 days",
+ "decoy": "8 days: counting three halvings instead of four",
+ "difficulty": 3,
+ "theme": "science",
+ "category": "science",
+ "music": "detective-jazz melody: calliope/saw lead, sweep pad, lead bass"
+}

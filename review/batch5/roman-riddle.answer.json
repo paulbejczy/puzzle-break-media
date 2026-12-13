@@ -1,0 +1,10 @@
+{
+ "title": "Roman Riddle",
+ "question": "Add the two Roman stones. Write the total in Roman numerals.",
+ "answer": "MDXX",
+ "decoy": "MDCCXX: reading CD as 600 instead of 400",
+ "difficulty": 3,
+ "theme": "history",
+ "category": "history",
+ "music": "detective-jazz melody: cornu horns, tibia pipes, cithara, frame drum"
+}

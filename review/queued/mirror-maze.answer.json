@@ -4,6 +4,7 @@
  "answer": "B",
  "decoy": "D: reading straight up from the first bounce without tracing the later mirrors",
  "difficulty": 4,
+ "music": "detective-jazz melody: calliope/saw lead, sweep pad, lead bass",
  "theme": "science",
- "music": "unchanged detective-jazz bed (electronic re-scoring not done, see held_for_paul.md)"
+ "category": "science"
 }

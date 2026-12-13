@@ -1,0 +1,10 @@
+{
+ "title": "Density Dig",
+ "question": "A metal cube hides a hollow inside. How heavy is 1 cm\u00b3 of this metal?",
+ "answer": "9 g/cm\u00b3",
+ "decoy": "7.9 g: dividing by the whole 64 cm\u00b3, hole and all",
+ "difficulty": 3,
+ "theme": "science",
+ "category": "science",
+ "music": "detective-jazz melody: saw lead, polysynth, synth bass"
+}

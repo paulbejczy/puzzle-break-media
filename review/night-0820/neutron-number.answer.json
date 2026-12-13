@@ -1,0 +1,10 @@
+{
+ "title": "Neutron Number",
+ "question": "A carbon-14 atom decays. How many neutrons does it have then?",
+ "answer": "7",
+ "decoy": "8: the count before the decay",
+ "difficulty": 3,
+ "theme": "science",
+ "category": "science",
+ "music": "detective-jazz melody: calliope/saw lead, sweep pad, lead bass"
+}
