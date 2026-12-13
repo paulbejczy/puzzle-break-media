@@ -2,5 +2,6 @@
  "title": "Colony Count",
  "question": "This colony changes all at once. How many cells live after 2 rounds?",
  "answer": "9",
- "difficulty": 3
+ "difficulty": 3,
+ "decoy": "counting after only one round, or forgetting that births and deaths happen at once"
 }

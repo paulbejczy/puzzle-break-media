@@ -2,5 +2,6 @@
  "title": "Slash Sleuth",
  "question": "Draw a slash in every square. What does the gold row look like?",
  "answer": "/ \\ \\ \\ \\",
- "difficulty": 4
+ "difficulty": 4,
+ "decoy": "filling the gold row from its own numbers only, which allows a loop"
 }

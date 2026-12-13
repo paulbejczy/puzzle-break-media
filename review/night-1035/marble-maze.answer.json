@@ -2,5 +2,6 @@
  "title": "Marble Maze",
  "question": "A hundred marbles drop one by one. Where does the last marble land?",
  "answer": "G",
- "difficulty": 4
+ "difficulty": 4,
+ "decoy": "the box where the first marble lands"
 }

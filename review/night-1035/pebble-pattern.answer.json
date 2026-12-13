@@ -2,5 +2,6 @@
  "title": "Pebble Pattern",
  "question": "Fill every square black or white. Which gold squares are black?",
  "answer": "D E",
- "difficulty": 4
+ "difficulty": 4,
+ "decoy": "judging each gold square by its nearest pebbles only"
 }

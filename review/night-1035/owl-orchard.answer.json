@@ -2,5 +2,6 @@
  "title": "Owl Orchard",
  "question": "Six owls hide in this orchard. Which column has the arrow row's owl?",
  "answer": "E",
- "difficulty": 4
+ "difficulty": 4,
+ "decoy": "guessing a column from the arrow row alone, without placing the other owls"
 }
