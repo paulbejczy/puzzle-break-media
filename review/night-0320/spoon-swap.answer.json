@@ -1,5 +1,10 @@
 {
  "title": "Spoon Swap",
  "question": "A spoon of milk goes into the tea; stir. One spoonful goes back. Which is more?",
- "answer": "Equal amounts"
+ "answer": "Equal amounts",
+ "decoy": "More milk in the tea, because the first spoon was pure milk",
+ "difficulty": 4,
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original classical melody: oboe, piano, clarinet, strings, cello"
 }

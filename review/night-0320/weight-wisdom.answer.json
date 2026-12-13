@@ -1,5 +1,10 @@
 {
  "title": "Weight Wisdom",
  "question": "Weigh any whole load from 1 to 40 grams. What is the fewest weights you need?",
- "answer": "4"
+ "answer": "4",
+ "decoy": "6: the weights 1, 2, 4, 8, 16 and 32 on one pan only",
+ "difficulty": 4,
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original classical melody: flute, harp, oboe, strings, bass"
 }

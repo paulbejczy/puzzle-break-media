@@ -1,5 +1,10 @@
 {
  "title": "Bishop Bound",
  "question": "Place bishops on an empty chessboard. At most how many, with none attacking?",
- "answer": "14"
+ "answer": "14",
+ "decoy": "8: one bishop for each row, as with rooks",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original classical melody: flute, harp, oboe, strings, bass"
 }

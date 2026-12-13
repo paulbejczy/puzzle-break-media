@@ -1,5 +1,10 @@
 {
  "title": "Girdle Gap",
  "question": "A rope hugs the equator. Add 1 meter. How high can it float, all the way around?",
- "answer": "about 16 cm"
+ "answer": "about 16 cm",
+ "decoy": "Almost nothing: one metre cannot matter on something so large",
+ "difficulty": 4,
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
 }

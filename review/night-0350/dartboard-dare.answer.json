@@ -1,5 +1,10 @@
 {
  "title": "Dartboard Dare",
  "question": "Score exactly 100 with these numbers. What is the fewest darts you need?",
- "answer": "6"
+ "answer": "6",
+ "decoy": "5: hoping five of the larger numbers reach exactly 100",
+ "difficulty": 4,
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original classical melody: oboe, piano, clarinet, strings, cello"
 }

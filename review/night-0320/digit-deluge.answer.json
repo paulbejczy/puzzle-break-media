@@ -1,5 +1,10 @@
 {
  "title": "Digit Deluge",
  "question": "Write every number from 1 to 99. What do all the digits add up to?",
- "answer": "900"
+ "answer": "900",
+ "decoy": "855: counting the units digits and only part of the tens digits",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
 }

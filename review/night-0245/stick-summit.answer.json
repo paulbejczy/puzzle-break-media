@@ -1,5 +1,10 @@
 {
  "title": "Stick Summit",
  "question": "You have 7 sticks. Using all of them, what is the biggest number you can make?",
- "answer": "711"
+ "answer": "711",
+ "decoy": "8: spending all seven sticks on the single digit 8",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
 }
