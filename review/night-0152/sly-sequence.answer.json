@@ -1,0 +1,13 @@
+{
+ "title": "Sly Sequence",
+ "question": "Which letter comes next in this row?",
+ "rule": "The row follows something you learned as a child, read in order.",
+ "answer": "E",
+ "decoy": "N: guessing that the letters are the starts of number words",
+ "difficulty": 3,
+ "difficulty_basis": "the letters are the endings, not the beginnings, of the counting words",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

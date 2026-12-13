@@ -1,0 +1,13 @@
+{
+ "title": "Color Chart",
+ "question": "You have four paints. In how many ways can this map be painted?",
+ "rule": "Regions that share a border must differ, and each region has its own number.",
+ "answer": "120",
+ "decoy": "192: forgetting that the last outer region also touches the first",
+ "difficulty": 4,
+ "difficulty_basis": "after the middle is chosen, a closed ring of five regions must be coloured with three paints",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

@@ -1,0 +1,13 @@
+{
+ "title": "Age Algebra",
+ "question": "How old is Mia now?",
+ "rule": "Five years ago Mum was five times as old as Mia, and in ten years she will be twice as old.",
+ "answer": "10",
+ "decoy": "5: this is the age Mia was five years ago",
+ "difficulty": 3,
+ "difficulty_basis": "two equations at two different times must be solved together",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

@@ -1,0 +1,13 @@
+{
+ "title": "Final Figure",
+ "question": "What is the last digit of this sum?",
+ "rule": "The small number says how many times the big number is multiplied by itself.",
+ "answer": "1",
+ "decoy": "9: using the last digit of the first power only",
+ "difficulty": 3,
+ "difficulty_basis": "two different repeating cycles of last digits have to be followed and combined",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

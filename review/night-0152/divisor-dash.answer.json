@@ -1,0 +1,13 @@
+{
+ "title": "Divisor Dash",
+ "question": "Which is the smallest number that fits both rules on the card?",
+ "rule": "Both rules must hold for the very same number.",
+ "answer": "301",
+ "decoy": "61: it leaves 1 each time but cannot be shared by 7",
+ "difficulty": 3,
+ "difficulty_basis": "numbers one above a multiple of 60 have to be tried until one divides by 7",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

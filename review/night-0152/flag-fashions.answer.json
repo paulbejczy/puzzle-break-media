@@ -1,0 +1,13 @@
+{
+ "title": "Flag Fashions",
+ "question": "How many different five-stripe flags can be made from these three paints?",
+ "rule": "Touching stripes differ, and a flag turned upside down counts as the same flag.",
+ "answer": "30",
+ "decoy": "48: counting a flag and its upside-down twin as two",
+ "difficulty": 4,
+ "difficulty_basis": "all stripe orders must be counted and then the pairs folded together, keeping the self-mirroring ones apart",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

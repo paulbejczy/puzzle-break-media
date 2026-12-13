@@ -1,0 +1,13 @@
+{
+ "title": "Paper Power",
+ "question": "How many times must you fold it to make a stack taller than 30 metres?",
+ "rule": "The sheet is 0.1 millimetres thick, and every fold doubles the stack.",
+ "answer": "19",
+ "decoy": "18: that stack is only about 26 metres high",
+ "difficulty": 3,
+ "difficulty_basis": "millimetres and metres must be matched and the doubling carried until it passes 300,000 layers",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}
