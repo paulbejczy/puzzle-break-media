@@ -1,0 +1,13 @@
+{
+ "title": "Tide Trick",
+ "question": "The tide rises 90 cm. Unloading lifts the ship 60 cm. How many rungs are wet?",
+ "rule": "Count both ladders: four rungs of each are under water, 30 cm apart.",
+ "answer": "9",
+ "decoy": "8: thinking that neither ladder changes",
+ "difficulty": 3,
+ "difficulty_basis": "one ladder is fixed to the pier and one moves with the ship, and unloading lifts only the ship",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

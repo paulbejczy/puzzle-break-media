@@ -1,0 +1,13 @@
+{
+ "title": "Resistor Riddle",
+ "question": "What is the total resistance between points A and B?",
+ "rule": "All values on the parts are in ohms.",
+ "answer": "9 ohms",
+ "decoy": "31 ohms: simply adding all five values together",
+ "difficulty": 3,
+ "difficulty_basis": "the network has to be folded from the far end, switching between adding side by side paths and parts in line",
+ "theme": "science",
+ "category": "science",
+ "music": "original classical melody: flute, harp, celesta, cello",
+ "music_style": "original warm classical arrangement: flute, harp, celesta, cello"
+}

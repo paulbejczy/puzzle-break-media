@@ -1,0 +1,13 @@
+{
+ "title": "Odometer Oddity",
+ "question": "After how many days does the reading next look the same from left and right?",
+ "rule": "The car drives 40 miles every day, and only the reading at day\u2019s end counts.",
+ "answer": "28",
+ "decoy": "3: rounding the next mirrored number, 110 miles away, up to whole days",
+ "difficulty": 4,
+ "difficulty_basis": "every mirrored number must be checked against steps of 40 miles, and none below 17000 is ever landed on",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

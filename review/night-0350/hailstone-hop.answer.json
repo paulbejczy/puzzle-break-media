@@ -1,0 +1,13 @@
+{
+ "title": "Hailstone Hop",
+ "question": "Which start number from 1 to 10 takes the most steps to reach 1?",
+ "rule": "Halve an even number. For an odd number, multiply by 3 and add 1.",
+ "answer": "9",
+ "decoy": "7: it climbs high and feels longest, but takes three steps fewer",
+ "difficulty": 3,
+ "difficulty_basis": "several long chains have to be followed, reusing the ones already done",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

@@ -1,0 +1,13 @@
+{
+ "title": "Reversal Riddle",
+ "question": "Start at 97. How many additions until the total reads the same from left and right?",
+ "rule": "Turn the number back to front, add the two, and repeat with each total.",
+ "answer": "6",
+ "decoy": "5: stopping at 14003, which only looks nearly symmetrical",
+ "difficulty": 3,
+ "difficulty_basis": "six additions must be done in a row without one slip, and the totals keep growing",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

@@ -1,0 +1,13 @@
+{
+ "title": "Cat Conundrum",
+ "question": "Six cats catch 4 mice in 8 minutes. How many kittens catch 30 mice in 20 minutes?",
+ "rule": "A kitten hunts exactly half as fast as a grown cat.",
+ "answer": "36",
+ "decoy": "18: that is the number of grown cats, not of kittens",
+ "difficulty": 3,
+ "difficulty_basis": "the pace of one cat must be found first, then halved, then scaled to a new number of mice and a new time",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

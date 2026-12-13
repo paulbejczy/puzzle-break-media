@@ -1,0 +1,13 @@
+{
+ "title": "Bench Buddies",
+ "question": "In how many orders can these six friends sit in a row on the bench?",
+ "rule": "Ava and Ben must sit together. Cal and Dee must not sit together.",
+ "answer": "144",
+ "decoy": "240: forgetting the rule that keeps Cal and Dee apart",
+ "difficulty": 4,
+ "difficulty_basis": "the pair is treated as one block, and then the cases where the other two still touch are taken away",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}
