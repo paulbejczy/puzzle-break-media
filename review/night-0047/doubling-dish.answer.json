@@ -1,6 +1,6 @@
 {
- "title": "Doubling Dish",
- "question": "Cells in a dish double every minute. Start with 4. When is the dish full?",
- "answer": "minute 28",
+ "title": "Dish Dilution",
+ "question": "A sample has 1,000,000 germs per mL. Diluted 1 in 10, three times. Per mL now?",
+ "answer": "1,000",
  "theme": "science"
 }
