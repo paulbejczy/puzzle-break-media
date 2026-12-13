@@ -1,0 +1,5 @@
+{
+ "title": "Bishop Bound",
+ "question": "Place bishops on an empty chessboard. At most how many, with none attacking?",
+ "answer": "14"
+}
