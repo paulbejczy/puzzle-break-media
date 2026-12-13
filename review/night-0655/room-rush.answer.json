@@ -1,5 +1,5 @@
 {
  "title": "Room Rush",
- "question": "No two classes can share a room at once. What is the fewest rooms needed?",
+ "question": "No two classes can share a room at once. What is the smallest number of rooms needed?",
  "answer": "3"
 }
