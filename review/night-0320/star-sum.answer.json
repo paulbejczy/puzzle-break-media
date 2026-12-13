@@ -1,5 +1,10 @@
 {
  "title": "Star Sum",
  "question": "Look at the 5 sharp tips of this star. What do their 5 angles add up to?",
- "answer": "180 degrees"
+ "answer": "180 degrees",
+ "decoy": "360 degrees: treating the tips like the outside angles of a pentagon",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original classical melody: oboe, piano, clarinet, strings, cello"
 }

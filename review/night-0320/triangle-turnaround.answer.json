@@ -1,5 +1,10 @@
 {
  "title": "Triangle Turnaround",
  "question": "Point this coin triangle downward. What is the fewest coins you must move?",
- "answer": "3"
+ "answer": "3",
+ "decoy": "4: moving the whole bottom row",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
 }

@@ -1,5 +1,10 @@
 {
  "title": "Triangle Tally",
  "question": "Every side is split into 4 parts. How many triangles can you find?",
- "answer": "27"
+ "answer": "27",
+ "decoy": "16: counting only the smallest triangles",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original classical melody: oboe, piano, clarinet, strings, cello"
 }

@@ -1,5 +1,10 @@
 {
  "title": "Peg Polygon",
  "question": "A band is stretched around some pegs. What area does it enclose?",
- "answer": "9 squares"
+ "answer": "9 squares",
+ "decoy": "12: counting every square the band touches as a whole one",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original classical melody: oboe, piano, clarinet, strings, cello"
 }

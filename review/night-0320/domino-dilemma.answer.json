@@ -1,5 +1,10 @@
 {
  "title": "Domino Dilemma",
  "question": "Two opposite corners are cut off. How many dominoes can fit, at most?",
- "answer": "30"
+ "answer": "30",
+ "decoy": "31: half of the 62 squares",
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
 }
