@@ -1,0 +1,13 @@
+{
+ "title": "Calendar Corners",
+ "question": "This month has five Mondays. On which day of the week is the 20th?",
+ "rule": "The five Monday dates add up to 80.",
+ "answer": "Friday",
+ "decoy": "Thursday: counting one day too few from the Monday before",
+ "difficulty": 3,
+ "difficulty_basis": "the middle Monday comes from the total, and the other dates are then counted out in weeks",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

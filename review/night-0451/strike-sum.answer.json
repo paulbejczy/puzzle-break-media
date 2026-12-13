@@ -1,0 +1,13 @@
+{
+ "title": "Strike Sum",
+ "question": "How many strikes do you hear from 6:15 in the morning to 6:15 in the evening?",
+ "rule": "The clock strikes the hour on each full hour and once on each half hour.",
+ "answer": "90",
+ "decoy": "78: forgetting the single strikes on the half hours",
+ "difficulty": 3,
+ "difficulty_basis": "the hours cross noon, where the count drops back to one, and the half hours must be added",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

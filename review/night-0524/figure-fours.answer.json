@@ -1,0 +1,13 @@
+{
+ "title": "Figure Fours",
+ "question": "How many different shapes can you make by joining five squares edge to edge?",
+ "rule": "A shape that is only turned or flipped over is not counted again.",
+ "answer": "12",
+ "decoy": "11: missing one of the shapes that branch",
+ "difficulty": 5,
+ "difficulty_basis": "the shapes must be built up in an orderly way and each new one checked against all turned and flipped copies",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

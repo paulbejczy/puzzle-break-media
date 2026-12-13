@@ -1,0 +1,13 @@
+{
+ "title": "Sand Sync",
+ "question": "In two hours, at how many different moments does at least one glass run out?",
+ "rule": "All three start together, and each is turned over the instant it empties.",
+ "answer": "34",
+ "decoy": "43: counting moments that two glasses share more than once",
+ "difficulty": 4,
+ "difficulty_basis": "the times of three glasses must be merged, removing shared moments without removing them twice",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

@@ -1,0 +1,13 @@
+{
+ "title": "Scoop Selection",
+ "question": "You order three scoops in a cup. How many different cups are possible?",
+ "rule": "A flavor may repeat, order does not matter, and vanilla never goes with mint.",
+ "answer": "50",
+ "decoy": "56: forgetting that vanilla and mint may not share a cup",
+ "difficulty": 3,
+ "difficulty_basis": "cups with one, two and three kinds of flavor must all be counted, then the banned mixes removed",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

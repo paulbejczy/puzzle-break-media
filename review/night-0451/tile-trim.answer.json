@@ -1,0 +1,13 @@
+{
+ "title": "Tile Trim",
+ "question": "The path uses as many tiles as the pool would. How long is the pool?",
+ "rule": "The pool is 12 tiles wide, and the path around it is 2 tiles wide.",
+ "answer": "8 tiles",
+ "decoy": "6 tiles: forgetting the four corner blocks of the path",
+ "difficulty": 4,
+ "difficulty_basis": "the unknown length appears in both the pool and the whole rectangle, and the corners must be included",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

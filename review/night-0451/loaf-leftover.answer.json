@@ -1,0 +1,13 @@
+{
+ "title": "Loaf Leftover",
+ "question": "Three friends eat from one sliced loaf and 5 slices stay. How many slices did it have?",
+ "rule": "Tom ate a third, Mia a quarter of the rest, then Sam half of the rest and 1 more.",
+ "answer": "24",
+ "decoy": "12: undoing only what Sam ate",
+ "difficulty": 3,
+ "difficulty_basis": "the three meals have to be undone from the last one back, including the single extra slice",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

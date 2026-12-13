@@ -1,0 +1,13 @@
+{
+ "title": "Point Puzzle",
+ "question": "What do the seven sharp tip angles of this star add up to?",
+ "rule": "Each line runs from a tip to the second tip further on.",
+ "answer": "540 degrees",
+ "decoy": "180 degrees: assuming it matches the five-pointed star",
+ "difficulty": 4,
+ "difficulty_basis": "the turning of the pen along the whole path must be followed, which goes round twice",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}
