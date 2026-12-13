@@ -1,0 +1,13 @@
+{
+ "title": "Coin Counter",
+ "question": "What is the fewest coins that can pay exactly 89?",
+ "rule": "You may use each kind of coin as often as you like.",
+ "answer": "5",
+ "decoy": "7: always taking the biggest coin that still fits",
+ "difficulty": 4,
+ "difficulty_basis": "taking the largest coin first is a trap; several mixes have to be tried",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

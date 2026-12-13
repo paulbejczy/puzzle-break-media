@@ -1,0 +1,13 @@
+{
+ "title": "Calendar Count",
+ "question": "This is January of a leap year. What day of the week is 4 July?",
+ "rule": "February has 29 days this year.",
+ "answer": "Friday",
+ "decoy": "Thursday: counting February as 28 days",
+ "difficulty": 4,
+ "difficulty_basis": "six months of different lengths, including the leap day, must be added and reduced to weekdays",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

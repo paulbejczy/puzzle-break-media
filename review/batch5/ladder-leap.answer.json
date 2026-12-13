@@ -1,0 +1,13 @@
+{
+ "title": "Ladder Leap",
+ "question": "Turn the top word into the bottom word. Which word goes in the gold row?",
+ "rule": "Change one letter on each step, and make a real word every time.",
+ "answer": "BEND",
+ "decoy": "HANK: changing the first letter first, which cannot reach the bottom word in time",
+ "difficulty": 3,
+ "difficulty_basis": "two hidden words have to be found before the gold row is certain",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

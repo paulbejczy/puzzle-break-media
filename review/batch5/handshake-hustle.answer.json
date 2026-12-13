@@ -1,0 +1,13 @@
+{
+ "title": "Handshake Hustle",
+ "question": "Six couples meet. How many handshakes happen?",
+ "rule": "Everyone shakes hands once with everyone except their own partner.",
+ "answer": "60",
+ "decoy": "66: letting partners shake hands too",
+ "difficulty": 3,
+ "difficulty_basis": "count all pairs of twelve people, then remove the six couples (or avoid counting each handshake twice)",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

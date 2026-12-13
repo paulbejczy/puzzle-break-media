@@ -1,0 +1,13 @@
+{
+ "title": "Arrow Around",
+ "question": "The arrow turns a little more each time. Which way does arrow 12 point?",
+ "rule": "Every turn goes clockwise.",
+ "answer": "right",
+ "decoy": "left: adding one turn too many",
+ "difficulty": 3,
+ "difficulty_basis": "the growing turn (1, 2, 3 eighths) has to be spotted and then carried forward eight more arrows",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

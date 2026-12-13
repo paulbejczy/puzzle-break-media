@@ -1,0 +1,13 @@
+{
+ "title": "Matchstick March",
+ "question": "How many matches build a grid 9 squares wide and 7 squares tall?",
+ "rule": "This small one is 3 wide and 2 tall. Neighbouring squares share a match.",
+ "answer": "142",
+ "decoy": "252: using four matches for every square",
+ "difficulty": 3,
+ "difficulty_basis": "shared sides mean the flat and upright matches must be counted line by line",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

@@ -1,0 +1,13 @@
+{
+ "title": "Bridge Builder",
+ "question": "Which one word can join all four of these to make new words?",
+ "rule": "It may go in front of a word or after it.",
+ "answer": "BACK",
+ "decoy": "SIDE: it works with FIRE, but not with HORSE",
+ "difficulty": 3,
+ "difficulty_basis": "four words, and the missing word sometimes goes in front and sometimes behind",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}
