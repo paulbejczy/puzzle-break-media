@@ -1,0 +1,5 @@
+{
+ "title": "Fork Finder",
+ "question": "It is X's turn in this tic-tac-toe game. Which move lets X force a win?",
+ "answer": "top middle"
+}
