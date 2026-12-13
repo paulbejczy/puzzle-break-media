@@ -1,5 +1,5 @@
 {
  "title": "Builder Bottleneck",
- "question": "A crew builds a small house. What is the fewest days it can take?",
+ "question": "A crew builds a small house. What is the smallest number of days it can take?",
  "answer": "13 days"
 }
