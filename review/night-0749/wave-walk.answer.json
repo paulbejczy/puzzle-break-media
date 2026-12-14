@@ -1,0 +1,13 @@
+{
+ "title": "Wave Walk",
+ "question": "How far does the red bead travel while 10 waves pass?",
+ "rule": "It swings 5 cm above and 5 cm below the middle line.",
+ "answer": "200 cm",
+ "decoy": "100 cm: counting only one way through each swing",
+ "difficulty": 3,
+ "difficulty_basis": "the bead goes nowhere along the rope; each wave moves it up and down four times the height",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: vibraphone, piano, harp, celesta, cello",
+ "music_style": "original warm classical arrangement: vibraphone, piano, harp, celesta, cello"
+}

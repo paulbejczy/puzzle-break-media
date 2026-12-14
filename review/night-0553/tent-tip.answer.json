@@ -1,0 +1,13 @@
+{
+ "title": "Tent Tip",
+ "question": "How wide is the red angle between the cord and the left side of the tent?",
+ "rule": "Both sides are equal. The cord BD is as long as the floor. The tip is 40 degrees.",
+ "answer": "30 degrees",
+ "decoy": "40 degrees: copying the angle at the tip",
+ "difficulty": 3,
+ "difficulty_basis": "two isosceles triangles have to be chained: the floor angles, then the cord triangle, then the difference",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

@@ -1,0 +1,13 @@
+{
+ "title": "Longitude Lag",
+ "question": "Sailing west round the world took a crew 80 days. How many passed at home?",
+ "rule": "The crew counts one day for every sunrise they see.",
+ "answer": "81",
+ "decoy": "79: correcting by a day in the wrong direction, which fits a trip eastwards",
+ "difficulty": 3,
+ "difficulty_basis": "sailing west once round the world swallows one sunrise, so home has seen one more",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

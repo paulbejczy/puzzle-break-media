@@ -1,0 +1,13 @@
+{
+ "title": "Jet Journey",
+ "question": "Two planes take off at once, toward each other. How long until they pass?",
+ "rule": "Red needs 6 hours for the whole trip. Blue needs only 4.",
+ "answer": "2 h 24 min",
+ "decoy": "2 h 30 min: taking half of the average flight time",
+ "difficulty": 3,
+ "difficulty_basis": "the two speeds have to be added as parts of the route per hour",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

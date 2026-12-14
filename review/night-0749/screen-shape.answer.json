@@ -1,0 +1,13 @@
+{
+ "title": "Screen Shape",
+ "question": "A tall phone video plays on a wide TV. What part of the screen shows picture?",
+ "rule": "Phone 9:16, TV 16:9. The video fills the height and keeps its shape.",
+ "answer": "81/256",
+ "decoy": "9/16: comparing 9 with 16 only once",
+ "difficulty": 4,
+ "difficulty_basis": "the video width must be found from the TV height and compared with the TV width",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

@@ -1,0 +1,13 @@
+{
+ "title": "Gene Grid",
+ "question": "The child shows brown. What is the chance it also carries a blue bead?",
+ "rule": "A child draws one bead from each parent. Each parent has one brown and one blue. Brown always shows.",
+ "answer": "2 in 3",
+ "decoy": "1 in 2: not ruling out the child with two blue beads",
+ "difficulty": 3,
+ "difficulty_basis": "showing brown removes one of the four equal cases, leaving three",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: celesta, harp, vibraphone, cello",
+ "music_style": "original warm classical arrangement: celesta, harp, vibraphone, cello"
+}

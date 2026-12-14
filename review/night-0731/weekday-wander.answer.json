@@ -1,0 +1,13 @@
+{
+ "title": "Weekday Wander",
+ "question": "Each jump is twice as long: 1 day, 2, 4, 8. Which day after 25 jumps?",
+ "rule": "The hand starts on Tuesday.",
+ "answer": "Wednesday",
+ "decoy": "Thursday: moving 2 to the power 25 days, one day too many",
+ "difficulty": 4,
+ "difficulty_basis": "the total is one less than 2 to the 25th, and the weekday pattern of the doubles repeats every three jumps",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

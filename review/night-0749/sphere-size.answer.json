@@ -1,0 +1,13 @@
+{
+ "title": "Sphere Size",
+ "question": "The gold ball is melted into balls half as wide. How many times more surface now?",
+ "rule": "All the gold is used.",
+ "answer": "2 times",
+ "decoy": "8 times: counting the new balls and forgetting that each has a quarter of the surface",
+ "difficulty": 3,
+ "difficulty_basis": "volume gives the number of balls, surface gives the share of each, and the two have to be combined",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

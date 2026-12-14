@@ -1,0 +1,13 @@
+{
+ "title": "Angle Answer",
+ "question": "Equal sticks zigzag out from the corner. What is the most that fit?",
+ "rule": "The two rails are 14 degrees apart. Each stick goes to the other rail, never back towards the corner.",
+ "answer": "7",
+ "decoy": "12: dividing 180 by 14",
+ "difficulty": 4,
+ "difficulty_basis": "each new stick leans 14 degrees more than the last and stops being possible once it would reach 90 degrees",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

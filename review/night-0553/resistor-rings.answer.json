@@ -1,0 +1,13 @@
+{
+ "title": "Resistor Rings",
+ "question": "What is the total resistance from the red end to the black end?",
+ "rule": "Every one of the seven resistors is 10 ohms.",
+ "answer": "15 ohms",
+ "decoy": "20 ohms: forgetting the straight bottom path past the diamond",
+ "difficulty": 4,
+ "difficulty_basis": "the balanced diamond has to be recognised, then combined with the path below it and the lead",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: marimba, piano, harp, vibraphone, cello",
+ "music_style": "original warm classical arrangement: marimba, piano, harp, vibraphone, cello"
+}

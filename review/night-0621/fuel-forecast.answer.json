@@ -1,0 +1,13 @@
+{
+ "title": "Fuel Forecast",
+ "question": "Two full cars. One may share fuel and drive home. How far can the other get?",
+ "rule": "A full tank drives 300 km. Only home has a pump.",
+ "answer": "400 km",
+ "decoy": "450 km: the helper handing over half a tank halfway",
+ "difficulty": 4,
+ "difficulty_basis": "the helper needs fuel to get home and the other tank only has room for what has been burned",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

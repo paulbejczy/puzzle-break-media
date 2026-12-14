@@ -1,0 +1,13 @@
+{
+ "title": "Zone Zigzag",
+ "question": "A plane flies there and back. How long does one flight take?",
+ "rule": "Out 10:00 to 15:00, back 17:00 to 18:00, all local clock times. Both flights take equally long.",
+ "answer": "3 hours",
+ "decoy": "5 hours: reading the flight out straight off the clocks",
+ "difficulty": 3,
+ "difficulty_basis": "the clock difference is added one way and taken off the other, so the two readings have to be combined",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

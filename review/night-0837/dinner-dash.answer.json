@@ -1,0 +1,13 @@
+{
+ "title": "Dinner Dash",
+ "question": "Five pancakes, a pan for two. What is the fewest minutes to cook them?",
+ "rule": "Each side needs one full minute.",
+ "answer": "5 minutes",
+ "decoy": "6 minutes: cooking them in pairs, with the fifth one alone",
+ "difficulty": 3,
+ "difficulty_basis": "ten sides fit in five full pans only if the last three pancakes are rotated through the pan",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

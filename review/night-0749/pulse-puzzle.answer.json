@@ -1,0 +1,13 @@
+{
+ "title": "Pulse Puzzle",
+ "question": "How many times a minute is this heart beating?",
+ "rule": "From the first beat to the tenth takes exactly 6 seconds.",
+ "answer": "90",
+ "decoy": "100: counting ten gaps between ten beats",
+ "difficulty": 3,
+ "difficulty_basis": "ten beats have only nine gaps between them",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: vibraphone, piano, harp, glockenspiel, cello",
+ "music_style": "original warm classical arrangement: vibraphone, piano, harp, glockenspiel, cello"
+}

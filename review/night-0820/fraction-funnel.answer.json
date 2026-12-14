@@ -1,0 +1,13 @@
+{
+ "title": "Fraction Funnel",
+ "question": "Three buyers empty the jar. How many cookies were in it?",
+ "rule": "Each buyer takes half of what is left, plus half a cookie. No cookie is ever broken.",
+ "answer": "7",
+ "decoy": "8: simply halving three times backwards",
+ "difficulty": 3,
+ "difficulty_basis": "the half cookie extra changes every step, so it has to be worked backwards from an empty jar",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

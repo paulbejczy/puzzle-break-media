@@ -1,0 +1,13 @@
+{
+ "title": "Garden Geometry",
+ "question": "The mower spirals inwards. How many times does it turn to cut the whole lawn?",
+ "rule": "It cuts one square wide, always turns right, and never drives over cut grass.",
+ "answer": "16",
+ "decoy": "18: assuming two more short turns in the middle",
+ "difficulty": 3,
+ "difficulty_basis": "the lengths of the shrinking sides have to be followed to the very middle",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

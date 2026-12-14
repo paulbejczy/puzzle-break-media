@@ -1,0 +1,13 @@
+{
+ "title": "Finish Fiasco",
+ "question": "Nine times a runner passes the one just ahead. Who finishes in second place?",
+ "rule": "Start order, first to last: red, blue, green, gold, pink. Watch who passes.",
+ "answer": "Red",
+ "decoy": "Pink: losing track one pass before the end",
+ "difficulty": 4,
+ "difficulty_basis": "the running order has to be held in the head and updated nine times",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}
