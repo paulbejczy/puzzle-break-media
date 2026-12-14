@@ -1,6 +1,13 @@
 {
  "title": "Star Sorting",
- "question": "Hide five stars in this colored grid. In the ringed row, which column has one?",
+ "question": "Which column hides the ringed row\u2019s star?",
  "answer": "Column E",
- "difficulty": 3
+ "difficulty": 3,
+ "decoy": "Column A: taking the first free ringed square",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: nylon guitar, harp, cello, flute",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: nylon guitar, harp, cello, flute",
+ "difficulty_basis": "five stars must be placed under three rules at once",
+ "rule_line": "One star per row, column and color, none touching."
 }

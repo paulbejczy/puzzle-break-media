@@ -1,7 +1,13 @@
 {
  "title": "Island Inking",
- "question": "Map the islands and the sea. Which gold squares are land?",
+ "question": "Which gold squares are dry land?",
  "answer": "C E",
  "difficulty": 4,
- "decoy": "assuming a gold square is land because a number is close by"
+ "decoy": "assuming a gold square is land because a number is close by",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: clarinet, piano, flute, strings, cello",
+ "difficulty_basis": "island sizes and the joined sea have to be solved together",
+ "rule_line": "Each number sizes one island. One sea, no 2 by 2."
 }
