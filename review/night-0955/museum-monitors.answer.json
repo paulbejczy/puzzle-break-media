@@ -1,6 +1,13 @@
 {
  "title": "Museum Monitors",
- "question": "Every room needs to be watched. What is the fewest number of cameras?",
+ "question": "What is the fewest number of cameras?",
  "answer": "6",
- "difficulty": 4
+ "difficulty": 4,
+ "decoy": "8: placing one camera for every two rooms",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: clarinet, piano, flute, strings, cello",
+ "difficulty_basis": "coverage must be planned so the watched areas barely overlap",
+ "rule_line": "A camera sees its room and rooms one door away."
 }

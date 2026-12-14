@@ -1,1 +1,13 @@
-{"title": "Domino Drop", "question": "One domino is missing from the set. Which one is it?", "answer": "0 and 2"}
+{
+ "title": "Domino Drop",
+ "question": "Which domino is missing from the set?",
+ "answer": "0 and 2",
+ "decoy": "naming a pair that only looks rare",
+ "difficulty": 3,
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: vibraphone, piano, upright bass, harp, celesta",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: vibraphone, piano, upright bass, harp, celesta",
+ "difficulty_basis": "all fifteen pairs have to be checked off one by one",
+ "rule_line": "A full set runs blank to 4, each pair once."
+}

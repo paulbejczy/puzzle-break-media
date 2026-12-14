@@ -1,7 +1,13 @@
 {
  "title": "Beacon Blaze",
- "question": "A signal fire spreads tower to tower. Which tower lights up last?",
+ "question": "Which tower catches fire last?",
  "answer": "E",
  "difficulty": 3,
- "decoy": "the tower drawn farthest from A"
+ "decoy": "the tower drawn farthest from A",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: clarinet, piano, flute, strings, cello",
+ "difficulty_basis": "the quickest route to every tower has to be compared",
+ "rule_line": "Fire starts at A. Road numbers are minutes."
 }

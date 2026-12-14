@@ -1,7 +1,13 @@
 {
  "title": "Heap Heist",
- "question": "Your move in this stone game. Which single move wins for sure?",
+ "question": "Which single move wins this stone game?",
  "answer": "take 6 from heap C",
  "difficulty": 4,
- "decoy": "emptying the biggest heap"
+ "decoy": "emptying the biggest heap",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: muted trumpet, piano, cello, clarinet",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: muted trumpet, piano, cello, clarinet",
+ "difficulty_basis": "the winning move leaves the three heaps balanced in binary",
+ "rule_line": "Take from one heap. The last stone wins."
 }

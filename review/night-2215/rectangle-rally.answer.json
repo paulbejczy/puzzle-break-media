@@ -1,1 +1,13 @@
-{"title": "Rectangle Rally", "question": "How many rectangles can you find in this window?", "answer": "36"}
+{
+ "title": "Rectangle Rally",
+ "question": "How many rectangles are in this window?",
+ "answer": "36",
+ "decoy": "10: counting the panes and the whole window",
+ "difficulty": 3,
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: vibraphone, piano, upright bass, harp, celesta",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: vibraphone, piano, upright bass, harp, celesta",
+ "difficulty_basis": "every pair of upright and level lines makes one rectangle",
+ "rule_line": "Squares count as rectangles too."
+}

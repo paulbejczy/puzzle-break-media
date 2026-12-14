@@ -1,7 +1,13 @@
 {
  "title": "Pond Path",
- "question": "A frog crosses this number pond. What is the fewest jumps to the end?",
+ "question": "How few jumps take the frog across?",
  "answer": "8",
  "difficulty": 4,
- "decoy": "always jumping toward the end square"
+ "decoy": "always jumping toward the end square",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: flute, harp, oboe, strings, bass",
+ "difficulty_basis": "the shortest route first jumps away from the end",
+ "rule_line": "Jump straight, as far as the number you stand on."
 }

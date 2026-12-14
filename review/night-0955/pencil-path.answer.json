@@ -1,6 +1,13 @@
 {
  "title": "Pencil Path",
- "question": "Trace this figure in one stroke. Which two dots can you start from?",
+ "question": "Which two dots can you start from?",
  "answer": "A and G",
- "difficulty": 3
+ "difficulty": 3,
+ "decoy": "the two corner dots that look like natural starts",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: oboe, piano, clarinet, strings, cello",
+ "difficulty_basis": "only the two dots with an odd number of lines work",
+ "rule_line": "Draw every line once without lifting the pencil."
 }

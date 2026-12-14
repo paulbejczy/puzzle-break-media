@@ -1,6 +1,13 @@
 {
  "title": "Loop Lasso",
- "question": "Join dots into one closed fence. How many fence pieces does it use?",
+ "question": "How long is the one closed fence?",
  "answer": "18",
- "difficulty": 4
+ "difficulty": 4,
+ "decoy": "counting only the pieces the numbers ask for",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: music box, harp, celesta, flute",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: music box, harp, celesta, flute",
+ "difficulty_basis": "the whole loop must be drawn before it can be counted",
+ "rule_line": "A number counts the fence pieces around its square."
 }

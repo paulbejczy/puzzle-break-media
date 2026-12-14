@@ -1,5 +1,13 @@
 {
  "title": "Tangled Tubes",
- "question": "Five taps, one thirsty flower. Which tap waters the flower?",
- "answer": "1"
+ "question": "Which tap waters the flower?",
+ "answer": "1",
+ "decoy": "3: the tap straight above the flower",
+ "difficulty": 3,
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: clarinet, piano, flute, strings, cello",
+ "difficulty_basis": "the path has to be traced through every crossbar",
+ "rule_line": "Water runs down and never climbs."
 }
