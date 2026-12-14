@@ -1,0 +1,13 @@
+{
+ "title": "Prime Prowler",
+ "question": "Which of these eight numbers is prime?",
+ "rule": "The other seven can all be divided.",
+ "answer": "227",
+ "decoy": "91: it looks prime but is 7 times 13",
+ "difficulty": 3,
+ "difficulty_basis": "seven of the numbers are products of two larger primes such as 7, 11, 13 and 17",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: nylon guitar, harp, cello, flute",
+ "music_style": "original warm classical arrangement: nylon guitar, harp, cello, flute"
+}

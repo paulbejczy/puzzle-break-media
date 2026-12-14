@@ -1,0 +1,13 @@
+{
+ "title": "Savings Sprout",
+ "question": "After how many years is there more than $500?",
+ "rule": "Each year the money grows 10%, then $20 is added.",
+ "answer": "6 years",
+ "decoy": "8 years: forgetting that interest also earns interest",
+ "difficulty": 3,
+ "difficulty_basis": "interest on interest and a yearly deposit have to be carried year by year until the line is crossed",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: muted trumpet, piano, cello, clarinet",
+ "music_style": "original warm classical arrangement: muted trumpet, piano, cello, clarinet"
+}

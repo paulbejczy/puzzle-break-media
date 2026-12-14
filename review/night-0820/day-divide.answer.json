@@ -1,0 +1,13 @@
+{
+ "title": "Day Divide",
+ "question": "What fraction of the whole day is the baby awake?",
+ "rule": "Blue marks each sleep on this 24-hour clock.",
+ "answer": "5/12",
+ "decoy": "7/12: giving the sleeping share",
+ "difficulty": 3,
+ "difficulty_basis": "four sleeps with awkward times, one of them across midnight, have to be added and taken from 24 hours",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

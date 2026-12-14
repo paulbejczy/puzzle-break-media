@@ -1,0 +1,13 @@
+{
+ "title": "Mode Mystery",
+ "question": "Which two shoe sizes are hidden in the closed boxes?",
+ "rule": "The average size is 41 and 38 is the single most common.",
+ "answer": "38 and 41",
+ "decoy": "38 and 38: it makes 38 common but the average comes out too low",
+ "difficulty": 3,
+ "difficulty_basis": "the average fixes the sum of the two hidden sizes, and the most common size decides how it splits",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: vibraphone, piano, upright bass, harp, celesta",
+ "music_style": "original warm classical arrangement: vibraphone, piano, upright bass, harp, celesta"
+}

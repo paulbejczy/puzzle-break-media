@@ -1,0 +1,13 @@
+{
+ "title": "Symbol Sums",
+ "question": "What is the value of the bottom row?",
+ "rule": "Every shape keeps one value all the way down.",
+ "answer": "61",
+ "decoy": "96: adding before multiplying",
+ "difficulty": 3,
+ "difficulty_basis": "the three pairs have to be added together to free each shape, then the multiplication comes first",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: music box, harp, celesta, flute",
+ "music_style": "original warm classical arrangement: music box, harp, celesta, flute"
+}

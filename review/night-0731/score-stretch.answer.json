@@ -1,0 +1,13 @@
+{
+ "title": "Score Stretch",
+ "question": "What must Sam score on the final exam to average 86?",
+ "rule": "The lowest quiz is dropped and the final counts twice.",
+ "answer": "91",
+ "decoy": "102: forgetting to drop the lowest quiz",
+ "difficulty": 3,
+ "difficulty_basis": "one score has to be dropped and the final counted as two scores before the total can be reversed",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

@@ -1,0 +1,13 @@
+{
+ "title": "Middle Mark",
+ "question": "How old is the person in the grey shadow?",
+ "rule": "Here the average age equals the middle age.",
+ "answer": "10",
+ "decoy": "17: assuming the middle age stays 21",
+ "difficulty": 4,
+ "difficulty_basis": "the hidden age decides which age is in the middle, so each position has to be tested against the average",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: church organ, piano, cello, oboe",
+ "music_style": "original warm classical arrangement: church organ, piano, cello, oboe"
+}

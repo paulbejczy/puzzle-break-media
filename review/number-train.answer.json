@@ -1,0 +1,13 @@
+{
+ "title": "Number Nudge",
+ "question": "Which number comes next?",
+ "rule": "The whole row follows one hidden plan.",
+ "answer": "32",
+ "decoy": "12: adding the last step of 3 to 9 instead of looking two places back",
+ "difficulty": 3,
+ "difficulty_basis": "two sequences take turns: one adds 3, 6, 9, 12, the other takes away 3, 4, 5",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

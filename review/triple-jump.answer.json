@@ -1,0 +1,13 @@
+{
+ "title": "Triple Trick",
+ "question": "Which number comes next?",
+ "rule": "The recipe changes a little at every step.",
+ "answer": "565",
+ "decoy": "560: multiplying by 5 and forgetting to add 5",
+ "difficulty": 4,
+ "difficulty_basis": "multiply by 1 and add 1, by 2 and add 2, by 3 and add 3, by 4 and add 4, then by 5 and add 5",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: vibraphone, piano, upright bass, harp, celesta",
+ "music_style": "original warm classical arrangement: vibraphone, piano, upright bass, harp, celesta"
+}
