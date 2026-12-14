@@ -6,5 +6,7 @@
  "difficulty": 3,
  "category": "general",
  "music": "original classical melody: flute, harp, oboe, strings, bass",
- "music_style": "original classical melody: flute, harp, oboe, strings, bass"
+ "music_style": "original classical melody: flute, harp, oboe, strings, bass",
+ "rule": "The rope cannot pass through the barn.",
+ "difficulty_basis": "the video sweeps only one quarter; the solver must see how much more the rope reaches around the barn"
 }

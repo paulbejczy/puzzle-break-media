@@ -5,7 +5,7 @@
  "answer": "16",
  "decoy": "15: counting five layers times three cuts and forgetting that cutting adds one",
  "difficulty": 3,
- "difficulty_basis": "every one of the fifteen crossings adds a piece to the single rope, and the folds keep neighbours joined",
+ "difficulty_basis": "the video makes the first cut; the solver must count the pieces after all three",
  "theme": "general",
  "category": "general",
  "music": "original classical melody: clarinet, piano, flute, strings, cello",

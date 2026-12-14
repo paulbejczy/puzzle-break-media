@@ -5,7 +5,7 @@
  "answer": "34",
  "decoy": "43: counting moments that two glasses share more than once",
  "difficulty": 4,
- "difficulty_basis": "the times of three glasses must be merged, removing shared moments without removing them twice",
+ "difficulty_basis": "the video shows the first sixteen minutes, before any two glasses meet; the solver must merge three lists over two hours",
  "theme": "general",
  "category": "general",
  "music": "original classical melody: clarinet, piano, flute, strings, cello",

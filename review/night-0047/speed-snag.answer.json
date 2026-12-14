@@ -5,7 +5,7 @@
  "answer": "60 miles per hour",
  "decoy": "40 miles per hour: taking the plain average of the two speeds",
  "difficulty": 3,
- "difficulty_basis": "speeds cannot be averaged; the total time allowed must be found first",
+ "difficulty_basis": "the video shows only the slow ride out; speeds cannot be averaged, so the time allowed must be found first",
  "theme": "general",
  "category": "general",
  "music": "original classical melody: flute, harp, oboe, strings, bass",

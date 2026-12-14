@@ -6,5 +6,7 @@
  "difficulty": 3,
  "category": "general",
  "music": "original classical melody: clarinet, piano, flute, strings, cello",
- "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello",
+ "rule": "Slide one coin at a time, flat on the table.",
+ "difficulty_basis": "the video shows one slide that does not by itself solve it; the solver must find the largest overlap of the two triangles"
 }

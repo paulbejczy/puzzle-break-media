@@ -5,7 +5,7 @@
  "answer": "8 m",
  "decoy": "22/3 m: treating the part on the wall as more ground shadow",
  "difficulty": 3,
- "difficulty_basis": "the wall part is added straight to the height that the ground shadow stands for",
+ "difficulty_basis": "the sun lowers until the shadow climbs the wall; the solver must treat the wall part separately",
  "theme": "general",
  "category": "general",
  "music": "original classical melody: oboe, piano, clarinet, strings, cello",
