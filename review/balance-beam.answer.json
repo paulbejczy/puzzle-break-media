@@ -1,0 +1,9 @@
+{
+ "title": "Balance Beam",
+ "answer": "A",
+ "difficulty": 4,
+ "decoy": "trading shapes using only one of the three scales",
+ "difficulty_basis": "three scales must be combined before the last pan can be weighed",
+ "question": "How many cubes will balance these?",
+ "rule_line": "Every scale above is in perfect balance."
+}

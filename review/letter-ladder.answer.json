@@ -1,0 +1,9 @@
+{
+ "title": "Letter Ladder",
+ "answer": "C",
+ "difficulty": 3,
+ "decoy": "4: taking the direct-looking route through words that are not there",
+ "difficulty_basis": "dead ends force a longer chain of six words",
+ "question": "How few changes turn DEAL into FUEL?",
+ "rule_line": "Change one letter and use only these words."
+}

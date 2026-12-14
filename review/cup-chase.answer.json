@@ -1,0 +1,9 @@
+{
+ "title": "Cup Chase",
+ "answer": "C",
+ "difficulty": 3,
+ "decoy": "E: following the red ball instead",
+ "difficulty_basis": "nine swaps with a second ball as a distraction",
+ "question": "Which spot now hides the blue ball?",
+ "rule_line": "Two balls hide while the cups swap nine times."
+}

@@ -1,0 +1,9 @@
+{
+ "title": "Cipher Cards",
+ "answer": "C",
+ "difficulty": 3,
+ "decoy": "shifting every letter by the same number of places",
+ "difficulty_basis": "the shift grows from letter to letter and has to be found first",
+ "question": "What is the secret code for RIVER?",
+ "rule_line": "PLANT shows you the hidden rule."
+}
