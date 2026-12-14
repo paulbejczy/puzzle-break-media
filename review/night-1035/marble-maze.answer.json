@@ -3,5 +3,9 @@
  "question": "A hundred marbles drop one by one. Where does the last marble land?",
  "answer": "G",
  "difficulty": 4,
- "decoy": "the box where the first marble lands"
+ "decoy": "the box where the first marble lands",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "difficulty_basis": "the video shows three drops; the solver must run the fourth, notice the switches repeat every eight marbles and reduce 100"
 }

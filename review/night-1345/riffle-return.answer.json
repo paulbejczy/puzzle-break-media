@@ -6,5 +6,6 @@
  "decoy": "6, half the number of cards",
  "music_style": "original classical melody: flute, harp, oboe, strings, bass",
  "category": "general",
- "music": "original classical melody: flute, harp, oboe, strings, bass"
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "difficulty_basis": "the video shows one shuffle; the solver must follow the cards through further shuffles until all twelve are home"
 }
