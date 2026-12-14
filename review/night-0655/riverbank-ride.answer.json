@@ -1,5 +1,13 @@
 {
  "title": "Riverbank Ride",
- "question": "Ride to the river, then on to camp. What is the shortest total ride?",
- "answer": "10 km"
+ "question": "What is the shortest ride to camp?",
+ "answer": "10 km",
+ "decoy": "about 10.9 km: down to the nearest bank first, then straight to camp",
+ "difficulty": 3,
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: muted trumpet, piano, cello, clarinet",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: muted trumpet, piano, cello, clarinet",
+ "difficulty_basis": "mirror the camp across the river and measure one straight line",
+ "rule_line": "The rider must touch the river on the way."
 }

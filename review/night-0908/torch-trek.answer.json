@@ -1,6 +1,13 @@
 {
  "title": "Torch Trek",
- "question": "Four hikers cross a shaky bridge at night. What is the fastest time for all four?",
+ "question": "How fast can all four hikers cross?",
  "answer": "17 minutes",
- "difficulty": 4
+ "difficulty": 4,
+ "decoy": "19 minutes: the fastest hiker escorts everyone",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: nylon guitar, harp, cello, flute",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: nylon guitar, harp, cello, flute",
+ "difficulty_basis": "sending the two slowest together needs a returning hiker placed on the far side first",
+ "rule_line": "At most two cross at once, always with the torch."
 }

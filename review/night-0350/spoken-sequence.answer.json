@@ -1,5 +1,13 @@
 {
  "title": "Spoken Sequence",
- "question": "Each row describes the row above it. What is the next row?",
- "answer": "312211"
+ "question": "What is the next row of numbers?",
+ "answer": "312211",
+ "decoy": "122211: reading the last row from right to left",
+ "difficulty": 3,
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: vibraphone, piano, upright bass, harp, celesta",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: vibraphone, piano, upright bass, harp, celesta",
+ "difficulty_basis": "the rows must be read aloud as counts and digits, then the last row split into three runs",
+ "rule_line": "Each row describes the row above it."
 }

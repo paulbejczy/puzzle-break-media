@@ -1,5 +1,13 @@
 {
  "title": "Weight Ways",
- "question": "You own a balance and three weights. How many amounts can you weigh?",
- "answer": "13"
+ "question": "How many different weights can you measure?",
+ "answer": "13",
+ "decoy": "7: only adding weights in one pan",
+ "difficulty": 3,
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: vibraphone, piano, upright bass, harp, celesta",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: vibraphone, piano, upright bass, harp, celesta",
+ "difficulty_basis": "weights in opposite pans subtract, giving every whole number up to the total",
+ "rule_line": "The weights may go in either pan."
 }
