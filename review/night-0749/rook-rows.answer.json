@@ -1,5 +1,13 @@
 {
  "title": "Rook Rows",
- "question": "Place four rooks on this small board. In how many ways can none attack?",
- "answer": "24"
+ "question": "How many ways can four rooks fit safely?",
+ "answer": "24",
+ "decoy": "16: one choice for every square",
+ "difficulty": 3,
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: muted trumpet, piano, cello, clarinet",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: muted trumpet, piano, cello, clarinet",
+ "difficulty_basis": "the choices shrink row by row, four then three then two",
+ "rule_line": "No two rooks may share a row or a column."
 }

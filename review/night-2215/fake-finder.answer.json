@@ -1,1 +1,13 @@
-{"title": "Fake Finder", "question": "One of 20 coins is heavier. Fewest weighings to surely find it?", "answer": "3"}
+{
+ "title": "Fake Finder",
+ "question": "How few weighings will find the heavy coin?",
+ "answer": "3",
+ "decoy": "5: splitting the coins in half each time",
+ "difficulty": 3,
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: muted trumpet, piano, cello, clarinet",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: muted trumpet, piano, cello, clarinet",
+ "difficulty_basis": "three groups per weighing, not two",
+ "rule_line": "One of 20 coins is heavier than the rest."
+}

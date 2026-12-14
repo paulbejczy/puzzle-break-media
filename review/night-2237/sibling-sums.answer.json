@@ -1,5 +1,13 @@
 {
  "title": "Sibling Sums",
- "question": "A boy: as many brothers as sisters. A girl: twice as many brothers as sisters.",
- "answer": "7"
+ "question": "How many children live in this house?",
+ "answer": "7",
+ "decoy": "5: not leaving the speaker out of the count",
+ "difficulty": 3,
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: church organ, piano, cello, oboe",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: church organ, piano, cello, oboe",
+ "difficulty_basis": "each child counts the others, giving two equations",
+ "rule_line": "A boy has as many brothers as sisters, a girl twice as many brothers."
 }

@@ -1,5 +1,13 @@
 {
  "title": "Ribbon Riddle",
- "question": "A ribbon wraps the box both ways. How many inches of ribbon are used?",
- "answer": "165"
+ "question": "How much ribbon goes around this box?",
+ "answer": "165",
+ "decoy": "145 inches: missing part of one loop",
+ "difficulty": 3,
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: nylon guitar, harp, cello, flute",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: nylon guitar, harp, cello, flute",
+ "difficulty_basis": "each loop crosses two different pairs of faces",
+ "rule_line": "It wraps both ways, and the bow takes 25 extra inches."
 }

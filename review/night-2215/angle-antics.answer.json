@@ -1,1 +1,13 @@
-{"title": "Angle Antics", "question": "How many degrees lie between the two hands at 4:40?", "answer": "100"}
+{
+ "title": "Angle Antics",
+ "question": "How wide is the angle at 4:40?",
+ "answer": "100",
+ "decoy": "120 degrees: forgetting that the hour hand has moved",
+ "difficulty": 3,
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: church organ, piano, cello, oboe",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: church organ, piano, cello, oboe",
+ "difficulty_basis": "the hour hand has crept two thirds of the way from four to five",
+ "rule_line": "Give the smaller angle between the two hands, in degrees."
+}

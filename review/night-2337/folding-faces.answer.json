@@ -1,5 +1,13 @@
 {
  "title": "Folding Faces",
- "question": "Fold this shape into a cube. Which color sits opposite Plum?",
- "answer": "Red"
+ "question": "Which color ends up opposite Plum?",
+ "answer": "Red",
+ "decoy": "Gray: the square that looks furthest away",
+ "difficulty": 3,
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: muted trumpet, piano, cello, clarinet",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: muted trumpet, piano, cello, clarinet",
+ "difficulty_basis": "the staircase shape has to be folded in the head",
+ "rule_line": "Fold the shape into a cube along every line."
 }

@@ -1,5 +1,13 @@
 {
  "title": "Homeward Hike",
- "question": "Follow the trail signs from camp. How far is a straight line back?",
- "answer": "13 miles"
+ "question": "How far is the straight line home?",
+ "answer": "13 miles",
+ "decoy": "25 miles: adding all four legs",
+ "difficulty": 3,
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: vibraphone, piano, upright bass, harp, celesta",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: vibraphone, piano, upright bass, harp, celesta",
+ "difficulty_basis": "north and south partly cancel before the long side of a triangle is found",
+ "rule_line": "The walk starts at camp and follows the four signs."
 }
