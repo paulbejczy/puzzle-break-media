@@ -1,0 +1,13 @@
+{
+ "title": "Link Length",
+ "question": "The chain is pulled tight. How long is it from end to end?",
+ "rule": "Big rings are 6 cm wide, small rings 4 cm, and the metal is 5 mm thick.",
+ "answer": "38 cm",
+ "decoy": "46 cm: adding the ring widths without the overlaps",
+ "difficulty": 3,
+ "difficulty_basis": "every one of the eight joints hides two thicknesses of metal",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

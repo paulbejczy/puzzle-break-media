@@ -1,0 +1,13 @@
+{
+ "title": "Patio Perimeter",
+ "question": "How many meters of fence go all the way round this patio?",
+ "rule": "It is 8 m wide and 5 m deep, and every corner is square.",
+ "answer": "32 m",
+ "decoy": "26 m: treating the patio as a plain rectangle",
+ "difficulty": 3,
+ "difficulty_basis": "the two dents add their sides twice while the cut corner adds nothing",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

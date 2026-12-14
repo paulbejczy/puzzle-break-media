@@ -1,0 +1,13 @@
+{
+ "title": "Aquarium Amount",
+ "question": "The full tank is tipped until the water just reaches the middle of the floor. How many liters are left?",
+ "rule": "It held 60 liters when it stood flat.",
+ "answer": "15 liters",
+ "decoy": "30 liters: thinking half a floor covered means half the water",
+ "difficulty": 3,
+ "difficulty_basis": "the side view shows a triangle that is only a quarter of the whole rectangle",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

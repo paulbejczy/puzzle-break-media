@@ -1,0 +1,13 @@
+{
+ "title": "Lamp Walk",
+ "question": "Thirty walkers flip the lamp switches. How many lamps stay lit at the end?",
+ "rule": "All 30 start off. Walker 1 flips every lamp, walker 2 every 2nd, walker 3 every 3rd, and so on.",
+ "answer": "5",
+ "decoy": "15: guessing that half the lamps stay lit",
+ "difficulty": 4,
+ "difficulty_basis": "a lamp ends lit only if it is flipped an odd number of times, which happens only at square places",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

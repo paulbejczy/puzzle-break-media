@@ -1,0 +1,13 @@
+{
+ "title": "Door Digits",
+ "question": "A painter used 300 digits to number every door. How many doors are there?",
+ "rule": "The doors are numbered 1, 2, 3 and so on, one number each.",
+ "answer": "136",
+ "decoy": "150: giving every door two digits",
+ "difficulty": 4,
+ "difficulty_basis": "the digits have to be split into one-digit, two-digit and three-digit doors",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

@@ -1,0 +1,13 @@
+{
+ "title": "Meter Math",
+ "question": "How many seconds until the whole train has crossed the bridge?",
+ "rule": "The train is 200 m long, the bridge 400 m, and the speed 72 km/h.",
+ "answer": "30 seconds",
+ "decoy": "20 seconds: stopping when the front reaches the far end",
+ "difficulty": 3,
+ "difficulty_basis": "the last carriage has to clear the bridge too, and the speed has to be turned into meters per second",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

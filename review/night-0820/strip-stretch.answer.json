@@ -1,0 +1,13 @@
+{
+ "title": "Twist Trim",
+ "question": "Cut along the dotted line all the way. How many loops will you have?",
+ "rule": "One half twist. The cut stays a third from the edge.",
+ "answer": "2",
+ "decoy": "3: expecting one loop for each third of the band",
+ "difficulty": 4,
+ "difficulty_basis": "one trip round lands on the other side of the band, so the single cut goes round twice",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

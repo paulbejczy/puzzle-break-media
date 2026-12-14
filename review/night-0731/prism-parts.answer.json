@@ -1,0 +1,13 @@
+{
+ "title": "Corner Cuts",
+ "question": "Every corner of the cube is sliced off. How many edges does the new solid have?",
+ "rule": "The slices are small and never touch each other.",
+ "answer": "36",
+ "decoy": "24: adding only the new edges and losing the old twelve",
+ "difficulty": 3,
+ "difficulty_basis": "the twelve old edges survive, and each of the eight cuts adds a triangle",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}
