@@ -6,5 +6,6 @@
  "decoy": "110 m, counting only one catch-up step",
  "category": "history",
  "music": "original classical melody: aulos, lyre/kithara, frame drum",
- "music_style": "original classical melody: aulos, lyre/kithara, frame drum"
+ "music_style": "original classical melody: aulos, lyre/kithara, frame drum",
+ "difficulty_basis": "the video shows the first catch-up step, which is the tempting part answer; the solver must add the endless rest"
 }

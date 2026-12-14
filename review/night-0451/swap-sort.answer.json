@@ -5,7 +5,7 @@
  "answer": "13",
  "decoy": "5: swapping any two tiles, even ones far apart",
  "difficulty": 3,
- "difficulty_basis": "every pair standing in the wrong order costs one swap, so all of them must be counted",
+ "difficulty_basis": "the video shows one swap; the solver must count every pair in the wrong order",
  "theme": "general",
  "category": "general",
  "music": "original classical melody: clarinet, piano, flute, strings, cello",

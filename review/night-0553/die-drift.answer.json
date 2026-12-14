@@ -1,10 +1,11 @@
 {
  "title": "Die Drift",
  "question": "Roll the die along the arrows to the end. Which number ends up on top?",
- "answer": "4",
- "decoy": "3: losing track of the side faces on the last rolls",
+ "answer": "6",
+ "decoy": "4: stopping one square early, before the last tip to the west",
  "difficulty": 3,
  "category": "general",
  "music": "original classical melody: oboe, piano, clarinet, strings, cello",
- "music_style": "original classical melody: oboe, piano, clarinet, strings, cello"
+ "music_style": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "difficulty_basis": "the video shows the first tip; the solver must carry all six faces through five more"
 }
