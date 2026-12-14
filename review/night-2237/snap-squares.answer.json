@@ -1,0 +1,13 @@
+{
+ "title": "Snap Squares",
+ "question": "What is the fewest breaks to turn this bar into single squares?",
+ "rule": "You may stack pieces, and one straight break goes through the whole stack.",
+ "answer": "7",
+ "decoy": "59: one break for every extra square, without stacking",
+ "difficulty": 3,
+ "difficulty_basis": "stacking halves the longest side with each break, separately for width and height",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

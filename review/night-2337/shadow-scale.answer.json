@@ -1,0 +1,13 @@
+{
+ "title": "Shadow Scale",
+ "question": "The tree casts 9 m of shadow on the ground and 2 m up the wall. How tall is it?",
+ "rule": "At the same moment a 2 m stick casts a 3 m shadow.",
+ "answer": "8 m",
+ "decoy": "22/3 m: treating the part on the wall as more ground shadow",
+ "difficulty": 3,
+ "difficulty_basis": "the wall part is added straight to the height that the ground shadow stands for",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

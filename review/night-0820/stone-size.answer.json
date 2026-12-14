@@ -1,0 +1,13 @@
+{
+ "title": "Stone Size",
+ "question": "The stone goes under and 60 cm\u00b3 of water spill out. How big is the stone?",
+ "rule": "Tank floor 20 \u00d7 10 cm. Before, the water stood 1 cm below the rim.",
+ "answer": "260 cm\u00b3",
+ "decoy": "200 cm\u00b3: forgetting the water that spilled",
+ "difficulty": 3,
+ "difficulty_basis": "the water that rose to the rim and the water that ran over both count",
+ "theme": "science",
+ "category": "science",
+ "music": "original classical melody: clarinet, harp, celesta, strings",
+ "music_style": "original warm classical arrangement: clarinet, harp, celesta, strings"
+}

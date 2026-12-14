@@ -1,0 +1,13 @@
+{
+ "title": "Ladder Lean",
+ "question": "The foot slides out to 15 dm from the wall. How far does the top drop?",
+ "rule": "The ladder is 25 dm long and starts with its foot 7 dm from the wall.",
+ "answer": "4 dm",
+ "decoy": "8 dm: letting the top drop as far as the foot slides",
+ "difficulty": 3,
+ "difficulty_basis": "the height has to be found with a right triangle before and after the slide",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

@@ -1,0 +1,13 @@
+{
+ "title": "Crate Count",
+ "question": "How many more crates are needed to make a solid cube, 4 crates each way?",
+ "rule": "The crate on the rope is not in the stack yet.",
+ "answer": "30",
+ "decoy": "34: counting the crates that are already there",
+ "difficulty": 3,
+ "difficulty_basis": "the hidden crates must be counted column by column and taken away from sixty-four",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

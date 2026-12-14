@@ -1,0 +1,13 @@
+{
+ "title": "Ant Ascent",
+ "question": "An ant walks from the red corner to the gold corner. How short can its walk be?",
+ "rule": "The box is 12 cm long, 4 cm wide and 5 cm high.",
+ "answer": "15 cm",
+ "decoy": "21 cm: walking along three edges",
+ "difficulty": 4,
+ "difficulty_basis": "the faces have to be folded flat in three different ways and the straight lines compared",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

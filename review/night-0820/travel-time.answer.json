@@ -1,0 +1,13 @@
+{
+ "title": "Travel Time",
+ "question": "The bird flies to and fro until the trains meet. How far does it fly?",
+ "rule": "The trains start 300 km apart at 70 and 80 km/h. The bird does 100 km/h.",
+ "answer": "200 km",
+ "decoy": "150 km: halving the gap between the trains",
+ "difficulty": 3,
+ "difficulty_basis": "the time until the trains meet gives the whole flight at once, with no need to add the legs",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

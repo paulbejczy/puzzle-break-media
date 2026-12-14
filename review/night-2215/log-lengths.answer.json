@@ -1,0 +1,13 @@
+{
+ "title": "Snip Snap",
+ "question": "The scissors cut through at all three dotted lines. How many pieces of rope are there?",
+ "rule": "It is one rope, folded back and forth.",
+ "answer": "16",
+ "decoy": "15: counting five layers times three cuts and forgetting that cutting adds one",
+ "difficulty": 3,
+ "difficulty_basis": "every one of the fifteen crossings adds a piece to the single rope, and the folds keep neighbours joined",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

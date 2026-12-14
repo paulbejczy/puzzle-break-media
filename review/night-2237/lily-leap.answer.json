@@ -1,0 +1,13 @@
+{
+ "title": "Lily Leap",
+ "question": "Each night the lilies double, then the swan eats 3. How many lilies are there after 7 nights?",
+ "rule": "The pond has 5 lilies today.",
+ "answer": "259",
+ "decoy": "619: doubling seven times first and then taking away 21",
+ "difficulty": 3,
+ "difficulty_basis": "the two steps have to be repeated in order seven times",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}
