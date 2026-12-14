@@ -1,6 +1,13 @@
 {
  "title": "Letter Latecomer",
- "question": "Spell the counting numbers in order. Which is the first to use an A?",
+ "question": "Which number is first spelled with an A?",
  "answer": "1,000",
- "difficulty": 3
+ "difficulty": 3,
+ "decoy": "101: saying one hundred and one",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: vibraphone, piano, upright bass, harp, celesta",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: vibraphone, piano, upright bass, harp, celesta",
+ "difficulty_basis": "no number below one thousand has an A when the word and is left out",
+ "rule_line": "Count in US English, without the word and."
 }

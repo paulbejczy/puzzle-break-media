@@ -1,6 +1,13 @@
 {
  "title": "Ant Antics",
- "question": "Five ants march along a stick. When does the last one fall off?",
+ "question": "When does the last ant fall off the stick?",
  "answer": "88 seconds",
- "difficulty": 3
+ "difficulty": 3,
+ "decoy": "81 seconds: trusting the ant that starts nearest the far end",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: muted trumpet, piano, cello, clarinet",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: muted trumpet, piano, cello, clarinet",
+ "difficulty_basis": "meeting ants can be treated as passing through each other",
+ "rule_line": "Ants walk 1 cm a second and turn when they meet."
 }
