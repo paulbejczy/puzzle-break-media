@@ -1,10 +1,12 @@
 {
  "title": "River Raft",
- "question": "A boat goes down a river and back. How long would a raft drift down it?",
+ "question": "How long does the raft take downstream?",
  "answer": "12 hours",
  "decoy": "2.5 hours: averaging the two trip times",
  "difficulty": 4,
  "category": "general",
  "music": "original classical melody: oboe, piano, clarinet, strings, cello",
- "music_style": "original classical melody: oboe, piano, clarinet, strings, cello"
+ "music_style": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "rule": "The boat keeps the same engine power. The raft drifts the same distance.",
+ "difficulty_basis": "the river speed must be pulled out of two trip times; averaging them is the trap"
 }
