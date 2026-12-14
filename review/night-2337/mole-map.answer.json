@@ -1,5 +1,13 @@
 {
  "title": "Mole Map",
- "question": "Moles hide under some dirt mounds. How many moles are hiding?",
- "answer": "5"
+ "question": "How many moles are hiding here?",
+ "answer": "5",
+ "decoy": "7: assuming every mound hides a mole",
+ "difficulty": 3,
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: church organ, piano, cello, oboe",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: church organ, piano, cello, oboe",
+ "difficulty_basis": "the numbers overlap, so mounds must be ruled out one by one",
+ "rule_line": "A number counts the moles in the squares touching it."
 }

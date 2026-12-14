@@ -1,6 +1,13 @@
 {
  "title": "Robot Rounds",
- "question": "A robot repeats one short program. Which square does it finish on?",
+ "question": "Which square does the robot finish on?",
  "answer": "D1",
- "difficulty": 3
+ "difficulty": 3,
+ "decoy": "multiplying one round by 50 and ignoring the walls",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: muted trumpet, piano, cello, clarinet",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: muted trumpet, piano, cello, clarinet",
+ "difficulty_basis": "the walls change the first rounds before the pattern settles",
+ "rule_line": "It runs this program 50 times and skips moves into walls."
 }

@@ -1,7 +1,13 @@
 {
  "title": "Courier Circuit",
- "question": "A courier must visit every stop. How short can the round trip be?",
+ "question": "How short can the round trip be?",
  "answer": "30 km",
  "difficulty": 4,
- "decoy": "always driving to the nearest stop, or going round the outer ring"
+ "decoy": "always driving to the nearest stop next",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: oboe, piano, clarinet, strings, cello",
+ "difficulty_basis": "every legal one-way tour has to be compared",
+ "rule_line": "Follow the arrows from P, visit every stop and return."
 }

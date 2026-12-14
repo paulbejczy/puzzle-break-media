@@ -1,5 +1,13 @@
 {
  "title": "Diagonal Dash",
- "question": "The line runs corner to corner. How many squares does it cut through?",
- "answer": "12"
+ "question": "How many squares does the line cut?",
+ "answer": "12",
+ "decoy": "14: adding the two sides of the grid",
+ "difficulty": 3,
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: flute, harp, oboe, strings, bass",
+ "difficulty_basis": "the line passes through grid corners, which removes double counts",
+ "rule_line": "The line runs straight from corner to corner."
 }

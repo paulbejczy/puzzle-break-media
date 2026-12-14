@@ -1,6 +1,13 @@
 {
  "title": "Field Fences",
- "question": "A farmer cuts this field into plots. How big is the plot with the gold square?",
+ "question": "How big is the gold square\u2019s plot?",
  "answer": "4",
- "difficulty": 3
+ "difficulty": 3,
+ "decoy": "8: guessing the gold square joins the nearest large number",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: nylon guitar, harp, cello, flute",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: nylon guitar, harp, cello, flute",
+ "difficulty_basis": "every rectangle must be placed so that no square is left over",
+ "rule_line": "Cut the field into rectangles, each showing its own size."
 }
