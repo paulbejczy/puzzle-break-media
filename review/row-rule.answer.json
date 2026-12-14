@@ -1,0 +1,9 @@
+{
+ "title": "Row Rule",
+ "answer": "8",
+ "difficulty": 3,
+ "decoy": "assuming the two numbers are only added or multiplied",
+ "difficulty_basis": "a two-step rule found from only two full rows",
+ "question": "Which number finishes the last row?",
+ "rule_line": "Every row follows the same hidden rule."
+}

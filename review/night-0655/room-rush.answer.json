@@ -1,5 +1,13 @@
 {
  "title": "Room Rush",
- "question": "No two classes can share a room at once. How few rooms can hold every class?",
- "answer": "3"
+ "answer": "4",
+ "question": "How few rooms can hold every class?",
+ "decoy": "3: forgetting the free hour",
+ "difficulty": 3,
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: muted trumpet, piano, cello, clarinet",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: muted trumpet, piano, cello, clarinet",
+ "difficulty_basis": "every class blocks its room for an extra hour, which moves the busiest moment",
+ "rule_line": "Each room needs one free hour between classes."
 }
