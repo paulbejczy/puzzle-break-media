@@ -1,0 +1,13 @@
+{
+ "title": "Sock Surprise",
+ "question": "With your eyes shut, how many socks must you take to be sure of two pairs in different colors?",
+ "rule": "The drawer holds 10 red, 8 blue and 6 green socks.",
+ "answer": "13",
+ "decoy": "7: forgetting that one color could fill almost the whole hand",
+ "difficulty": 3,
+ "difficulty_basis": "the worst case takes every red sock first, then one of each other color",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

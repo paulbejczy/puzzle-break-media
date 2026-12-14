@@ -1,0 +1,13 @@
+{
+ "title": "Quickest Quest",
+ "question": "What is the fewest blocks the car must drive to reach the flag?",
+ "rule": "Arrows mark one-way streets. Gaps are streets that are closed.",
+ "answer": "16",
+ "decoy": "10: the shortest route if the one-way arrows are ignored",
+ "difficulty": 4,
+ "difficulty_basis": "the obvious routes run against arrows or into closed streets, so a long way round has to be found",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

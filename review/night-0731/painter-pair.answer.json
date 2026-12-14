@@ -1,0 +1,13 @@
+{
+ "title": "Painter Pair",
+ "question": "Ann starts at 9:00 and Ben joins at 11:00. When is the wall painted?",
+ "rule": "Alone, Ann needs 6 hours for the wall and Ben needs 4.",
+ "answer": "12:36",
+ "decoy": "11:24: sharing the whole wall from 9:00 as if both started together",
+ "difficulty": 3,
+ "difficulty_basis": "the part Ann paints alone has to be taken off before the two rates are added",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

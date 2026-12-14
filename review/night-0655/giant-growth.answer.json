@@ -1,0 +1,13 @@
+{
+ "title": "Giant Growth",
+ "question": "The small cube weighs 2 kg. What does the big one weigh?",
+ "rule": "Both are solid gold. Three square tunnels run right through the big one.",
+ "answer": "40 kg",
+ "decoy": "36 kg: taking three small cubes for each tunnel and counting the middle three times",
+ "difficulty": 3,
+ "difficulty_basis": "the big cube has to be seen as small cubes and the shared middle removed only once",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

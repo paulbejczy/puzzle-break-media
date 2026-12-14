@@ -1,0 +1,13 @@
+{
+ "title": "Lap Meet",
+ "question": "How many times do the runners pass before both are back at the start together?",
+ "rule": "They run opposite ways. Red needs 5 minutes a lap and Blue needs 7.",
+ "answer": "11",
+ "decoy": "12: counting the final arrival at the start as a pass",
+ "difficulty": 4,
+ "difficulty_basis": "the shared return time gives the laps of each, and together those laps set the number of meetings",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

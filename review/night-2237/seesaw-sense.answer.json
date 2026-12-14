@@ -1,0 +1,13 @@
+{
+ "title": "Seesaw Sense",
+ "question": "On which mark should the three gold stones hang to level the seesaw?",
+ "rule": "All the stones weigh the same.",
+ "answer": "5",
+ "decoy": "6: forgetting the stone already on the right",
+ "difficulty": 3,
+ "difficulty_basis": "every stone counts by its distance, including the one already on the gold side",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

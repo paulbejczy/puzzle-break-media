@@ -1,0 +1,13 @@
+{
+ "title": "Clock Champion",
+ "question": "How many times a day does this clock read the same backwards?",
+ "rule": "It shows four digits and runs from 00:00 to 23:59.",
+ "answer": "16",
+ "decoy": "24: one for every hour",
+ "difficulty": 3,
+ "difficulty_basis": "the hours whose reversed digits are not real minutes have to be dropped",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

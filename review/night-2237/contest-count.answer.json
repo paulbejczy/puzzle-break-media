@@ -1,0 +1,13 @@
+{
+ "title": "Contest Count",
+ "question": "Nobody is out until losing twice. How few matches can crown a champion?",
+ "rule": "There are 53 players. Each match has one loser.",
+ "answer": "104",
+ "decoy": "105: letting the champion lose one match as well",
+ "difficulty": 3,
+ "difficulty_basis": "matches are counted through the losses needed, and the champion can stay unbeaten",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

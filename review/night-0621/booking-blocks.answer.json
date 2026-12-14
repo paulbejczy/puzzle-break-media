@@ -1,0 +1,13 @@
+{
+ "title": "Booking Blocks",
+ "question": "There is only one room. What is the most bookings that fit?",
+ "rule": "Each bar is one booking. Bookings may touch but never overlap.",
+ "answer": "6",
+ "decoy": "5: always taking the shortest booking first",
+ "difficulty": 4,
+ "difficulty_basis": "the bookings have to be chosen by how early they end, not by length or start",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

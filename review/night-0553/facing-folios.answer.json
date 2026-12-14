@@ -1,0 +1,13 @@
+{
+ "title": "Page Pair",
+ "question": "The two page numbers of this open book multiply to 3192. What is the left one?",
+ "rule": "The pages face each other.",
+ "answer": "56",
+ "decoy": "57: giving the right-hand page",
+ "difficulty": 3,
+ "difficulty_basis": "two neighbouring numbers have to be found near the square root, and the smaller one is on the left",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

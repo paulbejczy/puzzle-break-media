@@ -1,0 +1,13 @@
+{
+ "title": "Speedy Shuttle",
+ "question": "How fast must the car drive back to average 40 km/h for the whole trip?",
+ "rule": "It drives to town at 30 km/h and returns on the same road.",
+ "answer": "60 km/h",
+ "decoy": "50 km/h: taking the middle of the two speeds",
+ "difficulty": 3,
+ "difficulty_basis": "the time spent counts, not the distance, so the two speeds cannot simply be averaged",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

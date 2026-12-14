@@ -1,0 +1,13 @@
+{
+ "title": "Fruit Formation",
+ "question": "How many oranges are in the whole stack?",
+ "rule": "The bottom layer is 8 by 5, and the stack goes as high as it can.",
+ "answer": "100",
+ "decoy": "96: missing the last row of four on top",
+ "difficulty": 3,
+ "difficulty_basis": "each layer is one shorter both ways, right up to a single ridge on top",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}
