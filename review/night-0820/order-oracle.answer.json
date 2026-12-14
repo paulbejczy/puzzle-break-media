@@ -1,0 +1,13 @@
+{
+ "title": "Order Oracle",
+ "question": "Which two signs must swap places?",
+ "rule": "Only one swap makes the sum come out right.",
+ "answer": "\u2212 and \u00d7",
+ "decoy": "+ and \u00d7: it looks promising but misses 72",
+ "difficulty": 4,
+ "difficulty_basis": "six possible swaps have to be tried while keeping multiplication and division first",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: church organ, piano, cello, oboe",
+ "music_style": "original warm classical arrangement: church organ, piano, cello, oboe"
+}

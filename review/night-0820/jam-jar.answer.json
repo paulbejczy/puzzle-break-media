@@ -1,0 +1,13 @@
+{
+ "title": "Jam Jar",
+ "question": "Which jar holds the most sugar?",
+ "rule": "Every label gives the sugar in its own way.",
+ "answer": "jar D",
+ "decoy": "jar C: it is the biggest jar",
+ "difficulty": 3,
+ "difficulty_basis": "four labels in four forms have to be turned into grams of sugar before comparing",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: muted trumpet, piano, cello, clarinet",
+ "music_style": "original warm classical arrangement: muted trumpet, piano, cello, clarinet"
+}

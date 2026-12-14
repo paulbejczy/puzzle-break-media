@@ -1,0 +1,13 @@
+{
+ "title": "Median Marker",
+ "question": "What is the new middle height here?",
+ "rule": "The two shortest leave and a 150 cm child joins.",
+ "answer": "140.5 cm",
+ "decoy": "134 cm: keeping the old middle child",
+ "difficulty": 3,
+ "difficulty_basis": "nine heights must be sorted, changed, and the two middle heights of the eight averaged",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: music box, harp, celesta, flute",
+ "music_style": "original warm classical arrangement: music box, harp, celesta, flute"
+}

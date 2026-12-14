@@ -1,0 +1,13 @@
+{
+ "title": "Acid Ascent",
+ "question": "How much water turns pH 2 into pH 4?",
+ "rule": "Each step up in pH means ten times less acid.",
+ "answer": "495 mL",
+ "decoy": "500 mL: that is the final volume, not the water added",
+ "difficulty": 4,
+ "difficulty_basis": "two pH steps mean a hundred times the volume, and the 5 mL already there must be taken off",
+ "theme": "lab",
+ "category": "science",
+ "music": "original classical melody: xylophone, piano, clarinet, cello; playful",
+ "music_style": "original warm classical arrangement: xylophone, piano, clarinet, cello; playful"
+}

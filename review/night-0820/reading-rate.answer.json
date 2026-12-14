@@ -1,0 +1,13 @@
+{
+ "title": "Reading Rate",
+ "question": "What page does Ben catch Ana on?",
+ "rule": "Both start on page 1. Ana starts 14 minutes earlier.",
+ "answer": "page 25",
+ "decoy": "page 24: forgetting that they both start on page 1",
+ "difficulty": 3,
+ "difficulty_basis": "two different reading speeds and a head start have to be set equal",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

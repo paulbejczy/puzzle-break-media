@@ -1,0 +1,13 @@
+{
+ "title": "Bar Beats",
+ "question": "How many sixteenth notes fill this gap?",
+ "rule": "The bar holds exactly five quarter-note beats.",
+ "answer": "7",
+ "decoy": "8: reading the double dot as a single dot",
+ "difficulty": 3,
+ "difficulty_basis": "the double dot adds a half and then a quarter, and every note has to be counted in sixteenths",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: vibraphone, piano, upright bass, harp, celesta",
+ "music_style": "original warm classical arrangement: vibraphone, piano, upright bass, harp, celesta"
+}

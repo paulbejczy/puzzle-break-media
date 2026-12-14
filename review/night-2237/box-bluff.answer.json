@@ -1,0 +1,13 @@
+{
+ "title": "Box Bluff",
+ "question": "Which box holds the gold?",
+ "rule": "Exactly two of the four signs are true.",
+ "answer": "the white box",
+ "decoy": "the red box: trusting the first sign without testing the others",
+ "difficulty": 4,
+ "difficulty_basis": "two signs talk about other signs, so each box has to be tested against all four",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

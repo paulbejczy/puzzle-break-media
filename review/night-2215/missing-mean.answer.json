@@ -1,0 +1,13 @@
+{
+ "title": "Missing Mean",
+ "question": "How many cards are in the hidden pile?",
+ "rule": "The hidden pile averages 26. All cards together average 22.",
+ "answer": "10 cards",
+ "decoy": "5 cards: assuming both piles are the same size",
+ "difficulty": 3,
+ "difficulty_basis": "the shown average has to be found and then balanced against the overall average",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: muted trumpet, piano, cello, clarinet",
+ "music_style": "original warm classical arrangement: muted trumpet, piano, cello, clarinet"
+}

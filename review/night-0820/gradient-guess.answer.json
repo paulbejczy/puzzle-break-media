@@ -1,0 +1,13 @@
+{
+ "title": "Gradient Guess",
+ "question": "What is the average grade of this road?",
+ "rule": "Grade means height gained divided by distance across.",
+ "answer": "7.6%",
+ "decoy": "10%: averaging 8% and 12% and skipping the flat part",
+ "difficulty": 3,
+ "difficulty_basis": "each climb has to be turned into metres of height before dividing by the whole distance",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: nylon guitar, harp, cello, flute",
+ "music_style": "original warm classical arrangement: nylon guitar, harp, cello, flute"
+}

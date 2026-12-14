@@ -1,0 +1,13 @@
+{
+ "title": "Ballot Battle",
+ "question": "Which pet wins the runoff vote?",
+ "rule": "The pet with the fewest first places drops out each round.",
+ "answer": "Cat",
+ "decoy": "Dog: it has the most first places at the start",
+ "difficulty": 4,
+ "difficulty_basis": "three rounds of dropping the last pet and moving its ballots to the next choice",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}
