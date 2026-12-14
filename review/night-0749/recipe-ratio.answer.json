@@ -1,0 +1,13 @@
+{
+ "title": "Recipe Ratio",
+ "question": "How many whole cookies can the baker make at most?",
+ "rule": "The top row bakes 24. The bottom row is the pantry.",
+ "answer": "67",
+ "decoy": "80: checking only the flour",
+ "difficulty": 3,
+ "difficulty_basis": "three ingredients each set their own limit and the smallest one, butter, decides",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: nylon guitar, harp, cello, flute",
+ "music_style": "original warm classical arrangement: nylon guitar, harp, cello, flute"
+}

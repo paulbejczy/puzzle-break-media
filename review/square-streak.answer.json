@@ -1,0 +1,13 @@
+{
+ "title": "Square Streak",
+ "question": "Which number comes next?",
+ "rule": "Look at how much each step grows.",
+ "answer": "45",
+ "decoy": "43: adding 11 a second time instead of the next prime, 13",
+ "difficulty": 3,
+ "difficulty_basis": "the steps are the prime numbers 2, 3, 5, 7, 11, so the next step is 13",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

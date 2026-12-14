@@ -1,0 +1,13 @@
+{
+ "title": "Watt Work",
+ "question": "After how many days is the new LED lamp cheaper in total?",
+ "rule": "Both burn 5 hours a day and 1 kWh costs 40 cents.",
+ "answer": "30 days",
+ "decoy": "29 days: rounding down while the LED is still behind",
+ "difficulty": 4,
+ "difficulty_basis": "the power saved has to be turned into energy, then money, then compared with the extra purchase price",
+ "theme": "science",
+ "category": "science",
+ "music": "original classical melody: marimba, pizzicato, vibraphone, cello; mechanical steady pulse",
+ "music_style": "original warm classical arrangement: marimba, pizzicato, vibraphone, cello; mechanical steady pulse"
+}

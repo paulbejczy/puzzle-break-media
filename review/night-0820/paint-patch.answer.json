@@ -1,0 +1,13 @@
+{
+ "title": "Paint Patch",
+ "question": "How many tins of paint does the painter need?",
+ "rule": "The wall gets two coats and one tin covers 9 m\u00b2.",
+ "answer": "5 tins",
+ "decoy": "4 tins: rounding down and leaving part of the wall bare",
+ "difficulty": 3,
+ "difficulty_basis": "door and two windows are taken off, the rest is doubled for two coats and rounded up to whole tins",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

@@ -1,0 +1,13 @@
+{
+ "title": "Shape Sums",
+ "question": "What is the value of the bottom row?",
+ "rule": "Every shape keeps one value all the way down.",
+ "answer": "34",
+ "decoy": "48: working from left to right instead of multiplying first",
+ "difficulty": 3,
+ "difficulty_basis": "four unknown shapes: no row can be read alone, and the last row mixes adding with multiplying",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: muted trumpet, piano, cello, clarinet",
+ "music_style": "original warm classical arrangement: muted trumpet, piano, cello, clarinet"
+}

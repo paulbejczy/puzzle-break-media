@@ -1,0 +1,13 @@
+{
+ "title": "Quilt Quota",
+ "question": "What fraction of the whole quilt is red?",
+ "rule": "Give one fraction in its simplest form.",
+ "answer": "21/64",
+ "decoy": "9/16: counting every patch with any red as a whole patch",
+ "difficulty": 3,
+ "difficulty_basis": "whole, half and quarter patches have to be turned into quarters and added across all sixteen",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: vibraphone, piano, upright bass, harp, celesta",
+ "music_style": "original warm classical arrangement: vibraphone, piano, upright bass, harp, celesta"
+}

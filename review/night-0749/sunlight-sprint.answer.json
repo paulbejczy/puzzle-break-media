@@ -1,0 +1,13 @@
+{
+ "title": "Sunlight Sprint",
+ "question": "How long does sunlight take to reach us via Jupiter?",
+ "rule": "Jupiter is 5.2 times as far from the Sun as Earth is.",
+ "answer": "78 min 20 s",
+ "decoy": "43 min 20 s: stopping when the light reaches Jupiter",
+ "difficulty": 3,
+ "difficulty_basis": "the light goes out to Jupiter and then comes back to the Earth, so both legs have to be added",
+ "theme": "science",
+ "category": "science",
+ "music": "original classical melody: french horn, harp, string ensemble, contrabass; slow and wide",
+ "music_style": "original warm classical arrangement: french horn, harp, string ensemble, contrabass; slow and wide"
+}

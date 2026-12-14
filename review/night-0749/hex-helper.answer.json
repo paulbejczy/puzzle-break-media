@@ -1,0 +1,13 @@
+{
+ "title": "Hex Helper",
+ "question": "What is 1A times 1A, written in base 16?",
+ "rule": "In base 16, A stands for 10 and each column is worth 16.",
+ "answer": "2A4",
+ "decoy": "676: giving the result in everyday base 10",
+ "difficulty": 4,
+ "difficulty_basis": "the number has to be read in base 16, squared, then written back in base 16",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

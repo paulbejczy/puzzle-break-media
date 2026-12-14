@@ -1,0 +1,13 @@
+{
+ "title": "Twin Totals",
+ "question": "Which number comes next?",
+ "rule": "Each number grows out of the two before it.",
+ "answer": "55",
+ "decoy": "50: adding only the last two numbers",
+ "difficulty": 4,
+ "difficulty_basis": "each number is the sum of the two before it plus a bonus that grows by one: +1, +2, +3, +4, +5",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

@@ -1,0 +1,13 @@
+{
+ "title": "Mean Mystery",
+ "question": "Which top card can move down so both averages rise?",
+ "rule": "Only one of the top five cards can do it.",
+ "answer": "19",
+ "decoy": "12: the smallest card lifts the top average but lowers the bottom one",
+ "difficulty": 3,
+ "difficulty_basis": "the moved card has to sit between the two averages, so both have to be worked out first",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

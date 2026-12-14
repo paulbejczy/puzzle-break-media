@@ -1,0 +1,13 @@
+{
+ "title": "Tax Trace",
+ "question": "What did the lamp cost before the 8% tax?",
+ "rule": "The chair costs two lamps. Only the book is tax-free.",
+ "answer": "$50",
+ "decoy": "$54: leaving the tax inside the lamp price",
+ "difficulty": 3,
+ "difficulty_basis": "the tax-free book has to be taken off first, then the tax divided out of a lamp and two lamps\u2019 worth of chair",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: church organ, piano, cello, oboe",
+ "music_style": "original warm classical arrangement: church organ, piano, cello, oboe"
+}
