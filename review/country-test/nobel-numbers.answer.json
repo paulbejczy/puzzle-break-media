@@ -1,14 +1,15 @@
 {
  "title": "Nobel Numbers",
- "question": "Nobel's Stockholm lab is locked. Can you open it?",
+ "question": "Which code opens Nobel\u2019s lab?",
  "answer": "124",
  "difficulty": 3,
  "decoy": "a code that fits four of the five rows",
  "theme": "history",
  "country_story": true,
  "country": "Sweden",
- "fun_fact": "In 1866, Nobel mixed nitroglycerin with kieselguhr, shaping the liquid explosive into rods.",
+ "fun_fact": "In 1866, he mixed nitroglycerin with kieselguhr, turning the liquid explosive into shapeable rods.",
  "fun_fact_source": "https://www.nobelprize.org/alfred-nobel/alfred-nobels-life-and-work",
  "fun_fact_claim": "Dynamite was invented in 1866; mixing nitroglycerine with kieselguhr turned the liquid into a paste which could be shaped into rods.",
- "music_style": "original romantic-era salon piece: piano, clarinet, cello and string pad (Sweden, late 1800s)"
+ "music_style": "shared bed victorian",
+ "rule_line": "It has three different digits."
 }
