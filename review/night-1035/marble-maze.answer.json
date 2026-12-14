@@ -7,5 +7,5 @@
  "category": "general",
  "music": "original classical melody: oboe, piano, clarinet, strings, cello",
  "music_style": "original classical melody: oboe, piano, clarinet, strings, cello",
- "difficulty_basis": "the video shows three drops; the solver must run the fourth, notice the switches repeat every eight marbles and reduce 100"
+ "difficulty_basis": "the video shows two drops; the solver must run the third and fourth, notice the switches repeat every eight marbles and reduce 100"
 }

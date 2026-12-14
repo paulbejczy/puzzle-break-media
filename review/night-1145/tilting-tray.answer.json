@@ -6,5 +6,6 @@
  "decoy": "following the red ball alone and ignoring the blue balls",
  "category": "general",
  "music": "original classical melody: flute, harp, oboe, strings, bass",
- "music_style": "original classical melody: flute, harp, oboe, strings, bass"
+ "music_style": "original classical melody: flute, harp, oboe, strings, bass",
+ "difficulty_basis": "the video shows the first tilt; the solver must track all five balls through four more tilts, where balls block each other"
 }

@@ -2,5 +2,10 @@
  "title": "Wire Whirl",
  "question": "Six letters run through a wiring box. What is their order after 100 passes?",
  "answer": "DBACEF",
- "difficulty": 3
+ "difficulty": 3,
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original classical melody: flute, harp, oboe, strings, bass",
+ "difficulty_basis": "the video shows one pass; the solver must find that the order repeats every six passes and reduce 100",
+ "decoy": "the order after a single pass, as if every pass past the first changed nothing"
 }
