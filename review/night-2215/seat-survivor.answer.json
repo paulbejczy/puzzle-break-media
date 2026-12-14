@@ -1,1 +1,13 @@
-{"title": "Seat Survivor", "question": "Every third chair is removed. Which chair is the last one left?", "answer": "1"}
+{
+ "title": "Seat Survivor",
+ "question": "Which chair is the last one left?",
+ "answer": "1",
+ "decoy": "9: assuming the last chair is never reached",
+ "difficulty": 3,
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: nylon guitar, harp, cello, flute",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: nylon guitar, harp, cello, flute",
+ "difficulty_basis": "the count carries on around a circle that keeps shrinking",
+ "rule_line": "Count round from chair 1 and remove every third chair."
+}

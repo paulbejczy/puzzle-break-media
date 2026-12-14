@@ -1,5 +1,13 @@
 {
  "title": "Cannon Cluster",
- "question": "Cannonballs are stacked in a pyramid. How many balls are in the whole pile?",
- "answer": "55"
+ "question": "How many cannonballs are in the pile?",
+ "answer": "55",
+ "decoy": "15: counting only the balls in view",
+ "difficulty": 3,
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: clarinet, piano, flute, strings, cello",
+ "difficulty_basis": "each layer is a square of the row that is seen, and five squares must be added",
+ "rule_line": "Every layer is a square, so some balls are hidden."
 }

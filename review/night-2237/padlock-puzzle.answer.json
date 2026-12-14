@@ -1,5 +1,13 @@
 {
  "title": "Padlock Puzzle",
- "question": "Crack the three-digit lock. All three digits are different.",
- "answer": "192"
+ "question": "What is the three-digit lock code?",
+ "answer": "192",
+ "decoy": "a code that reuses a digit from the row with nothing right",
+ "difficulty": 3,
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: music box, harp, celesta, flute",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: music box, harp, celesta, flute",
+ "difficulty_basis": "three clues must be combined, ruling out digits before placing them",
+ "rule_line": "All three digits of the code are different."
 }

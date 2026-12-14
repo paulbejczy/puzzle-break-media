@@ -1,5 +1,13 @@
 {
  "title": "Pair Probability",
- "question": "Two balls are drawn without looking. What is the chance both are red?",
- "answer": "2/7"
+ "question": "What is the chance both balls are red?",
+ "answer": "2/7",
+ "decoy": "16/49: putting the first ball back",
+ "difficulty": 3,
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: vibraphone, piano, upright bass, harp, celesta",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: vibraphone, piano, upright bass, harp, celesta",
+ "difficulty_basis": "the second draw has one red ball and one ball fewer",
+ "rule_line": "Two balls are taken and neither is put back."
 }

@@ -1,5 +1,13 @@
 {
  "title": "Line Limit",
- "question": "Draw six straight lines on a page. At most, how many crossing points?",
- "answer": "15"
+ "question": "How many crossings can six lines make?",
+ "answer": "15",
+ "decoy": "12: doubling the crossings of three lines",
+ "difficulty": 3,
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: church organ, piano, cello, oboe",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: church organ, piano, cello, oboe",
+ "difficulty_basis": "every pair of lines must cross exactly once, so the pairs are counted",
+ "rule_line": "Three lines cross at most three times."
 }

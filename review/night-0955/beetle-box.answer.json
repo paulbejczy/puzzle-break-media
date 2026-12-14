@@ -1,6 +1,13 @@
 {
  "title": "Beetle Box",
- "question": "A beetle wants the far corner crumb. How long is its shortest walk?",
+ "question": "How short can the walk to the crumb be?",
  "answer": "17 cm",
- "difficulty": 4
+ "difficulty": 4,
+ "decoy": "23 cm: walking along three edges",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: nylon guitar, harp, cello, flute",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: nylon guitar, harp, cello, flute",
+ "difficulty_basis": "the box must be unfolded and three possible unfoldings compared",
+ "rule_line": "The beetle walks on the outside of the box."
 }
