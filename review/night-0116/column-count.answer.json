@@ -1,5 +1,13 @@
 {
  "title": "Column Count",
- "question": "Numbers zigzag across five columns. Which column will hold 100?",
- "answer": "D"
+ "question": "Which column will hold 100?",
+ "answer": "D",
+ "decoy": "E: reading 100 as a multiple of five",
+ "difficulty": 3,
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: nylon guitar, harp, cello, flute",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: nylon guitar, harp, cello, flute",
+ "difficulty_basis": "the zigzag repeats every eight numbers, not every five",
+ "rule_line": "Count upward and turn back at each end."
 }
