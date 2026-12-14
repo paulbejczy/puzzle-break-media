@@ -1,5 +1,13 @@
 {
  "title": "Yard Yield",
- "question": "Fence a rectangle against a long wall. What is the biggest area inside?",
- "answer": "200 m\u00b2"
+ "question": "What is the largest area you can fence?",
+ "answer": "200 m\u00b2",
+ "decoy": "a square of about 13 m a side",
+ "difficulty": 3,
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: clarinet, piano, flute, strings, cello",
+ "difficulty_basis": "the best shape is twice as long as it is deep",
+ "rule_line": "40 m of fence, three sides. The wall is free."
 }

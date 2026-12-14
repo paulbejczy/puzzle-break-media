@@ -1,7 +1,13 @@
 {
  "title": "Owl Orchard",
- "question": "Six owls hide in this orchard. Which column has the arrow row's owl?",
+ "question": "Which column hides the bottom row\u2019s owl?",
  "answer": "E",
  "difficulty": 4,
- "decoy": "guessing a column from the arrow row alone, without placing the other owls"
+ "decoy": "taking the first free square in the arrow row",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: nylon guitar, harp, cello, flute",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: nylon guitar, harp, cello, flute",
+ "difficulty_basis": "six owls must be placed under three rules at once",
+ "rule_line": "One owl per row, column and color, none touching."
 }

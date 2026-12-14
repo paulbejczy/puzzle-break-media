@@ -1,7 +1,13 @@
 {
  "title": "Number Network",
- "question": "Five numbers slide down these wires. What order do they come out in?",
+ "question": "What order do the numbers come out in?",
  "answer": "8 4 2 3 6",
  "difficulty": 3,
- "decoy": "assuming the wires sort the numbers from smallest to largest"
+ "decoy": "simply swapping the two numbers at every bar",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: vibraphone, piano, upright bass, harp, celesta",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: vibraphone, piano, upright bass, harp, celesta",
+ "difficulty_basis": "all five numbers must be followed through every bar",
+ "rule_line": "Blue bars send the smaller one left, red the larger."
 }
