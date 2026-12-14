@@ -1,0 +1,13 @@
+{
+ "title": "Loop Lap",
+ "question": "The car drives this road once around. How many full turns does the car itself make?",
+ "rule": "Count how often its nose swings all the way round.",
+ "answer": "5",
+ "decoy": "4: counting only the small loops",
+ "difficulty": 4,
+ "difficulty_basis": "the heading has to be followed through every loop, and the trip around the middle adds a turn of its own",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

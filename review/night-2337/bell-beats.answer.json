@@ -1,0 +1,13 @@
+{
+ "title": "Bell Beats",
+ "question": "A clock needs 9 seconds to strike 4. How many seconds does it need to strike 12?",
+ "rule": "The strikes are evenly spaced.",
+ "answer": "33",
+ "decoy": "27: tripling the time because the strikes triple",
+ "difficulty": 3,
+ "difficulty_basis": "the time belongs to the gaps between strikes, not to the strikes themselves",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

@@ -1,0 +1,13 @@
+{
+ "title": "Goat Ground",
+ "question": "The goat is tied to a corner of the shed. How much grass can it reach?",
+ "rule": "The shed is a 4 m square and the rope is 6 m long. Answer with \u03c0.",
+ "answer": "29\u03c0 m\u00b2",
+ "decoy": "27\u03c0 m\u00b2: forgetting that the rope wraps round the shed corners",
+ "difficulty": 4,
+ "difficulty_basis": "three quarters of a big circle are joined by two small quarter circles beyond the next corners",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

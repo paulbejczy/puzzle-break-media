@@ -1,0 +1,13 @@
+{
+ "title": "Belt Bend",
+ "question": "The red wheel turns once clockwise. How many turns does wheel C make, and which way?",
+ "rule": "Numbers are wheel widths in cm.",
+ "answer": "12 turns counterclockwise",
+ "decoy": "12 turns clockwise: forgetting that the crossed belt reverses the direction",
+ "difficulty": 3,
+ "difficulty_basis": "two speed-ups multiply, and each belt has to be checked for whether it is crossed",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

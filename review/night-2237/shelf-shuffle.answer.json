@@ -1,0 +1,13 @@
+{
+ "title": "Shelf Shuffle",
+ "question": "Every shuffle moves the books the same way. Which color is on the far left after 99 shuffles?",
+ "rule": "Watch one place and see where its book goes.",
+ "answer": "gold",
+ "decoy": "white: the book there after 2 shuffles, one short when the count is reduced",
+ "difficulty": 3,
+ "difficulty_basis": "the path of the far-left place has to be followed until it repeats, then 99 is reduced by that cycle length",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

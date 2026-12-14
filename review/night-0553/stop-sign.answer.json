@@ -1,0 +1,13 @@
+{
+ "title": "Stop Sign",
+ "question": "The small stop sign rolls all the way round the big one. How many full turns does it make?",
+ "rule": "It never slips, and each big side is three small sides long.",
+ "answer": "4",
+ "decoy": "3: dividing the big outline by the small one",
+ "difficulty": 4,
+ "difficulty_basis": "the flat stretches and the sharper swing at each big corner have to be added up",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

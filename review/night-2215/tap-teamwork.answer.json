@@ -1,0 +1,13 @@
+{
+ "title": "Tap Teamwork",
+ "question": "The tap and the hole are both open. How many minutes until the empty tank is full?",
+ "rule": "The tap alone fills it in 6 minutes, the hole alone empties it in 10.",
+ "answer": "15 minutes",
+ "decoy": "4 minutes: taking 6 away from 10",
+ "difficulty": 3,
+ "difficulty_basis": "the two rates per minute have to be subtracted, then turned back into a time",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

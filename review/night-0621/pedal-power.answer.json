@@ -1,0 +1,13 @@
+{
+ "title": "Pedal Power",
+ "question": "After how many pedal turns are the pedal and the wheel mark both back where they started?",
+ "rule": "The front gear has 44 teeth and the rear gear has 18.",
+ "answer": "9",
+ "decoy": "18: taking the teeth of the small gear as the answer",
+ "difficulty": 3,
+ "difficulty_basis": "the wheel turns 44/18 times per pedal turn, so the first whole number of both has to be found from the reduced ratio",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

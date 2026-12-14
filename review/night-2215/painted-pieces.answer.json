@@ -1,0 +1,13 @@
+{
+ "title": "Painted Pieces",
+ "question": "The block is cut into these small cubes. How many have exactly two painted faces?",
+ "rule": "It was painted red on every side except the bottom.",
+ "answer": "18",
+ "decoy": "24: counting as if the bottom had been painted too",
+ "difficulty": 4,
+ "difficulty_basis": "edge cubes and corner cubes have to be sorted out layer by layer, and the bare bottom changes both",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

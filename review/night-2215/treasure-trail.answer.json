@@ -1,0 +1,13 @@
+{
+ "title": "Treasure Trail",
+ "question": "Start on C3 and follow the arrows. From which square do you step off the board?",
+ "rule": "Each arrow turns a quarter clockwise after you leave it.",
+ "answer": "C1",
+ "decoy": "A1: forgetting one turned arrow on the first square visited again",
+ "difficulty": 4,
+ "difficulty_basis": "the board changes behind the walker, so every revisited square has a new direction",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}
