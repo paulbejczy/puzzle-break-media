@@ -1,9 +1,10 @@
 {
  "title": "Lofty Lift",
- "question": "What are the fewest presses to reach the roof garden?",
+ "question": "What is the fewest number of presses to reach the roof garden?",
  "answer": "12",
  "decoy": "working out the shortest route as if no floor were closed",
  "difficulty": 3,
  "theme": "general",
- "music": "unchanged detective-jazz bed"
+ "music": "unchanged detective-jazz bed",
+ "difficulty_basis": "shortest route with two buttons (up 5, down 3) from floor 0 to 20 while floors 10 and 17 are closed; ignoring the closed floors gives a tempting shorter route"
 }
