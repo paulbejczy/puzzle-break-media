@@ -1,1 +1,8 @@
-{"title": "Cake Cuts", "question": "What is the most pieces you can get with 5 straight cuts?", "answer": "16"}
+{
+ "title": "Cake Cuts",
+ "question": "What is the most pieces you can get with 5 straight cuts?",
+ "answer": "16",
+ "difficulty_basis": "the video shows two cuts; the solver must see that each new cut can cross every earlier one",
+ "decoy": "10: two new pieces for every cut",
+ "difficulty": 3
+}
