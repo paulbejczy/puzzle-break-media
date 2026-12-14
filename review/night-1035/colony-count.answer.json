@@ -1,7 +1,13 @@
 {
  "title": "Colony Count",
- "question": "This colony changes all at once. How many cells live after 2 rounds?",
+ "question": "How many cells live after two rounds?",
  "answer": "9",
  "difficulty": 3,
- "decoy": "counting after only one round, or forgetting that births and deaths happen at once"
+ "decoy": "changing the cells one at a time instead of all at once",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: oboe, piano, clarinet, strings, cello",
+ "difficulty_basis": "every square is judged twice, all at the same moment",
+ "rule_line": "Cells live on with 2 or 3 neighbors; 3 make one."
 }

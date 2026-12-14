@@ -1,7 +1,13 @@
 {
  "title": "Slash Sleuth",
- "question": "Draw a slash in every square. What does the gold row look like?",
+ "question": "How do the gold row\u2019s slashes lean?",
  "answer": "/ \\ \\ \\ \\",
  "difficulty": 4,
- "decoy": "filling the gold row from its own numbers only, which allows a loop"
+ "decoy": "deciding each square from its own corners only",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: church organ, piano, cello, oboe",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: church organ, piano, cello, oboe",
+ "difficulty_basis": "clues chain across the board and loops must be avoided",
+ "rule_line": "Numbers count the lines meeting there. No loops."
 }

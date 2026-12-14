@@ -1,5 +1,13 @@
 {
  "title": "Segment Search",
- "question": "A digital clock shows hours and minutes. Which time lights the most bars?",
- "answer": "08:08"
+ "question": "Which time lights up the most bars?",
+ "answer": "08:08",
+ "decoy": "18:88, which is not a real time",
+ "difficulty": 3,
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: oboe, piano, clarinet, strings, cello",
+ "difficulty_basis": "each digit position has its own limit",
+ "rule_line": "A 24 hour clock. 6 and 9 use six bars."
 }

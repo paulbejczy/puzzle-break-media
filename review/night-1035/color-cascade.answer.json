@@ -1,7 +1,13 @@
 {
  "title": "Color Cascade",
- "question": "Turn the whole board one color. What is the fewest number of recolors?",
+ "question": "How few recolors turn the board one color?",
  "answer": "9",
  "difficulty": 4,
- "decoy": "always picking the color that swallows the most squares right now"
+ "decoy": "always taking the color that gains the most squares",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: flute, harp, oboe, strings, bass",
+ "difficulty_basis": "the order of the colors has to be planned several moves ahead",
+ "rule_line": "Recolor the top left group to absorb its neighbors."
 }

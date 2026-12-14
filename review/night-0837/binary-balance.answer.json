@@ -1,6 +1,13 @@
 {
  "title": "Binary Balance",
- "question": "Fill the grid with zeros and ones. What does the gold row read?",
+ "question": "What does the gold row read?",
  "answer": "011001",
- "difficulty": 4
+ "difficulty": 4,
+ "decoy": "010101: guessing a simple alternation",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: clarinet, piano, flute, strings, cello",
+ "difficulty_basis": "several rows and columns must be filled before the gold row is forced",
+ "rule_line": "Three 0s, three 1s per line. No three in a row."
 }

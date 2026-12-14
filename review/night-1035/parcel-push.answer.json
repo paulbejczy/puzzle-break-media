@@ -1,7 +1,13 @@
 {
  "title": "Parcel Push",
- "question": "Get both parcels onto their spots. What is the fewest number of pushes?",
+ "question": "How few pushes park both parcels?",
  "answer": "9",
  "difficulty": 4,
- "decoy": "counting only the straight distance from each parcel to a spot"
+ "decoy": "counting the straight distance from each parcel to its dot",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: muted trumpet, piano, cello, clarinet",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: muted trumpet, piano, cello, clarinet",
+ "difficulty_basis": "the worker has to get behind each parcel before pushing",
+ "rule_line": "The blue worker can only push. Red dots are goals."
 }
