@@ -1,6 +1,13 @@
 {
  "title": "Duplicate Dash",
- "question": "Cross out numbers until no line repeats. What do the crossed numbers add up to?",
+ "question": "What total must go so no line repeats?",
  "answer": "23",
- "difficulty": 4
+ "difficulty": 4,
+ "decoy": "crossing every repeated number",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: church organ, piano, cello, oboe",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: church organ, piano, cello, oboe",
+ "difficulty_basis": "a choice in one line decides the crosses in others",
+ "rule_line": "Cross as few as possible, never touching or splitting."
 }

@@ -1,6 +1,13 @@
 {
  "title": "Pointer Puzzle",
- "question": "Fill the grid using 1 to 4. What does the gold row read?",
+ "question": "What does the gold row read?",
  "answer": "3124",
- "difficulty": 4
+ "difficulty": 4,
+ "decoy": "1324: keeping 1 first because no sign touches it",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: clarinet, piano, flute, strings, cello",
+ "difficulty_basis": "only signs and line rules, no starting digits",
+ "rule_line": "Use 1 to 4 per line. Signs point to the smaller."
 }

@@ -1,6 +1,13 @@
 {
  "title": "Fleet Finder",
- "question": "Find four hidden ships of 3, 2, 2, 1. Which gold squares hold ships?",
+ "question": "Which gold squares hide the ships?",
  "answer": "C and D",
- "difficulty": 4
+ "difficulty": 4,
+ "decoy": "A and B: filling the gold row from the left",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: oboe, piano, clarinet, strings, cello",
+ "difficulty_basis": "four ships must be placed to match ten counts",
+ "rule_line": "Ships never touch. Numbers count ship squares."
 }

@@ -1,6 +1,13 @@
 {
  "title": "Sandwich Sums",
- "question": "The 1 and the 5 are slices of bread. What does the gold row read?",
+ "question": "What does the gold row read?",
  "answer": "41523",
- "difficulty": 4
+ "difficulty": 4,
+ "decoy": "14523: putting 1 and 5 first because the gold clue is 0",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: flute, harp, oboe, strings, bass",
+ "difficulty_basis": "every row and column total has to be combined",
+ "rule_line": "1 to 5 per line. Red: the total between 1 and 5."
 }

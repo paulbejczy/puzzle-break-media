@@ -1,6 +1,13 @@
 {
  "title": "Mercury Mapping",
- "question": "Fill these thermometers correctly. Which gold squares hold mercury?",
+ "question": "Which gold squares hold mercury?",
  "answer": "B D E",
- "difficulty": 4
+ "difficulty": 4,
+ "decoy": "filling the gold squares from the left",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: vibraphone, piano, upright bass, harp, celesta",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: vibraphone, piano, upright bass, harp, celesta",
+ "difficulty_basis": "every thermometer level affects two totals",
+ "rule_line": "Mercury rises from the bulb. Numbers count full squares."
 }
