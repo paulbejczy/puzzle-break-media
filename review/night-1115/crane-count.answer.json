@@ -3,5 +3,10 @@
  "question": "Ship these boxes in number order. What is the fewest crane moves?",
  "answer": "13",
  "difficulty": 4,
- "decoy": "parking blockers without planning, which adds extra moves"
+ "decoy": "parking blockers without planning, which adds extra moves",
+ "rule": "Only a top box moves, and a stack holds four at most. Shipping counts as a move.",
+ "difficulty_basis": "the video shows the one forced first move; the solver must plan where every blocker goes",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello",
+ "category": "general"
 }

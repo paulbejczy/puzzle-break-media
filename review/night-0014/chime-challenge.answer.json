@@ -5,7 +5,7 @@
  "answer": "20",
  "decoy": "24: counting both clocks and ignoring the chimes that sound at the same moment",
  "difficulty": 4,
- "difficulty_basis": "the gaps are 2 and 3 seconds (not 1.5 and 2), and shared moments must be counted once",
+ "difficulty_basis": "the video plays the first six seconds; the solver must carry both clocks to twelve strikes and count shared moments once",
  "theme": "general",
  "category": "general",
  "music": "original classical melody: oboe, piano, clarinet, strings, cello",

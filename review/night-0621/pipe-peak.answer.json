@@ -6,5 +6,7 @@
  "difficulty": 4,
  "category": "general",
  "music": "original classical melody: clarinet, piano, flute, strings, cello",
- "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello",
+ "rule": "A pipe can carry water either way.",
+ "difficulty_basis": "the video fills one route; the solver must find the narrowest cut through all the pipes"
 }

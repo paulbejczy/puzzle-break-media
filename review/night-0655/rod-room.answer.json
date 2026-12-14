@@ -5,7 +5,7 @@
  "answer": "15 cm",
  "decoy": "21 cm: walking along three edges",
  "difficulty": 4,
- "difficulty_basis": "the faces have to be folded flat in three different ways and the straight lines compared",
+ "difficulty_basis": "the video walks a long route along the edges; the solver must unfold the faces to find a shorter one",
  "theme": "general",
  "category": "general",
  "music": "original classical melody: flute, harp, oboe, strings, bass",

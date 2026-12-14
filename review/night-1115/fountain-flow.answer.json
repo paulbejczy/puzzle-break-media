@@ -6,5 +6,7 @@
  "decoy": "an equal quarter for every bucket",
  "category": "general",
  "music": "original classical melody: oboe, piano, clarinet, strings, cello",
- "music_style": "original classical melody: oboe, piano, clarinet, strings, cello"
+ "music_style": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "rule": "Water only runs down, and each joint splits it equally.",
+ "difficulty_basis": "the video follows single drops along two routes; the solver must split the water at every joint"
 }
