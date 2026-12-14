@@ -1,0 +1,13 @@
+{
+ "title": "Tip Total",
+ "question": "What does each of three friends pay?",
+ "rule": "The voucher comes off first, then a 25% tip.",
+ "answer": "$35",
+ "decoy": "$36: working out the tip before using the voucher",
+ "difficulty": 3,
+ "difficulty_basis": "four dishes are added, the voucher taken off, the tip added and the result split three ways",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

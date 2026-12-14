@@ -1,0 +1,13 @@
+{
+ "title": "Birthday Brain",
+ "question": "How old is Mia on her birthday today?",
+ "rule": "Each card shows how old Mum was compared with Mia.",
+ "answer": "11",
+ "decoy": "5: giving her age six years ago",
+ "difficulty": 4,
+ "difficulty_basis": "two clues at two different times give two equations that have to be solved together",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: vibraphone, piano, upright bass, harp, celesta",
+ "music_style": "original warm classical arrangement: vibraphone, piano, upright bass, harp, celesta"
+}

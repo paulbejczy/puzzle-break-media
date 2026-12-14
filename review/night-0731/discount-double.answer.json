@@ -1,0 +1,13 @@
+{
+ "title": "Discount Double",
+ "question": "What did the coat cost before the sales?",
+ "rule": "You pay $99 after both sales and then the tax.",
+ "answer": "$150",
+ "decoy": "$152: adding the percentages together as one 35% cut",
+ "difficulty": 3,
+ "difficulty_basis": "two sales and a tax have to be undone one by one, in reverse order",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

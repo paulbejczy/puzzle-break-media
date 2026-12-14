@@ -1,0 +1,13 @@
+{
+ "title": "Venn Verdict",
+ "question": "How many people drink all three?",
+ "rule": "We asked 50 people and 4 drink none of them.",
+ "answer": "3",
+ "decoy": "23: adding up the three pairs",
+ "difficulty": 4,
+ "difficulty_basis": "three totals and three overlaps must be combined so that nobody is counted twice",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

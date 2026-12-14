@@ -1,0 +1,13 @@
+{
+ "title": "Strand Swap",
+ "question": "What is the RNA copy, written backwards?",
+ "rule": "A pairs with U, T with A, C with G.",
+ "answer": "CUACGGAU",
+ "decoy": "UAGGCAUC: making the copy but forgetting to reverse it",
+ "difficulty": 3,
+ "difficulty_basis": "each base has to be paired using the RNA alphabet and the whole copy then reversed",
+ "theme": "micro",
+ "category": "science",
+ "music": "original classical melody: music box, harp, flute, cello; delicate",
+ "music_style": "original warm classical arrangement: music box, harp, flute, cello; delicate"
+}

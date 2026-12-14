@@ -1,0 +1,13 @@
+{
+ "title": "Hidden Herd",
+ "question": "Which animal do the first letters spell?",
+ "rule": "Each line hides one animal across its words.",
+ "answer": "goat",
+ "decoy": "toad: stopping at the last hidden animal",
+ "difficulty": 3,
+ "difficulty_basis": "four animals run across word breaks, and their first letters in order spell a fifth",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

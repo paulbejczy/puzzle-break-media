@@ -1,0 +1,13 @@
+{
+ "title": "Price Ping-Pong",
+ "question": "Which shop now sells the kite cheapest?",
+ "rule": "Every kite started at 120 coins.",
+ "answer": "shop C",
+ "decoy": "shop A: it ends with the familiar 25% up and 20% down",
+ "difficulty": 3,
+ "difficulty_basis": "two percentage changes per shop have to be applied in turn, four times over",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: music box, harp, celesta, flute",
+ "music_style": "original warm classical arrangement: music box, harp, celesta, flute"
+}

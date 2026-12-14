@@ -1,0 +1,13 @@
+{
+ "title": "Loop Letters",
+ "question": "Which word hides the most closed loops?",
+ "rule": "A letter B has two loops.",
+ "answer": "BAOBAB",
+ "decoy": "BOOKKEEPER: it is long and looks full of loops",
+ "difficulty": 3,
+ "difficulty_basis": "every letter of six words has to be checked, and the shortest word wins",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: vibraphone, piano, upright bass, harp, celesta",
+ "music_style": "original warm classical arrangement: vibraphone, piano, upright bass, harp, celesta"
+}

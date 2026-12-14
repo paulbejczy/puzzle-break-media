@@ -1,0 +1,13 @@
+{
+ "title": "Winter Warming",
+ "question": "What was the low on Sunday night?",
+ "rule": "The week's average night-time low was \u22122\u00b0C.",
+ "answer": "1\u00b0C",
+ "decoy": "\u22121\u00b0C: slipping on a minus sign",
+ "difficulty": 3,
+ "difficulty_basis": "the average gives the weekly total, and six positive and negative lows must be added and taken from it",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

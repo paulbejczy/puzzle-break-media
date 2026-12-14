@@ -1,0 +1,13 @@
+{
+ "title": "Letter Lookout",
+ "question": "Which letter of the alphabet is missing?",
+ "rule": "All the other letters appear at least once.",
+ "answer": "D",
+ "decoy": "Z: the usual rare letter, but it is in \"frozen\"",
+ "difficulty": 3,
+ "difficulty_basis": "every letter of the alphabet has to be ticked off against the whole sentence",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: nylon guitar, harp, cello, flute",
+ "music_style": "original warm classical arrangement: nylon guitar, harp, cello, flute"
+}
