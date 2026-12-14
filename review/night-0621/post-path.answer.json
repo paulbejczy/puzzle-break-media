@@ -6,5 +6,6 @@
  "difficulty": 3,
  "category": "general",
  "music": "original classical melody: clarinet, piano, flute, strings, cello",
- "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello",
+ "difficulty_basis": "the vine grows the whole way; the solver must unroll the post into flat triangles"
 }

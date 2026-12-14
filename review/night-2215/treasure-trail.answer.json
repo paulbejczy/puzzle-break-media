@@ -5,7 +5,7 @@
  "answer": "C1",
  "decoy": "A1: forgetting one turned arrow on the first square visited again",
  "difficulty": 4,
- "difficulty_basis": "the board changes behind the walker, so every revisited square has a new direction",
+ "difficulty_basis": "the video shows three hops and the turning arrows; the solver must keep track of every changed arrow",
  "theme": "general",
  "category": "general",
  "music": "original classical melody: clarinet, piano, flute, strings, cello",

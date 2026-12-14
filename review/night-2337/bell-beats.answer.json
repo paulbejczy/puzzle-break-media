@@ -5,7 +5,7 @@
  "answer": "33",
  "decoy": "27: tripling the time because the strikes triple",
  "difficulty": 3,
- "difficulty_basis": "the time belongs to the gaps between strikes, not to the strikes themselves",
+ "difficulty_basis": "the video shows four strikes and twelve places; the solver must count gaps, not strikes",
  "theme": "general",
  "category": "general",
  "music": "original classical melody: flute, harp, oboe, strings, bass",

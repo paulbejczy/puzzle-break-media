@@ -1,1 +1,8 @@
-{"title": "Frog Flights", "question": "How many different ways can the frog reach stone 7?", "answer": "21"}
+{
+ "title": "Frog Flights",
+ "question": "How many different ways can the frog reach stone 7?",
+ "answer": "21",
+ "difficulty_basis": "the video shows one way; the solver must count all of them, which builds up stone by stone",
+ "decoy": "13: counting from stone 1 instead of the bank",
+ "difficulty": 3
+}

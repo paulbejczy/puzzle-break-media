@@ -6,5 +6,6 @@
  "decoy": "stopping at three presses up, which reaches floor 27, close to 23 but not on it",
  "category": "general",
  "music": "original classical melody: oboe, piano, clarinet, strings, cello",
- "music_style": "original classical melody: oboe, piano, clarinet, strings, cello"
+ "music_style": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "difficulty_basis": "the video shows one press of each button; the solver must balance the two kinds of press"
 }

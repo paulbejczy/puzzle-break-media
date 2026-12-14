@@ -5,7 +5,7 @@
  "answer": "45",
  "decoy": "15: counting only the triangles that reach the bottom line",
  "difficulty": 3,
- "difficulty_basis": "every pair of the six rays makes one triangle with each of the three cross lines",
+ "difficulty_basis": "the video shows three sizes of triangle; the solver must count every pair of rays on every cross line",
  "theme": "general",
  "category": "general",
  "music": "original classical melody: clarinet, piano, flute, strings, cello",

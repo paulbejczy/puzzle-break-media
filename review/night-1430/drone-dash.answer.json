@@ -6,5 +6,6 @@
  "decoy": "600 km, the starting gap",
  "category": "science",
  "music": "original classical melody: french horn, harp, celesta, strings",
- "music_style": "original classical melody: french horn, harp, celesta, strings"
+ "music_style": "original classical melody: french horn, harp, celesta, strings",
+ "difficulty_basis": "the video shows two legs of endless shuttling; the solver must use the flying time instead of adding legs"
 }
