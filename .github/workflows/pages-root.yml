@@ -1,0 +1,43 @@
+name: pages-root-only
+# 14 Dec 2026: publish only the root-level videos (and the -tt TikTok versions), not the 4.5 GB review library, so deploys stay small and fast.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['*.mp4', '*.json', '*.html', '.github/workflows/pages-root.yml']
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages-root
+  cancel-in-progress: true
+jobs:
+  switch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Make GitHub Actions the Pages source (idempotent)
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          cur=$(gh api repos/${{ github.repository }}/pages -q .build_type || echo none)
+          echo "current build_type: $cur"
+          if [ "$cur" != "workflow" ]; then gh api -X PUT repos/${{ github.repository }}/pages -f build_type=workflow; fi
+  build:
+    needs: switch
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: .
+          sparse-checkout-cone-mode: true
+          filter: blob:none
+      - run: ls -la | head -50; du -sh . --exclude=.git
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: . }
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: "${{ steps.d.outputs.page_url }}" }
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4
