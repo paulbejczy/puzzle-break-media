@@ -5,7 +5,7 @@
  "answer": "20",
  "decoy": "5: working with only the large and the small gear",
  "difficulty": 3,
- "difficulty_basis": "the teeth passing are the same for all three, so the smallest shared multiple of three counts is needed",
+ "difficulty_basis": "the video shows twelve teeth passing; the solver needs the shared multiple of three counts",
  "theme": "general",
  "category": "general",
  "music": "original classical melody: flute, harp, oboe, strings, bass",

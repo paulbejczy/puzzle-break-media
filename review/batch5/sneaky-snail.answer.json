@@ -5,7 +5,7 @@
  "answer": "day 17",
  "decoy": "day 7: subtracting each night from each day and forgetting both the rest days and the final climb",
  "difficulty": 4,
- "difficulty_basis": "the rest days change the pattern, and the snail is out before it can slip on the last day",
+ "difficulty_basis": "the video shows the first day and night; rest days and the last climb change the pattern",
  "theme": "general",
  "category": "general",
  "music": "original classical melody: clarinet, piano, flute, strings, cello",

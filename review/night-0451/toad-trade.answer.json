@@ -6,5 +6,6 @@
  "difficulty": 4,
  "category": "general",
  "music": "original classical melody: clarinet, piano, flute, strings, cello",
- "music_style": "original classical melody: clarinet, piano, flute, strings, cello"
+ "music_style": "original classical melody: clarinet, piano, flute, strings, cello",
+ "difficulty_basis": "the video shows a step and a jump; the solver must order the rest without blocking"
 }
