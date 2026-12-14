@@ -9,5 +9,5 @@
  "music": "original classical melody: oboe, piano, clarinet, strings, cello",
  "music_style": "original Civ VI-style classical arrangement, warm and major: oboe, piano, clarinet, strings, cello",
  "difficulty_basis": "the whole path through all squares has to be rebuilt",
- "rule_line": "A trail counts 1 to 25, side to side only."
+ "rule_line": "From 1 to 25, each next number shares a side."
 }

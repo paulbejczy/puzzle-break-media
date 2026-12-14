@@ -9,5 +9,5 @@
  "music": "original classical melody: muted trumpet, piano, cello, clarinet",
  "music_style": "original Civ VI-style classical arrangement, warm and major: muted trumpet, piano, cello, clarinet",
  "difficulty_basis": "the winning move leaves the three heaps balanced in binary",
- "rule_line": "Take from one heap. The last stone wins."
+ "rule_line": "Take any number from one heap. Last stone wins."
 }
