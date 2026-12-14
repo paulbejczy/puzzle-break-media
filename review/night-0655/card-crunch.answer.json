@@ -1,5 +1,13 @@
 {
  "title": "Card Crunch",
- "question": "Make two numbers from these four cards. What is the biggest product you can get?",
- "answer": "1312"
+ "question": "What is the biggest product you can make?",
+ "answer": "1312",
+ "decoy": "1302: 42 times 31",
+ "difficulty": 3,
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: muted trumpet, piano, cello, clarinet",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: muted trumpet, piano, cello, clarinet",
+ "difficulty_basis": "the two largest digits lead, but the smaller digits must be paired crosswise",
+ "rule_line": "Use each card once, in two 2-digit numbers."
 }

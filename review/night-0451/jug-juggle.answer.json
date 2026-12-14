@@ -1,5 +1,13 @@
 {
  "title": "Jug Juggle",
- "question": "Measure exactly 4 liters with these jugs. What is the smallest number of steps?",
- "answer": "6"
+ "question": "How many steps to measure 4 litres?",
+ "answer": "6",
+ "decoy": "8: starting by filling the small jug",
+ "difficulty": 3,
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: music box, harp, celesta, flute",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: music box, harp, celesta, flute",
+ "difficulty_basis": "two starting choices lead to different lengths, and only one is shortest",
+ "rule_line": "Each fill, empty or pour is one step."
 }

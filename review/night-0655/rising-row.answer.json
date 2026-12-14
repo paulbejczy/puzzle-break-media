@@ -1,5 +1,13 @@
 {
  "title": "Rising Row",
- "question": "Keep cards that only get bigger. How many cards can you keep at most?",
- "answer": "5"
+ "question": "How many cards can stay in rising order?",
+ "answer": "5",
+ "decoy": "4: taking the first rising run that appears",
+ "difficulty": 3,
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: church organ, piano, cello, oboe",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: church organ, piano, cello, oboe",
+ "difficulty_basis": "the longest rising chain skips cards in both rows",
+ "rule_line": "Read the top row first and never move a card."
 }

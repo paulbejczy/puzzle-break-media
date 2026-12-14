@@ -1,5 +1,13 @@
 {
  "title": "Alphabet Addition",
- "question": "Each letter stands for one digit. What number is OUT?",
- "answer": "102"
+ "question": "What number does OUT stand for?",
+ "answer": "102",
+ "decoy": "101: letting T and O share a digit",
+ "difficulty": 3,
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: nylon guitar, harp, cello, flute",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: nylon guitar, harp, cello, flute",
+ "difficulty_basis": "the carry fixes O, the units column fixes T, the tens column then fixes G and U",
+ "rule_line": "Each letter is its own digit."
 }
