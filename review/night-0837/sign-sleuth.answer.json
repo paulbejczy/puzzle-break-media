@@ -1,6 +1,13 @@
 {
  "title": "Sign Sleuth",
- "question": "Five signs talk about each other. Which sign is telling the truth?",
+ "question": "Which sign is telling the truth?",
  "answer": "Sign B",
- "difficulty": 3
+ "difficulty": 3,
+ "decoy": "Sign C: it claims the smallest number",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: nylon guitar, harp, cello, flute",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: nylon guitar, harp, cello, flute",
+ "difficulty_basis": "the five claims exclude each other, so exactly four signs must be false",
+ "rule_line": "Each sign is either true or false."
 }

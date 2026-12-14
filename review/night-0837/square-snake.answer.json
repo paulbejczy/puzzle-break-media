@@ -1,6 +1,13 @@
 {
  "title": "Square Snake",
- "question": "Line up 1 to 15. Neighbors add to squares. Which two numbers sit at the ends?",
+ "question": "Which two numbers sit at the two ends?",
  "answer": "8 and 9",
- "difficulty": 4
+ "difficulty": 4,
+ "decoy": "1 and 15: the smallest and largest numbers",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: church organ, piano, cello, oboe",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: church organ, piano, cello, oboe",
+ "difficulty_basis": "two numbers have only one partner, which fixes both ends and forces the chain",
+ "rule_line": "Line up 1 to 15 so each pair adds to a square."
 }

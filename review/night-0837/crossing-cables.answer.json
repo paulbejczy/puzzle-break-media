@@ -1,6 +1,13 @@
 {
  "title": "Crossing Cables",
- "question": "Two cables stretch between two poles. How high up do they cross?",
+ "question": "How high up do the two cables cross?",
  "answer": "12 m",
- "difficulty": 3
+ "difficulty": 3,
+ "decoy": "25 m: halfway between the two pole heights",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: music box, harp, celesta, flute",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: music box, harp, celesta, flute",
+ "difficulty_basis": "similar triangles: product of the pole heights over their sum; the distance between them never matters",
+ "rule_line": "Each cable runs from one pole top to the other foot."
 }

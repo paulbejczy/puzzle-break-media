@@ -1,5 +1,13 @@
 {
  "title": "Card Castle",
- "question": "This card house has 3 floors. How many cards build one with 5 floors?",
- "answer": "40"
+ "question": "How many cards build a five-floor house?",
+ "answer": "40",
+ "decoy": "35: forgetting part of the flat cards",
+ "difficulty": 3,
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: church organ, piano, cello, oboe",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: church organ, piano, cello, oboe",
+ "difficulty_basis": "each floor adds triangles and flat cards in different amounts",
+ "rule_line": "This one has three floors, and flat cards count."
 }

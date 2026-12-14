@@ -1,6 +1,13 @@
 {
  "title": "Spelling Staircase",
- "question": "One number from 1 to 100 is spelled in ABC order. Which number is it?",
+ "question": "Which number is spelled in ABC order?",
  "answer": "40",
- "difficulty": 3
+ "difficulty": 3,
+ "decoy": "1: O, N, E looks short but goes backward",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: music box, harp, celesta, flute",
+ "music_style": "original Civ VI-style classical arrangement, warm and major: music box, harp, celesta, flute",
+ "difficulty_basis": "numbers must be tested letter by letter; only forty climbs",
+ "rule_line": "Its letters only move forward, like B, E, S, T."
 }
