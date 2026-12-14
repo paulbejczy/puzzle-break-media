@@ -13,17 +13,7 @@ concurrency:
   group: pages-root
   cancel-in-progress: true
 jobs:
-  switch:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Make GitHub Actions the Pages source (idempotent)
-        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
-        run: |
-          cur=$(gh api repos/${{ github.repository }}/pages -q .build_type || echo none)
-          echo "current build_type: $cur"
-          if [ "$cur" != "workflow" ]; then gh api -X PUT repos/${{ github.repository }}/pages -f build_type=workflow; fi
   build:
-    needs: switch
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
