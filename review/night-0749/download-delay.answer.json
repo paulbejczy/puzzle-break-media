@@ -1,0 +1,13 @@
+{
+ "title": "Download Delay",
+ "question": "The bar is half fast, half slow. What is the average download speed?",
+ "rule": "First half of the file: 6 MB a second. Second half: 3 MB a second.",
+ "answer": "4 MB a second",
+ "decoy": "4.5 MB a second: taking the middle of 6 and 3",
+ "difficulty": 3,
+ "difficulty_basis": "the slow half lasts twice as long, so the average is total size over total time",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

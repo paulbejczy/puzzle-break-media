@@ -1,0 +1,13 @@
+{
+ "title": "Share Split",
+ "question": "At the end all three have 24 marbles. How many did Ann have at the start?",
+ "rule": "First Ann doubles what the other two hold, then Ben does the same, then Cal.",
+ "answer": "39",
+ "decoy": "24: thinking that equal at the end means equal at the start",
+ "difficulty": 4,
+ "difficulty_basis": "the three rounds have to be undone one by one from the end",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

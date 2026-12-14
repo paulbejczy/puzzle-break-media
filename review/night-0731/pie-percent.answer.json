@@ -1,0 +1,13 @@
+{
+ "title": "Pie Percent",
+ "question": "What percent of this pie is gold?",
+ "rule": "The gold slice sits exactly between the two clock hands at 2:24.",
+ "answer": "20%",
+ "decoy": "23%: leaving the hour hand pointing exactly at 2",
+ "difficulty": 3,
+ "difficulty_basis": "both hand angles have to be worked out, with the hour hand part way past 2",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: oboe, piano, clarinet, strings, cello",
+ "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello"
+}

@@ -1,0 +1,13 @@
+{
+ "title": "Drip Drama",
+ "question": "In which minute is the 10 liter bucket first completely full?",
+ "rule": "Each minute the tap pours in 3 liters, then 2 liters leak out.",
+ "answer": "minute 8",
+ "decoy": "10th minute: gaining one liter a minute until ten",
+ "difficulty": 3,
+ "difficulty_basis": "the bucket is full right after pouring, before the leak of that minute",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

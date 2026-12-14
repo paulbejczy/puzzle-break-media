@@ -1,0 +1,13 @@
+{
+ "title": "Frame Figure",
+ "question": "The frame covers exactly as much as the picture. How wide is the frame?",
+ "rule": "The picture is 30 cm by 20 cm. The frame is equally wide all round.",
+ "answer": "5 cm",
+ "decoy": "6 cm: spreading 600 square cm along the 100 cm edge and forgetting the corners",
+ "difficulty": 3,
+ "difficulty_basis": "the corners of the frame grow with its width, so the outer rectangle has to have twice the picture area",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: flute, harp, oboe, strings, bass",
+ "music_style": "original warm classical arrangement: flute, harp, oboe, strings, bass"
+}

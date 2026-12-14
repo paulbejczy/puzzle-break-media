@@ -1,0 +1,13 @@
+{
+ "title": "Signal Solver",
+ "question": "The lighthouse sends a word. What is it?",
+ "rule": "Each letter flashes its row number, pauses, then flashes its column number.",
+ "answer": "STORM",
+ "decoy": "OTSIH: reading the column flashes first",
+ "difficulty": 3,
+ "difficulty_basis": "every letter needs two flash counts kept apart and looked up in the grid",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

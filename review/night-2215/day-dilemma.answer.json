@@ -1,0 +1,13 @@
+{
+ "title": "Day Dilemma",
+ "question": "The frog hops 1 day, then 2, then 3, on up to 100. Which day does it end on?",
+ "rule": "It starts on Tuesday.",
+ "answer": "Friday",
+ "decoy": "Thursday: moving 100 days instead of adding every hop",
+ "difficulty": 4,
+ "difficulty_basis": "all hop lengths from 1 to 100 have to be added before reducing by sevens",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: clarinet, piano, flute, strings, cello",
+ "music_style": "original warm classical arrangement: clarinet, piano, flute, strings, cello"
+}

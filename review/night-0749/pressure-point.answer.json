@@ -1,0 +1,13 @@
+{
+ "title": "Pressure Point",
+ "question": "The small block presses 2 N per square cm. How much does the big one press?",
+ "rule": "Same stone. Every side of the big block is twice as long.",
+ "answer": "4 N per square cm",
+ "decoy": "16 N per square cm: multiplying by the eightfold weight and forgetting the larger base",
+ "difficulty": 3,
+ "difficulty_basis": "the weight grows eight times but the base four times",
+ "theme": "general",
+ "category": "general",
+ "music": "original classical melody: vibraphone, piano, harp, celesta, cello",
+ "music_style": "original warm classical arrangement: vibraphone, piano, harp, celesta, cello"
+}
