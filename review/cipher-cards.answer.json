@@ -1,6 +1,6 @@
 {
  "title": "Cipher Cards",
- "answer": "C",
+ "answer": "UPGTK",
  "difficulty": 3,
  "decoy": "shifting every letter by the same number of places",
  "difficulty_basis": "the shift grows from letter to letter and has to be found first",

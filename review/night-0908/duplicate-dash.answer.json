@@ -4,10 +4,10 @@
  "answer": "23",
  "difficulty": 4,
  "decoy": "crossing every repeated number",
- "theme": "general",
  "category": "general",
  "music": "original classical melody: church organ, piano, cello, oboe",
  "music_style": "original Civ VI-style classical arrangement, warm and major: church organ, piano, cello, oboe",
  "difficulty_basis": "a choice in one line decides the crosses in others",
- "rule_line": "Cross as few as possible, never touching or splitting."
+ "rule_line": "Cross out as few as possible, none side by side, no splits.",
+ "theme": "general"
 }

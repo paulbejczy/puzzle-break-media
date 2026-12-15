@@ -4,10 +4,10 @@
  "answer": "8",
  "difficulty": 4,
  "decoy": "counting the steps of the straight route",
- "theme": "general",
  "category": "general",
  "music": "original classical melody: nylon guitar, harp, cello, flute",
  "music_style": "original Civ VI-style classical arrangement, warm and major: nylon guitar, harp, cello, flute",
  "difficulty_basis": "the puck cannot stop midway, so the route is planned backwards",
- "rule_line": "It glides until a rock or the edge stops it."
+ "rule_line": "It slides up, down or sideways until blocked.",
+ "theme": "general"
 }

@@ -4,10 +4,10 @@
  "answer": "9",
  "difficulty": 3,
  "decoy": "changing the cells one at a time instead of all at once",
- "theme": "general",
  "category": "general",
  "music": "original classical melody: oboe, piano, clarinet, strings, cello",
  "music_style": "original Civ VI-style classical arrangement, warm and major: oboe, piano, clarinet, strings, cello",
  "difficulty_basis": "every square is judged twice, all at the same moment",
- "rule_line": "Cells live on with 2 or 3 neighbors; 3 make one."
+ "rule_line": "A cell stays with 2 or 3 of 8 neighbors; 3 make a new one.",
+ "theme": "general"
 }

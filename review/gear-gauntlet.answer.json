@@ -1,9 +1,9 @@
 {
  "title": "Gear Gauntlet",
- "answer": "B",
+ "answer": "7 and a half turns counter-clockwise",
  "difficulty": 4,
  "decoy": "the right number of turns in the wrong direction",
  "difficulty_basis": "three gear ratios are multiplied and the direction flips at every mesh",
- "question": "How does the red-striped gear turn?",
+ "question": "How many turns, which way, for the red gear?",
  "rule_line": "The handle turns clockwise 4 times."
 }

@@ -7,6 +7,6 @@
  "category": "general",
  "music": "original classical melody: oboe, piano, clarinet, strings, cello",
  "music_style": "original classical melody: oboe, piano, clarinet, strings, cello",
- "rule": "It was set correctly at noon today and loses 3 minutes every hour.",
+ "rule": "Set right at noon, it loses 3 minutes hourly. It reads 3:48.",
  "difficulty_basis": "the slow clock has to be converted back to real time: 57 shown minutes are one real hour"
 }

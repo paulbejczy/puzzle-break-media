@@ -1,9 +1,9 @@
 {
  "title": "Lantern Lattice",
- "answer": "B",
+ "answer": "lanterns 1, 2 and 9",
  "difficulty": 4,
  "decoy": "pressing only lanterns that are lit",
  "difficulty_basis": "the three presses change each other, so they must be judged together",
  "question": "Which three presses put out every lantern?",
- "rule_line": "A press flips that lantern and its neighbors."
+ "rule_line": "A press flips that lantern and its side neighbors."
 }

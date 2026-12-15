@@ -4,10 +4,10 @@
  "answer": "/ \\ \\ \\ \\",
  "difficulty": 4,
  "decoy": "deciding each square from its own corners only",
- "theme": "general",
  "category": "general",
  "music": "original classical melody: church organ, piano, cello, oboe",
  "music_style": "original Civ VI-style classical arrangement, warm and major: church organ, piano, cello, oboe",
  "difficulty_basis": "clues chain across the board and loops must be avoided",
- "rule_line": "Numbers count the lines meeting there. No loops."
+ "rule_line": "One diagonal per square. Numbers count lines. No loops.",
+ "theme": "general"
 }

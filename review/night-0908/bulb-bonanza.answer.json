@@ -1,13 +1,13 @@
 {
  "title": "Bulb Bonanza",
- "question": "Which gold squares need a bulb to light everything?",
+ "question": "Which gold squares need a bulb?",
  "answer": "C and E",
  "difficulty": 4,
  "decoy": "A and E: lighting the gold row from its two ends",
- "theme": "general",
  "category": "general",
  "music": "original classical melody: muted trumpet, piano, cello, clarinet",
  "music_style": "original Civ VI-style classical arrangement, warm and major: muted trumpet, piano, cello, clarinet",
  "difficulty_basis": "light and wall numbers must be satisfied together",
- "rule_line": "No bulb sees another. Numbers count bulbs beside them."
+ "rule_line": "Light every white square; no bulb sees another. Numbers count adjacent bulbs.",
+ "theme": "general"
 }
