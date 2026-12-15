@@ -1,6 +1,6 @@
 {
  "title": "Knight Knack",
- "question": "What is the fewest jumps the knight needs to reach the flag?",
+ "question": "How few jumps take the knight to the flag?",
  "rule": "It jumps in an L shape and may not land on a crate.",
  "answer": "6",
  "decoy": "4: the count on an empty board, forgetting the crates",

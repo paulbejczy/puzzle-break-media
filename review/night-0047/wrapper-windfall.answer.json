@@ -1,6 +1,6 @@
 {
  "title": "Wrapper Windfall",
- "question": "What is the fewest bars you must buy to eat one hundred?",
+ "question": "How few bars must you buy to eat 100?",
  "rule": "Three empty wrappers get you one new bar, and borrowing is not allowed.",
  "answer": "67",
  "decoy": "75: thinking every bar bought is worth one and a third bars",

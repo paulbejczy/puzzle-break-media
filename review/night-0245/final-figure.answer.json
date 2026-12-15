@@ -1,7 +1,7 @@
 {
  "title": "Final Figure",
  "question": "What is the last digit of this sum?",
- "rule": "The small number says how many times the big number is multiplied by itself.",
+ "rule": "The small number says how many copies are multiplied together.",
  "answer": "1",
  "decoy": "9: using the last digit of the first power only",
  "difficulty": 3,

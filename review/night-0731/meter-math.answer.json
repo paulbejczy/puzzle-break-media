@@ -1,7 +1,7 @@
 {
  "title": "Meter Math",
- "question": "How many seconds until the whole train has crossed the bridge?",
- "rule": "The train is 200 m long, the bridge 400 m, and the speed 72 km/h.",
+ "question": "How many seconds does the train take to cross?",
+ "rule": "Front on to tail off: train 200 m, bridge 400 m, 72 km/h.",
  "answer": "30 seconds",
  "decoy": "20 seconds: stopping when the front reaches the far end",
  "difficulty": 3,

@@ -1,6 +1,6 @@
 {
  "title": "Bar Breaks",
- "question": "What is the fewest snaps that turn this bar into 40 single squares?",
+ "question": "How few snaps split this bar into 40 squares?",
  "rule": "You may stack pieces and snap through the whole stack in one go.",
  "answer": "6",
  "decoy": "39: snapping one piece at a time",

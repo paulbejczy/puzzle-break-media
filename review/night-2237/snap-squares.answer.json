@@ -1,6 +1,6 @@
 {
  "title": "Snap Squares",
- "question": "What is the fewest breaks to turn this bar into single squares?",
+ "question": "How few breaks can turn this bar into single squares?",
  "rule": "You may stack pieces, and one straight break goes through the whole stack.",
  "answer": "7",
  "decoy": "59: one break for every extra square, without stacking",

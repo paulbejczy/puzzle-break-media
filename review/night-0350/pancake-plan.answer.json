@@ -1,6 +1,6 @@
 {
  "title": "Pancake Plan",
- "question": "What is the fewest minutes it takes to cook seven pancakes on both sides?",
+ "question": "How many minutes at least for seven pancakes, both sides?",
  "rule": "The pan holds three at once, and each side needs two minutes.",
  "answer": "10 minutes",
  "decoy": "12 minutes: cooking them in three separate batches",

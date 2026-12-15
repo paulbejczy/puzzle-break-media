@@ -1,6 +1,6 @@
 {
  "title": "Loaf Leftover",
- "question": "Three friends eat from one sliced loaf and 5 slices stay. How many slices did it have?",
+ "question": "How many slices were there if 5 are left?",
  "rule": "Tom ate a third, Mia a quarter of the rest, then Sam half of the rest and 1 more.",
  "answer": "24",
  "decoy": "12: undoing only what Sam ate",
