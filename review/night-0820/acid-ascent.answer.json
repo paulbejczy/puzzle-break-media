@@ -1,7 +1,7 @@
 {
  "title": "Acid Ascent",
  "question": "How much water turns pH 2 into pH 4?",
- "rule": "Each step up in pH means ten times less acid.",
+ "rule": "Each step up in pH means ten times weaker acid.",
  "answer": "495 mL",
  "decoy": "500 mL: that is the final volume, not the water added",
  "difficulty": 4,

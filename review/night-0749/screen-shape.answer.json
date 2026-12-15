@@ -1,6 +1,6 @@
 {
  "title": "Screen Shape",
- "question": "A tall phone video plays on a wide TV. What part of the screen shows picture?",
+ "question": "What fraction of the TV screen shows the video?",
  "rule": "Phone 9:16, TV 16:9. The video fills the height and keeps its shape.",
  "answer": "81/256",
  "decoy": "9/16: comparing 9 with 16 only once",

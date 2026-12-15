@@ -1,7 +1,7 @@
 {
  "title": "Fuel Forecast",
- "question": "Two full cars. One may share fuel and drive home. How far can the other get?",
- "rule": "A full tank drives 300 km. Only home has a pump.",
+ "question": "How far can one car get from home?",
+ "rule": "Two full cars, 300 km each. The helper shares once and goes home.",
  "answer": "400 km",
  "decoy": "450 km: the helper handing over half a tank halfway",
  "difficulty": 4,

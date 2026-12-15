@@ -1,7 +1,7 @@
 {
  "title": "Birthday Brain",
  "question": "How old is Mia on her birthday today?",
- "rule": "Each card shows how old Mum was compared with Mia.",
+ "rule": "Two cards compare Mum's age with Mia's age.",
  "answer": "11",
  "decoy": "5: giving her age six years ago",
  "difficulty": 4,

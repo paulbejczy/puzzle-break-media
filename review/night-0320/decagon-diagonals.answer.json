@@ -1,6 +1,6 @@
 {
  "title": "Decagon Diagonals",
- "question": "How many diagonals are neither the shortest kind nor run through the center?",
+ "question": "How many diagonals are neither shortest nor through the center?",
  "rule": "A diagonal joins two corners that are not neighbors, and all sides are equal.",
  "answer": "20",
  "decoy": "30: removing only the diagonals through the center",

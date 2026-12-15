@@ -1,7 +1,7 @@
 {
  "title": "Number Nudge",
  "question": "Which number comes next?",
- "rule": "The whole row follows one hidden plan.",
+ "rule": "Read the rows from left to right, top to bottom.",
  "answer": "32",
  "decoy": "12: adding the last step of 3 to 9 instead of looking two places back",
  "difficulty": 3,

@@ -1,6 +1,6 @@
 {
  "title": "Median Marker",
- "question": "What is the new middle height here?",
+ "question": "What is the new median height here?",
  "rule": "The two shortest leave and a 150 cm child joins.",
  "answer": "140.5 cm",
  "decoy": "134 cm: keeping the old middle child",

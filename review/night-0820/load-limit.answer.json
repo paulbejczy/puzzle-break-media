@@ -1,6 +1,6 @@
 {
  "title": "Load Limit",
- "question": "What is the fewest lift trips that carries all the crates up?",
+ "question": "How few lift trips can carry all the crates?",
  "rule": "One trip holds at most 10 squares. A crate cannot be cut.",
  "answer": "3",
  "decoy": "4: loading the biggest crates together first",

@@ -3,7 +3,7 @@
  "question": "Carpet costs \u20ac25 per square meter. What will it cost to cover these stairs?",
  "rule": "The carpet is 80 cm wide and covers the top and front of every step.",
  "answer": "\u20ac140",
- "decoy": "\u20ac100: using the 5 m handrail as the carpet length",
+ "decoy": "\u20ac100: using the 5 m sloping line as the carpet length",
  "difficulty": 3,
  "difficulty_basis": "the flat length must come from a right triangle, and tops and fronts add up to rise plus run",
  "theme": "general",
