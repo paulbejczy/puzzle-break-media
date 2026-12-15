@@ -4,10 +4,10 @@
  "answer": "7",
  "decoy": "25: assuming half of the fifty doors",
  "difficulty": 3,
- "theme": "general",
  "category": "general",
  "music": "original classical melody: vibraphone, piano, upright bass, harp, celesta",
  "music_style": "original Civ VI-style classical arrangement, warm and major: vibraphone, piano, upright bass, harp, celesta",
  "difficulty_basis": "only doors with an odd number of divisors stay open, which are the squares",
- "rule_line": "Walker 2 flips every second door, and so on to 50."
+ "rule_line": "50 doors start shut. Walker 1 flips all, walker 2 every second, up to 50.",
+ "theme": "general"
 }

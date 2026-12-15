@@ -1,6 +1,6 @@
 {
  "title": "Letter Ladder",
- "answer": "C",
+ "answer": "6",
  "difficulty": 3,
  "decoy": "4: taking the direct-looking route through words that are not there",
  "difficulty_basis": "dead ends force a longer chain of six words",

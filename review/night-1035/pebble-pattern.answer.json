@@ -4,10 +4,10 @@
  "answer": "D E",
  "difficulty": 4,
  "decoy": "copying the pattern of the row below",
- "theme": "general",
  "category": "general",
  "music": "original classical melody: music box, harp, celesta, flute",
  "music_style": "original Civ VI-style classical arrangement, warm and major: music box, harp, celesta, flute",
  "difficulty_basis": "both colors must stay joined across the whole board",
- "rule_line": "Each color stays joined, with no 2 by 2 block."
+ "rule_line": "Make each square black or white: colors joined, no 2 by 2 blocks.",
+ "theme": "general"
 }

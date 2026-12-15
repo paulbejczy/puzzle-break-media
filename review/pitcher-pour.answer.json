@@ -1,9 +1,9 @@
 {
  "title": "Pitcher Pour",
- "answer": "C",
+ "answer": "8",
  "difficulty": 4,
  "decoy": "6 or 7: trusting a route that only looks shorter",
  "difficulty_basis": "eight pours must be planned across three jugs without spilling",
- "question": "How few pours leave 7 liters behind?",
- "rule_line": "Pour until one jug is empty or full."
+ "question": "How few pours leave one jug holding 7 liters?",
+ "rule_line": "Pour jug to jug until one is empty or full."
 }

@@ -1,13 +1,13 @@
 {
  "title": "Table Tactics",
- "question": "How did the two blue teams do?",
+ "question": "How did the match between B and C end?",
  "answer": "draw",
  "difficulty": 4,
  "decoy": "assuming the team with more points won the match",
- "theme": "general",
  "category": "general",
  "music": "original classical melody: church organ, piano, cello, oboe",
  "music_style": "original Civ VI-style classical arrangement, warm and major: church organ, piano, cello, oboe",
  "difficulty_basis": "the points of all six games must add up together",
- "rule_line": "All met once: win 3, draw 1. A and D drew."
+ "rule_line": "All met once: win 3, draw 1. A and D drew.",
+ "theme": "general"
 }

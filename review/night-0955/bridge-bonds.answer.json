@@ -4,10 +4,10 @@
  "answer": "8",
  "difficulty": 4,
  "decoy": "12: doubling every link that can be doubled",
- "theme": "general",
  "category": "general",
  "music": "original classical melody: music box, harp, celesta, flute",
  "music_style": "original Civ VI-style classical arrangement, warm and major: music box, harp, celesta, flute",
  "difficulty_basis": "every island must be satisfied while all stay connected",
- "rule_line": "Numbers count bridges, two per pair at most. Link all."
+ "rule_line": "Straight bridges only, two at most, none crossing. Link all.",
+ "theme": "general"
 }

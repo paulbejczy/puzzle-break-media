@@ -7,6 +7,6 @@
  "category": "general",
  "music": "original warm classical arrangement: oboe, piano, clarinet, strings, cello",
  "music_style": "original warm classical arrangement: oboe, piano, clarinet, strings, cello",
- "rule": "The water stops at exactly half the height of the cup.",
+ "rule": "The water fills a cone cup to exactly half its height.",
  "difficulty_basis": "the video pours to half height; the solver must see that width shrinks with height too, so volume falls with the cube"
 }
